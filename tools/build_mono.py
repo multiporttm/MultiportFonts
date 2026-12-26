@@ -566,35 +566,17 @@ def build(src, style):
     return path
 
 
-BLOCKS = [("Basic Latin", 0x20, 0x7F), ("Latin-1 Supplement", 0xA0, 0xFF), ("Latin Extended-A", 0x100, 0x17F),
-          ("Latin Extended-B", 0x180, 0x24F), ("IPA Extensions", 0x250, 0x2AF), ("Spacing Modifier Letters", 0x2B0, 0x2FF),
-          ("Combining Diacritical Marks", 0x300, 0x36F), ("Greek and Coptic", 0x370, 0x3FF), ("Cyrillic", 0x400, 0x4FF),
-          ("Latin Extended Additional", 0x1E00, 0x1EFF), ("General Punctuation", 0x2000, 0x206F),
-          ("Superscripts and Subscripts", 0x2070, 0x209F), ("Currency Symbols", 0x20A0, 0x20CF),
-          ("Letterlike Symbols", 0x2100, 0x214F), ("Number Forms", 0x2150, 0x218F), ("Arrows", 0x2190, 0x21FF),
-          ("Mathematical Operators", 0x2200, 0x22FF), ("Miscellaneous Technical", 0x2300, 0x23FF),
-          ("Control Pictures", 0x2400, 0x243F), ("Box Drawing", 0x2500, 0x257F), ("Block Elements", 0x2580, 0x259F),
-          ("Geometric Shapes", 0x25A0, 0x25FF), ("Symbols and Dingbats", 0x2600, 0x27BF),
-          ("Miscellaneous Symbols and Arrows", 0x2B00, 0x2BFF), ("Powerline", 0xE0B0, 0xE0B3), ("Specials", 0xFFF0, 0xFFFF)]
 POWERLINE_NAMES = {0xE0B0: "POWERLINE RIGHT SOLID ARROW", 0xE0B1: "POWERLINE RIGHT THIN ARROW",
                    0xE0B2: "POWERLINE LEFT SOLID ARROW", 0xE0B3: "POWERLINE LEFT THIN ARROW"}
 
 
 def write_glyph_list(path):
-    """Characters in the font, grouped by Unicode block, for the website's glyph browser."""
-    import json
-    cmap = TTFont(path).getBestCmap()
-    blocks = []
-    for name, lo, hi in BLOCKS:
-        chars = [[u, POWERLINE_NAMES.get(u) or unicodedata.name(chr(u), "")]
-                 for u in sorted(cmap) if lo <= u <= hi and u != 0x20]
-        if chars:
-            blocks.append({"name": name, "chars": chars})
+    """Character list for the website's character browser."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import glyph_list
     out = os.path.join(OUT, PS_FAMILY + "-glyphs.json")
-    with open(out, "w") as f:
-        json.dump({"family": FAMILY, "version": VERSION, "count": sum(len(b["chars"]) for b in blocks),
-                   "blocks": blocks}, f, separators=(",", ":"))
-    print("wrote", out, file=sys.stderr)
+    n = glyph_list.write(path, out, extras=POWERLINE_NAMES, extra_block="Powerline")
+    print("wrote", out, n, "characters", file=sys.stderr)
 
 
 if __name__ == "__main__":

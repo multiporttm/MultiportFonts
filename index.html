@@ -77,8 +77,6 @@
   .card-link .big { font-size: 2.6rem; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
   @media (prefers-reduced-motion: reduce) { .card-link, .card-link:hover { transition: none; transform: none; } }
   .hr { font-family: "LandUIHr", "Inter", sans-serif; font-weight: normal; font-synthesis: none; }
-  .status { font-size: 0.85rem; margin: 0 0 12px; color: var(--muted); }
-  .status.ok { color: var(--accent); }
 
   .btn {
     display: inline-block; text-align: center; text-decoration: none;
@@ -86,7 +84,6 @@
     font-weight: 600; padding: 12px 20px; border-radius: 8px;
   }
   .btn:hover { filter: brightness(1.1); }
-  .ext-link { display: block; margin-top: 12px; text-align: center; color: var(--accent); font-weight: 500; font-size: 0.95rem; }
 
   .compare { padding: 0 0 64px; }
   .compare h2 { font-size: 1.6rem; letter-spacing: -0.02em; margin: 0 0 16px; }
@@ -94,12 +91,11 @@
   .controls { display: grid; grid-template-columns: 1fr 220px; gap: 16px; }
   @media (max-width: 640px) { .controls { grid-template-columns: 1fr; } }
   .field label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem; }
-  .field input, .field select, .card-input {
+  .field input, .field select {
     width: 100%; padding: 12px 14px; font: inherit; font-size: 1rem;
     border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink);
   }
   .compare-out { margin-top: 20px; font-size: 3rem; line-height: 1.15; overflow-wrap: anywhere; min-height: 3.6rem; }
-  .card-input { margin-bottom: 14px; }
   .controls { grid-template-columns: 1fr 180px; }
   .size-row { margin-top: 16px; display: flex; align-items: center; gap: 12px; font-size: 0.9rem; font-weight: 600; }
   .size-row input { flex: 1; accent-color: var(--accent); }
@@ -134,30 +130,15 @@
   </section>
 
   <section class="wrap fonts" id="fonts">
-    <article class="card">
+    <a class="card card-link" href="landui-pro.html" aria-label="LandUIPro: see weights, characters and downloads">
       <h2>LandUIPro</h2>
-      <p class="meta">TrueType &middot; .ttf</p>
-      <p class="status" id="statusPro">Loading preview...</p>
-      <input class="card-input" type="text" autocomplete="off" value="Aa Bb Cc 123" aria-label="Type text to preview LandUIPro" data-target="prevPro">
-      <div class="specimen">
-        <p class="big pro" id="prevPro">Aa Bb Cc 123</p>
-        <p class="small pro">Clear, steady type for apps and dashboards.</p>
-      </div>
-      <a class="btn" href="MLFonts/LandUIPro.ttf" download>Download LandUIPro.ttf</a>
-      <a class="ext-link" href="https://fontsource.org/fonts/landui-pro" target="_blank" rel="noopener">View on Fontsource</a>
-    </article>
+      <p class="big pro">Aa Bb Cc 123</p>
+    </a>
 
-    <article class="card">
+    <a class="card card-link" href="landui-hr.html" aria-label="LandUIHr: see characters and downloads">
       <h2>LandUIHr</h2>
-      <p class="meta">OpenType &middot; .otf</p>
-      <p class="status" id="statusHr">Loading preview...</p>
-      <input class="card-input" type="text" autocomplete="off" value="Aa Bb Cc 123" aria-label="Type text to preview LandUIHr" data-target="prevHr">
-      <div class="specimen">
-        <p class="big hr" id="prevHr">Aa Bb Cc 123</p>
-        <p class="small hr">Sharp, flexible type for headlines and branding.</p>
-      </div>
-      <a class="btn" href="MLFonts/LandUIHr.otf" download>Download LandUIHr.otf</a>
-    </article>
+      <p class="big hr">Aa Bb Cc 123</p>
+    </a>
     <a class="card card-link" href="landui-mono-terminal.html" aria-label="LandUI Mono Terminal: see styles, characters and downloads">
       <h2>LandUI Mono Terminal</h2>
       <p class="big mono">Il1| O0o {[()]} =&gt;</p>
@@ -260,29 +241,6 @@
     showSize();
   })();
 
-  // Separate text box on each font card
-  Array.prototype.forEach.call(document.querySelectorAll(".card-input"), function (box) {
-    var target = document.getElementById(box.getAttribute("data-target"));
-    bind(box, function (v) { target.textContent = v && v.length ? v : "Aa Bb Cc 123"; });
-  });
-
-  function check(family, id, label) {
-    const el = document.getElementById(id);
-    document.fonts.load('32px "' + family + '"').then(function (faces) {
-      if (faces.length && faces[0].status === "loaded") {
-        el.textContent = "Preview shown in " + label;
-        el.classList.add("ok");
-      } else {
-        el.textContent = "Font file not found in MLFonts, showing Inter instead";
-      }
-    }).catch(function () {
-      el.textContent = "Font file not found in MLFonts, showing Inter instead";
-    });
-  }
-  try {
-    check("LandUIPro", "statusPro", "LandUIPro");
-    check("LandUIHr", "statusHr", "LandUIHr");
-  } catch (e) {}
 </script>
 </body>
 </html>

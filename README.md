@@ -4,7 +4,23 @@ Fonts in `MLFonts/`:
 
 - **LandUIPro** (`LandUIPro.ttf`), variable font derived from Inter.
 - **LandUIHr** (`LandUIHr.otf`).
-- **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors. Its page on the site is `landui-mono-terminal.html`; the build script also writes `LandUIMonoTerminal-glyphs.json`, the character list that page shows.
+- **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors.
+
+## Website
+
+`index.html` lists the fonts. Each card opens that font's own page: `landui-pro.html`, `landui-hr.html` and `landui-mono-terminal.html`. The pages share `assets/font-page.css` and `assets/font-page.js`, and each one describes its font (styles, sliders, OpenType features) in a `font-config` block near the end.
+
+The character tab on each page reads `MLFonts/<font>-glyphs.json`. After changing a font, regenerate its list:
+
+```bash
+python3 tools/glyph_list.py MLFonts/LandUIPro.ttf MLFonts/LandUIPro-glyphs.json
+```
+
+```bash
+python3 tools/glyph_list.py MLFonts/LandUIHr.otf MLFonts/LandUIHr-glyphs.json
+```
+
+(`tools/build_mono.py` writes the LandUI Mono Terminal list itself.)
 
 ## LandUI Mono Terminal
 

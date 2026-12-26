@@ -8,88 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
   @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
   @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
   @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-BoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; font-display: swap; }
-
-  :root {
-    --bg: #f3f5f2;
-    --ink: #14201b;
-    --muted: #55645d;
-    --line: #cfd8d2;
-    --accent: #0f6b52;
-    --accent-ink: #ffffff;
-    --card: #ffffff;
-    --term-bg: #111a16;
-    --term-ink: #d7e2dc;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0f1613;
-      --ink: #e8efeb;
-      --muted: #93a39a;
-      --line: #26342d;
-      --accent: #3ddc9f;
-      --accent-ink: #06130d;
-      --card: #16201b;
-      --term-bg: #08100c;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; font-family: "Inter", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
-  a { color: var(--accent); }
-  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-  .mono, code { font-family: "LandUI Mono Terminal", ui-monospace, monospace; font-synthesis: none; }
-  code { font-size: 0.92em; }
-
-  header { padding: 24px 0; border-bottom: 1px solid var(--line); }
-  header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-  .logo { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
-  .back { color: var(--muted); text-decoration: none; font-weight: 500; }
-  .back:hover { color: var(--ink); }
-
-  .hero { padding: 56px 0 32px; }
-  .hero h1 { font-size: clamp(2.2rem, 7vw, 4.4rem); line-height: 1.05; margin: 0 0 14px; font-weight: 700; letter-spacing: 0; }
-  .hero p { margin: 0; color: var(--muted); font-size: 1.1rem; max-width: 60ch; }
-  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
-  .facts li { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 4px 12px; font-size: 0.88rem; color: var(--muted); }
-  .facts strong { color: var(--ink); font-weight: 600; }
-
-  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 32px; align-items: start; padding-bottom: 64px; }
-  @media (max-width: 880px) { .layout { grid-template-columns: 1fr; } .side { order: -1; } }
-
-  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 24px; overflow-x: auto; }
-  .tabs button { font: inherit; font-weight: 600; font-size: 0.95rem; color: var(--muted); background: none; border: none; border-bottom: 2px solid transparent; padding: 10px 14px; margin-bottom: -1px; cursor: pointer; white-space: nowrap; }
-  .tabs button:hover { color: var(--ink); }
-  .tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
-  [role="tabpanel"][hidden] { display: none; }
-
-  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
-  .panel h2 { margin: 0 0 16px; font-size: 1.2rem; letter-spacing: -0.01em; }
-  .panel h3 { margin: 24px 0 8px; font-size: 1rem; }
-  .panel h3:first-of-type { margin-top: 0; }
-  .panel p { margin: 0 0 12px; }
-  .muted { color: var(--muted); }
-
-  .controls { display: grid; grid-template-columns: minmax(0, 1fr) 170px; gap: 12px; margin-bottom: 16px; }
-  @media (max-width: 560px) { .controls { grid-template-columns: 1fr; } }
-  .controls input[type="text"], .controls select {
-    width: 100%; padding: 11px 14px; font: inherit; font-size: 1rem;
-    border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink);
-  }
-  .size-row { display: flex; align-items: center; gap: 12px; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
-  .size-row input { flex: 1; accent-color: var(--accent); }
-  .size-row span { min-width: 3.5em; text-align: right; color: var(--muted); font-weight: 500; }
-
-  .tester-row { border-top: 1px solid var(--line); padding: 16px 0 6px; }
-  .tester-row:first-child { border-top: none; }
-  .tester-row .label { font-size: 0.8rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
-  .tester-row .out { margin: 4px 0 0; line-height: 1.25; overflow-wrap: anywhere; white-space: pre-wrap; }
-
+  :root { --font: "LandUI Mono Terminal", ui-monospace, monospace; --baseline: 129px; }
   .term { background: var(--term-bg); color: var(--term-ink); border-radius: 10px; padding: 16px 18px; margin: 0; font-size: 15px; line-height: 1.21; overflow-x: auto; white-space: pre; }
   .term .g { color: #3ddc9f; font-weight: 700; }
   .term .b { color: #6cb6ff; font-weight: 700; }
@@ -100,53 +25,6 @@
   .term .pl1e { color: #2a9d6f; background: #24527a; }
   .term .pl2 { background: #24527a; color: #e8efeb; }
   .term .pl2e { color: #24527a; }
-  .samples { display: grid; gap: 16px; }
-
-  .glyph-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 8px; }
-  .glyph-tools input { flex: 1; min-width: 200px; padding: 10px 14px; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); }
-  .glyph-tools .count { color: var(--muted); font-size: 0.9rem; }
-  .inspector { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 20px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--bg); margin: 16px 0 8px; }
-  @media (max-width: 520px) { .inspector { grid-template-columns: 1fr; } }
-  .inspector .cell { position: relative; width: 160px; height: 161px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-  .inspector .cell span { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-size: 133px; line-height: 161px; width: 80px; margin: 0 auto; }
-  .inspector .cell::before { content: ""; position: absolute; top: 0; bottom: 0; left: 40px; width: 80px; background: color-mix(in srgb, var(--accent) 10%, transparent); }
-  .inspector .cell::after { content: ""; position: absolute; left: 0; right: 0; top: 129px; border-top: 1px dashed var(--line); }
-  .inspector dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: 0.92rem; }
-  .inspector dt { color: var(--muted); }
-  .inspector dd { margin: 0; overflow-wrap: anywhere; }
-  .copy { font: inherit; font-size: 0.85rem; font-weight: 600; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 6px; padding: 3px 10px; cursor: pointer; }
-  .copy:hover { border-color: var(--accent); }
-  .block h3 { font-size: 0.95rem; margin: 22px 0 8px; display: flex; gap: 8px; align-items: baseline; }
-  .block h3 small { color: var(--muted); font-weight: 500; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); border-left: 1px solid var(--line); border-top: 1px solid var(--line); }
-  .grid button { font-family: "LandUI Mono Terminal", monospace; font-size: 24px; height: 54px; background: var(--card); color: var(--ink); border: none; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); cursor: pointer; padding: 0; }
-  .grid button:hover { background: var(--bg); }
-  .grid button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
-
-  pre.code { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 8px 0 0; overflow-x: auto; font-size: 14px; line-height: 1.45; }
-  .code-wrap { position: relative; }
-  .code-wrap .copy { position: absolute; top: 8px; right: 8px; }
-  ol, ul { padding-left: 22px; margin: 0 0 12px; }
-  li { margin-bottom: 4px; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
-  th, td { text-align: left; padding: 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { width: 38%; color: var(--muted); font-weight: 500; padding-right: 16px; }
-  tr:last-child th, tr:last-child td { border-bottom: none; }
-
-  .side { position: sticky; top: 24px; }
-  @media (max-width: 880px) { .side { position: static; } }
-  .side .panel { padding: 20px; }
-  .btn { display: block; text-align: center; text-decoration: none; background: var(--accent); color: var(--accent-ink); font-weight: 600; padding: 12px 18px; border-radius: 8px; }
-  .btn:hover { filter: brightness(1.1); }
-  .files { list-style: none; padding: 0; margin: 14px 0 0; }
-  .files li { margin: 0; border-top: 1px solid var(--line); }
-  .files a { display: flex; justify-content: space-between; gap: 8px; padding: 9px 2px; text-decoration: none; color: var(--ink); font-size: 0.93rem; }
-  .files a:hover { color: var(--accent); }
-  .files span { color: var(--muted); }
-  .side .small { font-size: 0.88rem; color: var(--muted); margin: 14px 0 0; }
-
-  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 0.9rem; }
-  footer a { color: inherit; }
 </style>
 <script src="https://multiportllc.com/consent.js" defer
   data-analytics-src="https://analytics.multiportllc.com/script.js"
@@ -163,11 +41,11 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1 class="mono">LandUI Mono Terminal</h1>
+    <h1>LandUI Mono Terminal</h1>
     <p>LandUI Pro rebuilt as a monospaced font for terminals and code. Every character takes one cell, box drawing lines join up between rows, and I, l, 1, 0 and O are easy to tell apart.</p>
     <ul class="facts">
       <li><strong>4</strong> styles</li>
-      <li><strong id="factCount">1,860</strong> characters</li>
+      <li><strong data-char-count>1,845</strong> characters</li>
       <li>Version <strong>1.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Multiport</strong></li>
@@ -188,19 +66,15 @@
           <h2>Type tester</h2>
           <div class="controls">
             <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
-            <select id="testStyle" aria-label="Style">
-              <option value="all" selected>All styles</option>
-              <option value="400 normal">Regular</option>
-              <option value="700 normal">Bold</option>
-              <option value="400 italic">Italic</option>
-              <option value="700 italic">Bold Italic</option>
-            </select>
+            <select id="testStyle" aria-label="Style"></select>
           </div>
           <div class="size-row">
             <label for="testSize">Size</label>
-            <input id="testSize" type="range" min="10" max="96" value="32">
+            <input id="testSize" type="range" min="10" max="120" value="32">
             <span id="testSizeVal">32px</span>
           </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
           <div id="testerRows"></div>
         </div>
 
@@ -235,21 +109,26 @@ load ▁▂▃▅▇█▇▅▃▂▁▂▃▅▆▇</pre>
 }</pre>
           </div>
         </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
       </section>
 
       <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
         <div class="panel">
           <h2>Characters</h2>
           <div class="glyph-tools">
-            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+2500)" aria-label="Search characters">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
             <span class="count" id="glyphCount" aria-live="polite"></span>
           </div>
-          <div class="inspector" id="inspector">
-            <div class="cell mono" aria-hidden="true"><span id="inspGlyph">A</span></div>
+          <div class="inspector cells" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
             <dl>
               <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
               <dt>Code point</dt><dd id="inspCode">U+0041</dd>
-              <dt>HTML</dt><dd id="inspHtml">&amp;#x41;</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
               <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
               <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
             </dl>
@@ -262,13 +141,13 @@ load ▁▂▃▅▇█▇▅▃▂▁▂▃▅▆▇</pre>
       <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
         <div class="panel">
           <h2>Install on your computer</h2>
-          <p>Download the zip from this page and unzip it. Then install all four <code>.ttf</code> files, so terminals can use bold and italic too.</p>
+          <p>Download the zip from this page and unzip it. Install all four files, so terminals can use bold and italic too.</p>
           <h3>macOS</h3>
-          <p>Select the four files, double-click them, and click <strong>Install</strong> in Font Book.</p>
+          <p>Double-click the four <code>.ttf</code> files (select them all first) and click <strong>Install</strong> in Font Book.</p>
           <h3>Windows</h3>
-          <p>Select the four files, right-click, and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <p>Right-click the four <code>.ttf</code> files (select them all first) and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
           <h3>Linux</h3>
-          <div class="code-wrap"><pre class="code mono">mkdir -p ~/.local/share/fonts
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
 cp LandUIMonoTerminal-*.ttf ~/.local/share/fonts/
 fc-cache -f</pre></div>
         </div>
@@ -277,44 +156,44 @@ fc-cache -f</pre></div>
           <h2>Use it in your terminal or editor</h2>
           <p>Once it's installed, set the font family to <code>LandUI Mono Terminal</code>. Restart the app if it doesn't show up in the list.</p>
           <h3>Ghostty</h3>
-          <div class="code-wrap"><pre class="code mono">font-family = LandUI Mono Terminal</pre></div>
+          <div class="code-wrap"><pre class="code">font-family = LandUI Mono Terminal</pre></div>
           <h3>Windows Terminal</h3>
           <p>Settings &rarr; your profile &rarr; Appearance &rarr; Font face, or in <code>settings.json</code>:</p>
-          <div class="code-wrap"><pre class="code mono">"font": { "face": "LandUI Mono Terminal", "size": 12 }</pre></div>
+          <div class="code-wrap"><pre class="code">&quot;font&quot;: { &quot;face&quot;: &quot;LandUI Mono Terminal&quot;, &quot;size&quot;: 12 }</pre></div>
           <h3>iTerm2 and macOS Terminal</h3>
           <p>iTerm2: Settings &rarr; Profiles &rarr; Text &rarr; Font. Terminal: Settings &rarr; Profiles &rarr; Text &rarr; Font &rarr; Change.</p>
           <h3>kitty</h3>
-          <div class="code-wrap"><pre class="code mono">font_family LandUI Mono Terminal</pre></div>
+          <div class="code-wrap"><pre class="code">font_family LandUI Mono Terminal</pre></div>
           <h3>Alacritty</h3>
-          <div class="code-wrap"><pre class="code mono">[font]
-normal = { family = "LandUI Mono Terminal" }</pre></div>
+          <div class="code-wrap"><pre class="code">[font]
+normal = { family = &quot;LandUI Mono Terminal&quot; }</pre></div>
           <h3>WezTerm</h3>
-          <div class="code-wrap"><pre class="code mono">config.font = wezterm.font("LandUI Mono Terminal")</pre></div>
+          <div class="code-wrap"><pre class="code">config.font = wezterm.font(&quot;LandUI Mono Terminal&quot;)</pre></div>
           <h3>VS Code</h3>
-          <div class="code-wrap"><pre class="code mono">"editor.fontFamily": "'LandUI Mono Terminal', monospace",
-"terminal.integrated.fontFamily": "'LandUI Mono Terminal'"</pre></div>
+          <div class="code-wrap"><pre class="code">&quot;editor.fontFamily&quot;: &quot;&#x27;LandUI Mono Terminal&#x27;, monospace&quot;,
+&quot;terminal.integrated.fontFamily&quot;: &quot;&#x27;LandUI Mono Terminal&#x27;&quot;</pre></div>
         </div>
 
         <div class="panel">
           <h2>Use it on a website</h2>
           <p>Copy the <code>.ttf</code> files into your site, for example into a <code>/fonts</code> folder, and add:</p>
-          <div class="code-wrap"><pre class="code mono">@font-face {
-  font-family: "LandUI Mono Terminal";
-  src: url("/fonts/LandUIMonoTerminal-Regular.ttf") format("truetype");
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;LandUI Mono Terminal&quot;;
+  src: url(&quot;/fonts/LandUIMonoTerminal-Regular.ttf&quot;) format(&quot;truetype&quot;);
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "LandUI Mono Terminal";
-  src: url("/fonts/LandUIMonoTerminal-Bold.ttf") format("truetype");
+  font-family: &quot;LandUI Mono Terminal&quot;;
+  src: url(&quot;/fonts/LandUIMonoTerminal-Bold.ttf&quot;) format(&quot;truetype&quot;);
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 code, pre {
-  font-family: "LandUI Mono Terminal", ui-monospace, monospace;
+  font-family: &quot;LandUI Mono Terminal&quot;, ui-monospace, monospace;
 }</pre></div>
           <p class="muted" style="margin-top:12px">Add the Italic and Bold Italic files the same way, with <code>font-style: italic</code>.</p>
         </div>
@@ -327,10 +206,10 @@ code, pre {
             <tr><th>Family</th><td>LandUI Mono Terminal</td></tr>
             <tr><th>Styles</th><td>Regular (400), Bold (700), Italic, Bold Italic</td></tr>
             <tr><th>Version</th><td>1.000</td></tr>
-            <tr><th>Based on</th><td>LandUI Pro, which is derived from Inter by Rasmus Andersson</td></tr>
+            <tr><th>Based on</th><td><a href="landui-pro.html">LandUI Pro</a>, which is derived from Inter by Rasmus Andersson</td></tr>
             <tr><th>Character width</th><td>0.6 em for every character (1232 of 2048 units)</td></tr>
             <tr><th>Line height</th><td>1.21 em, with no extra line gap</td></tr>
-            <tr><th>Characters</th><td><span id="detailCount">1,860</span></td></tr>
+            <tr><th>Characters</th><td><span data-char-count>1,845</span></td></tr>
             <tr><th>Scripts</th><td>Latin (including Vietnamese and most European languages), Greek, Cyrillic</td></tr>
             <tr><th>Format</th><td>TrueType (.ttf)</td></tr>
             <tr><th>License</th><td><a href="MLFonts/OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
@@ -368,189 +247,33 @@ code, pre {
   <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
 </footer>
 
-<script data-cfasync="false">
-  (function () {
-    // Tabs, with the open tab kept in the address (#glyphs, #install, ...)
-    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-    function select(tab, focus) {
-      tabs.forEach(function (t) {
-        var on = t === tab;
-        t.setAttribute("aria-selected", on ? "true" : "false");
-        t.tabIndex = on ? 0 : -1;
-        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-      });
-      if (focus) tab.focus();
-      if (tab.getAttribute("aria-controls") === "glyphs") loadGlyphs();
-    }
-    tabs.forEach(function (t, i) {
-      t.addEventListener("click", function () {
-        select(t);
-        history.replaceState(null, "", "#" + t.getAttribute("aria-controls"));
-      });
-      t.addEventListener("keydown", function (e) {
-        var n = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
-        if (n) { e.preventDefault(); select(tabs[(i + n + tabs.length) % tabs.length], true); }
-      });
-    });
-    function fromHash() {
-      var t = tabs.filter(function (t) { return "#" + t.getAttribute("aria-controls") === location.hash; })[0];
-      if (t) select(t);
-    }
-    window.addEventListener("hashchange", fromHash);
-
-    // Type tester
-    var text = document.getElementById("testText");
-    var style = document.getElementById("testStyle");
-    var size = document.getElementById("testSize");
-    var sizeVal = document.getElementById("testSizeVal");
-    var rowsEl = document.getElementById("testerRows");
-    var styles = [["Regular", "400", "normal"], ["Bold", "700", "normal"], ["Italic", "400", "italic"], ["Bold Italic", "700", "italic"]];
-    function renderTester() {
-      var t = text.value.length ? text.value : "Type something above";
-      var pick = style.value === "all" ? styles : styles.filter(function (s) { return s[1] + " " + s[2] === style.value; });
-      rowsEl.textContent = "";
-      pick.forEach(function (s) {
-        var row = document.createElement("div");
-        row.className = "tester-row";
-        var label = document.createElement("div");
-        label.className = "label";
-        label.textContent = s[0];
-        var out = document.createElement("p");
-        out.className = "out mono";
-        out.style.fontWeight = s[1];
-        out.style.fontStyle = s[2];
-        out.style.fontSize = size.value + "px";
-        out.textContent = t;
-        row.appendChild(label);
-        row.appendChild(out);
-        rowsEl.appendChild(row);
-      });
-      sizeVal.textContent = size.value + "px";
-    }
-    ["input", "change"].forEach(function (ev) {
-      text.addEventListener(ev, renderTester);
-      style.addEventListener(ev, renderTester);
-      size.addEventListener(ev, renderTester);
-    });
-    renderTester();
-
-    // Copy buttons on code samples
-    Array.prototype.forEach.call(document.querySelectorAll(".code-wrap"), function (wrap) {
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "copy";
-      btn.textContent = "Copy";
-      btn.addEventListener("click", function () { copy(wrap.querySelector("pre").textContent, btn, "Copy"); });
-      wrap.appendChild(btn);
-    });
-    function copy(value, btn, label) {
-      function done(ok) {
-        btn.textContent = ok ? "Copied" : "Copy failed";
-        setTimeout(function () { btn.textContent = label; }, 1500);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(value).then(function () { done(true); }, function () { done(false); });
-      } else { done(false); }
-    }
-
-    // Character browser
-    var loaded = false, all = [], current = null;
-    var blocksEl = document.getElementById("glyphBlocks");
-    var search = document.getElementById("glyphSearch");
-    var countEl = document.getElementById("glyphCount");
-    function hex(u) { var h = u.toString(16).toUpperCase(); while (h.length < 4) h = "0" + h; return h; }
-    function show(item, btn) {
-      current = item;
-      var ch = String.fromCodePoint(item.u);
-      document.getElementById("inspGlyph").textContent = item.combining ? "\u25CC" + ch : ch;
-      document.getElementById("inspName").textContent = item.name || "(no name)";
-      document.getElementById("inspCode").textContent = "U+" + hex(item.u);
-      document.getElementById("inspHtml").textContent = "&#x" + hex(item.u) + ";";
-      document.getElementById("inspBlock").textContent = item.block;
-      Array.prototype.forEach.call(blocksEl.querySelectorAll('[aria-pressed="true"]'), function (b) { b.setAttribute("aria-pressed", "false"); });
-      if (btn) btn.setAttribute("aria-pressed", "true");
-    }
-    document.getElementById("inspCopy").addEventListener("click", function () {
-      if (current) copy(String.fromCodePoint(current.u), this, "Copy character");
-    });
-    function renderGlyphs() {
-      var q = search.value.trim().toLowerCase();
-      var qHex = q.replace(/^u\+/, "").replace(/^0x/, "");
-      var shown = 0;
-      blocksEl.textContent = "";
-      var frag = document.createDocumentFragment();
-      var byBlock = {};
-      var order = [];
-      all.forEach(function (it) {
-        var ch = String.fromCodePoint(it.u);
-        var match = !q || it.name.toLowerCase().indexOf(q) !== -1 || ch === search.value.trim() ||
-          (/^[0-9a-f]{2,6}$/.test(qHex) && hex(it.u).toLowerCase() === qHex.padStart(4, "0")) ||
-          it.block.toLowerCase().indexOf(q) !== -1;
-        if (!match) return;
-        if (!byBlock[it.block]) { byBlock[it.block] = []; order.push(it.block); }
-        byBlock[it.block].push(it);
-        shown++;
-      });
-      order.forEach(function (name) {
-        var sec = document.createElement("div");
-        sec.className = "block";
-        var h = document.createElement("h3");
-        h.textContent = name + " ";
-        var small = document.createElement("small");
-        small.textContent = byBlock[name].length;
-        h.appendChild(small);
-        var grid = document.createElement("div");
-        grid.className = "grid";
-        byBlock[name].forEach(function (it) {
-          var b = document.createElement("button");
-          b.type = "button";
-          var ch = String.fromCodePoint(it.u);
-          b.textContent = it.combining ? "\u25CC" + ch : ch;
-          b.title = "U+" + hex(it.u) + " " + it.name;
-          b.setAttribute("aria-label", it.name || "U+" + hex(it.u));
-          b.setAttribute("aria-pressed", current && current.u === it.u ? "true" : "false");
-          b.addEventListener("click", function () { show(it, b); });
-          grid.appendChild(b);
-        });
-        sec.appendChild(h);
-        sec.appendChild(grid);
-        frag.appendChild(sec);
-      });
-      if (!shown) {
-        var p = document.createElement("p");
-        p.className = "muted";
-        p.textContent = "No characters match that search.";
-        frag.appendChild(p);
-      }
-      blocksEl.appendChild(frag);
-      countEl.textContent = shown.toLocaleString() + " of " + all.length.toLocaleString() + " characters";
-    }
-    var timer;
-    search.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(renderGlyphs, 120); });
-    function loadGlyphs() {
-      if (loaded) return;
-      loaded = true;
-      fetch("MLFonts/LandUIMonoTerminal-glyphs.json").then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        return r.json();
-      }).then(function (data) {
-        data.blocks.forEach(function (b) {
-          b.chars.forEach(function (c) {
-            all.push({ u: c[0], name: c[1], block: b.name, combining: b.name === "Combining Diacritical Marks" });
-          });
-        });
-        var n = all.length.toLocaleString();
-        document.getElementById("factCount").textContent = n;
-        document.getElementById("detailCount").textContent = n;
-        renderGlyphs();
-      }).catch(function () {
-        loaded = false;
-        blocksEl.innerHTML = '<p class="muted">The character list couldn\u2019t be loaded. Try reloading the page.</p>';
-      });
-    }
-
-    fromHash();
-  })();
+<script type="application/json" id="font-config">
+{
+ "glyphs": "MLFonts/LandUIMonoTerminal-glyphs.json",
+ "styles": [
+  {
+   "name": "Regular",
+   "weight": 400,
+   "style": "normal"
+  },
+  {
+   "name": "Bold",
+   "weight": 700,
+   "style": "normal"
+  },
+  {
+   "name": "Italic",
+   "weight": 400,
+   "style": "italic"
+  },
+  {
+   "name": "Bold Italic",
+   "weight": 700,
+   "style": "italic"
+  }
+ ]
+}
 </script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
 </body>
 </html>
