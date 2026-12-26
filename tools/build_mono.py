@@ -29,6 +29,7 @@ VERSION = "1.000"
 UPM = 2048
 W = 1232            # cell advance: 0.6 em
 ASC, DESC = 1984, -494   # cell top / bottom (line height 1.21 em, no line gap)
+BLEED = 8           # how far drawn shapes reach past the cell edge
 MIN_SB = 70         # smallest side bearing a glyph keeps inside its cell
 ITALIC_ANGLE = 9.0
 WEIGHTS = [400 + 25 * i for i in range(21)]   # 400..900, x sources
@@ -106,7 +107,8 @@ class Source:
         sub.populate(glyphs=names)
         sub.subset(full)
         self.var = full
-        SERIF_I.update(self.cmap[u] for u in i_names() if u in self.cmap)
+        SERIF_I.update(self.cmap[u] for u in lower_names(("i", "\u0131"), skip=(0x012F,)) if u in self.cmap)
+        SERIF_FLAG.update(self.cmap[u] for u in lower_names(("l", "j", "\u0237"), skip=(0x0142,)) if u in self.cmap)
         self.inst = {}
         for w in WEIGHTS:
             f = instancer.instantiateVariableFont(full, {"wght": w, "opsz": 14}, inplace=False)
@@ -156,39 +158,46 @@ def fit_glyph(src, name, base_w):
     else:
         mid = (max(xs) + min(xs)) / 2.0   # zero-width marks and condensed glyphs: centre the ink
     out = [(round((x - mid) * s + W / 2), y) for (x, _), (_, y) in zip(cx, c0)]
-    if name in SERIF_I:
-        out, ends, flags = add_i_serifs(out, ends, flags, src.stems[base_w])
+    if name in SERIF_I or name in SERIF_FLAG:
+        out, ends, flags = add_serifs(out, ends, flags, src.stems[base_w], name in SERIF_I)
     return out, ends, flags
 
 
-def i_names():
-    names = set()
+def lower_names(bases, skip=()):
+    out = set()
     for u in range(0x20, 0x2000):
         base = unicodedata.normalize("NFD", chr(u))[0]
-        if base in ("i", "\u0131") and unicodedata.category(chr(u)) == "Ll" and u != 0x012F:
-            names.add(u)
-    return names
+        if base in bases and unicodedata.category(chr(u)) == "Ll" and u not in skip:
+            out.add(u)
+    return out
 
 
-SERIF_I = set()   # glyph names, filled in by Source
+SERIF_I = set()      # glyph names that get a foot and a top-left flag (i)
+SERIF_FLAG = set()   # glyph names that get only a top-left flag (l, j)
 
 
-def add_i_serifs(coords, ends, flags, stem_w):
-    """Give a lowercase i a foot and a top-left flag, as terminal fonts do."""
-    start, stem = 0, None
+def add_serifs(coords, ends, flags, stem_w, foot):
+    """Add a top-left flag, and a foot if asked, so narrow letters fill their cell.
+
+    The stem is the tallest contour; its left edge is read at the top, so a
+    tail or hook lower down doesn't move the flag."""
+    start, best = 0, None
     for e in ends:
         pts = coords[start:e + 1]
         ys = [p[1] for p in pts]
-        xs = [p[0] for p in pts]
-        if abs(min(ys)) < 20 and max(ys) > 800:
-            stem = (min(xs), max(xs), max(ys))
+        h = max(ys) - min(ys)
+        if best is None or h > best[0]:
+            best = (h, pts, max(ys))
         start = e + 1
-    if not stem:
+    if not best or best[0] < 600:
         return coords, ends, flags
-    x0, x1, top = stem
+    _, pts, top = best
+    x0 = min(x for x, y in pts if y >= top - 40)
     t = round(stem_w * 0.82)
-    foot = round(W * 0.31)
-    rects = [(W / 2 - foot, 0, W / 2 + foot, t), (x0 - round(W * 0.2), top - t, x1, top)]
+    rects = [(x0 - round(W * 0.2), top - t, x0 + stem_w, top)]
+    if foot:
+        half = round(W * 0.31)
+        rects.append((W / 2 - half, 0, W / 2 + half, t))
     coords, ends, flags = list(coords), list(ends), list(flags)
     for a, b, c, d in rects:
         coords += [(round(a), b), (round(a), d), (round(c), d), (round(c), b)]
@@ -212,6 +221,12 @@ class Shapes:
         self.polys.append([(round(x), round(y)) for x, y in pts])
 
     def rect(self, x0, y0, x1, y1):
+        # Edges on the cell border reach a hair past it, so neighbouring
+        # cells overlap instead of leaving a seam in browsers.
+        x0 = x0 - BLEED if x0 <= 0 else x0
+        x1 = x1 + BLEED if x1 >= W else x1
+        y0 = y0 - BLEED if y0 <= DESC else y0
+        y1 = y1 + BLEED if y1 >= ASC else y1
         if x1 - x0 > 0.5 and y1 - y0 > 0.5:
             self.poly([(x0, y0), (x0, y1), (x1, y1), (x1, y0)])
 
@@ -541,13 +556,48 @@ def build(src, style):
     head = fb.font["head"]
     head.macStyle = (1 if bold else 0) | (2 if italic else 0)
     head.fontRevision = float(VERSION)
+    # Fixed timestamp (2026-12-26) so rebuilding gives byte-identical files.
+    from fontTools.misc.timeTools import timestampFromString
+    head.created = head.modified = timestampFromString("Sat Dec 26 00:00:00 2026")
+    fb.font.recalcTimestamp = False
     path = os.path.join(OUT, ps + ".ttf")
     fb.save(path)
     print("wrote", path, len(order), "glyphs", file=sys.stderr)
     return path
 
 
+BLOCKS = [("Basic Latin", 0x20, 0x7F), ("Latin-1 Supplement", 0xA0, 0xFF), ("Latin Extended-A", 0x100, 0x17F),
+          ("Latin Extended-B", 0x180, 0x24F), ("IPA Extensions", 0x250, 0x2AF), ("Spacing Modifier Letters", 0x2B0, 0x2FF),
+          ("Combining Diacritical Marks", 0x300, 0x36F), ("Greek and Coptic", 0x370, 0x3FF), ("Cyrillic", 0x400, 0x4FF),
+          ("Latin Extended Additional", 0x1E00, 0x1EFF), ("General Punctuation", 0x2000, 0x206F),
+          ("Superscripts and Subscripts", 0x2070, 0x209F), ("Currency Symbols", 0x20A0, 0x20CF),
+          ("Letterlike Symbols", 0x2100, 0x214F), ("Number Forms", 0x2150, 0x218F), ("Arrows", 0x2190, 0x21FF),
+          ("Mathematical Operators", 0x2200, 0x22FF), ("Miscellaneous Technical", 0x2300, 0x23FF),
+          ("Control Pictures", 0x2400, 0x243F), ("Box Drawing", 0x2500, 0x257F), ("Block Elements", 0x2580, 0x259F),
+          ("Geometric Shapes", 0x25A0, 0x25FF), ("Symbols and Dingbats", 0x2600, 0x27BF),
+          ("Miscellaneous Symbols and Arrows", 0x2B00, 0x2BFF), ("Powerline", 0xE0B0, 0xE0B3), ("Specials", 0xFFF0, 0xFFFF)]
+POWERLINE_NAMES = {0xE0B0: "POWERLINE RIGHT SOLID ARROW", 0xE0B1: "POWERLINE RIGHT THIN ARROW",
+                   0xE0B2: "POWERLINE LEFT SOLID ARROW", 0xE0B3: "POWERLINE LEFT THIN ARROW"}
+
+
+def write_glyph_list(path):
+    """Characters in the font, grouped by Unicode block, for the website's glyph browser."""
+    import json
+    cmap = TTFont(path).getBestCmap()
+    blocks = []
+    for name, lo, hi in BLOCKS:
+        chars = [[u, POWERLINE_NAMES.get(u) or unicodedata.name(chr(u), "")]
+                 for u in sorted(cmap) if lo <= u <= hi and u != 0x20]
+        if chars:
+            blocks.append({"name": name, "chars": chars})
+    out = os.path.join(OUT, PS_FAMILY + "-glyphs.json")
+    with open(out, "w") as f:
+        json.dump({"family": FAMILY, "version": VERSION, "count": sum(len(b["chars"]) for b in blocks),
+                   "blocks": blocks}, f, separators=(",", ":"))
+    print("wrote", out, file=sys.stderr)
+
+
 if __name__ == "__main__":
     src = Source()
-    for style in ("Regular", "Bold", "Italic", "Bold Italic"):
-        build(src, style)
+    paths = [build(src, style) for style in ("Regular", "Bold", "Italic", "Bold Italic")]
+    write_glyph_list(paths[0])

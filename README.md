@@ -4,7 +4,7 @@ Fonts in `MLFonts/`:
 
 - **LandUIPro** (`LandUIPro.ttf`), variable font derived from Inter.
 - **LandUIHr** (`LandUIHr.otf`).
-- **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors.
+- **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors. Its page on the site is `landui-mono-terminal.html`; the build script also writes `LandUIMonoTerminal-glyphs.json`, the character list that page shows.
 
 ## LandUI Mono Terminal
 

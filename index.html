@@ -11,7 +11,7 @@
   /* Preview the downloadable fonts if the files sit next to this page.
      If a file is missing, the specimen falls back to Inter. */
   @font-face { font-family: "LandUIPro"; src: local("LandUIPro"), url("MLFonts/LandUIPro.ttf") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
-  @font-face { font-family: "LandUI Mono Terminal"; src: local("LandUI Mono Terminal"), url("MLFonts/LandUIMonoTerminal-Regular.ttf") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
+  @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Regular.ttf") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
   @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Bold.ttf") format("truetype"); font-weight: bold; font-style: normal; font-display: swap; }
   @font-face { font-family: "LandUIHr"; src: local("LandUIHr"), url("MLFonts/LandUIHr.otf") format("opentype"); font-weight: normal; font-style: normal; font-display: swap; }
 
@@ -72,8 +72,10 @@
   .specimen .small { margin: 0; color: var(--muted); font-size: 1rem; }
   .pro { font-family: "LandUIPro", "Inter", sans-serif; font-weight: normal; font-synthesis: none; }
   .mono { font-family: "LandUI Mono Terminal", ui-monospace, monospace; font-weight: normal; font-synthesis: none; }
-  .term { background: #111a16; color: #d7e2dc; border-radius: 8px; padding: 14px 16px; margin: 0; font-size: 0.95rem; line-height: 1.21; overflow-x: auto; white-space: pre; }
-  .term b { color: #3ddc9f; font-weight: bold; }
+  .card-link { color: inherit; text-decoration: none; gap: 24px; transition: border-color 0.15s ease, transform 0.15s ease; }
+  .card-link:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card-link .big { font-size: 2.6rem; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
+  @media (prefers-reduced-motion: reduce) { .card-link, .card-link:hover { transition: none; transform: none; } }
   .hr { font-family: "LandUIHr", "Inter", sans-serif; font-weight: normal; font-synthesis: none; }
   .status { font-size: 0.85rem; margin: 0 0 12px; color: var(--muted); }
   .status.ok { color: var(--accent); }
@@ -156,24 +158,10 @@
       </div>
       <a class="btn" href="MLFonts/LandUIHr.otf" download>Download LandUIHr.otf</a>
     </article>
-    <article class="card">
+    <a class="card card-link" href="landui-mono-terminal.html" aria-label="LandUI Mono Terminal: see styles, characters and downloads">
       <h2>LandUI Mono Terminal</h2>
-      <p class="meta">TrueType &middot; .ttf &middot; Regular, Bold, Italic, Bold Italic</p>
-      <p class="status" id="statusMono">Loading preview...</p>
-      <input class="card-input" type="text" autocomplete="off" value="Il1| O0o {[()]} =>" aria-label="Type text to preview LandUI Mono Terminal" data-target="prevMono">
-      <div class="specimen">
-        <p class="big mono" id="prevMono">Il1| O0o {[()]} =&gt;</p>
-<pre class="term mono"><b>user@host</b>:~/src$ ls -la
-┌──────┬───────┐
-│ name │ size  │
-├──────┼───────┤
-│ a.ts │ 1.2kB │
-└──────┴───────┘ ▁▂▃▅▇█</pre>
-        <p class="small">LandUI Pro rebuilt as a monospaced font for terminals and code: every character takes one cell, box drawing lines join up, and I, l, 1, 0 and O are easy to tell apart.</p>
-      </div>
-      <a class="btn" href="MLFonts/LandUIMonoTerminal.zip" download>Download all 4 styles (.zip)</a>
-      <a class="ext-link" href="MLFonts/LandUIMonoTerminal-Regular.ttf" download>Regular only (.ttf)</a>
-    </article>
+      <p class="big mono">Il1| O0o {[()]} =&gt;</p>
+    </a>
     <article class="card">
       <h2>Install LandUI Fonts</h2>
       <p class="meta">Configuration profile &middot; .mobileconfig</p>
@@ -294,7 +282,6 @@
   try {
     check("LandUIPro", "statusPro", "LandUIPro");
     check("LandUIHr", "statusHr", "LandUIHr");
-    check("LandUI Mono Terminal", "statusMono", "LandUI Mono Terminal");
   } catch (e) {}
 </script>
 </body>
