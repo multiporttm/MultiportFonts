@@ -11,6 +11,8 @@
   /* Preview the downloadable fonts if the files sit next to this page.
      If a file is missing, the specimen falls back to Inter. */
   @font-face { font-family: "LandUIPro"; src: local("LandUIPro"), url("MLFonts/LandUIPro.ttf") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
+  @font-face { font-family: "LandUI Mono Terminal"; src: local("LandUI Mono Terminal"), url("MLFonts/LandUIMonoTerminal-Regular.ttf") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
+  @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Bold.ttf") format("truetype"); font-weight: bold; font-style: normal; font-display: swap; }
   @font-face { font-family: "LandUIHr"; src: local("LandUIHr"), url("MLFonts/LandUIHr.otf") format("opentype"); font-weight: normal; font-style: normal; font-display: swap; }
 
   :root {
@@ -69,6 +71,9 @@
   .specimen .big { font-size: 2.6rem; line-height: 1.1; margin: 0 0 12px; word-break: break-word; }
   .specimen .small { margin: 0; color: var(--muted); font-size: 1rem; }
   .pro { font-family: "LandUIPro", "Inter", sans-serif; font-weight: normal; font-synthesis: none; }
+  .mono { font-family: "LandUI Mono Terminal", ui-monospace, monospace; font-weight: normal; font-synthesis: none; }
+  .term { background: #111a16; color: #d7e2dc; border-radius: 8px; padding: 14px 16px; margin: 0; font-size: 0.95rem; line-height: 1.21; overflow-x: auto; white-space: pre; }
+  .term b { color: #3ddc9f; font-weight: bold; }
   .hr { font-family: "LandUIHr", "Inter", sans-serif; font-weight: normal; font-synthesis: none; }
   .status { font-size: 0.85rem; margin: 0 0 12px; color: var(--muted); }
   .status.ok { color: var(--accent); }
@@ -123,7 +128,7 @@
 <main>
   <section class="hero wrap">
     <h1>Fonts for interfaces that ship.</h1>
-    <p>Download LandUIPro and LandUIHr, free to grab and ready to drop into your project.</p>
+    <p>Download LandUIPro, LandUIHr and LandUI Mono Terminal, free to grab and ready to drop into your project.</p>
   </section>
 
   <section class="wrap fonts" id="fonts">
@@ -152,6 +157,24 @@
       <a class="btn" href="MLFonts/LandUIHr.otf" download>Download LandUIHr.otf</a>
     </article>
     <article class="card">
+      <h2>LandUI Mono Terminal</h2>
+      <p class="meta">TrueType &middot; .ttf &middot; Regular, Bold, Italic, Bold Italic</p>
+      <p class="status" id="statusMono">Loading preview...</p>
+      <input class="card-input" type="text" autocomplete="off" value="Il1| O0o {[()]} =>" aria-label="Type text to preview LandUI Mono Terminal" data-target="prevMono">
+      <div class="specimen">
+        <p class="big mono" id="prevMono">Il1| O0o {[()]} =&gt;</p>
+<pre class="term mono"><b>user@host</b>:~/src$ ls -la
+┌──────┬───────┐
+│ name │ size  │
+├──────┼───────┤
+│ a.ts │ 1.2kB │
+└──────┴───────┘ ▁▂▃▅▇█</pre>
+        <p class="small">LandUI Pro rebuilt as a monospaced font for terminals and code: every character takes one cell, box drawing lines join up, and I, l, 1, 0 and O are easy to tell apart.</p>
+      </div>
+      <a class="btn" href="MLFonts/LandUIMonoTerminal.zip" download>Download all 4 styles (.zip)</a>
+      <a class="ext-link" href="MLFonts/LandUIMonoTerminal-Regular.ttf" download>Regular only (.ttf)</a>
+    </article>
+    <article class="card">
       <h2>Install LandUI Fonts</h2>
       <p class="meta">Configuration profile &middot; .mobileconfig</p>
       <div class="specimen">
@@ -177,6 +200,7 @@
           <select id="cmpFontA" aria-label="Choose font">
             <option selected value="'LandUIPro', 'Inter', sans-serif">LandUIPro</option>
             <option value="'LandUIHr', 'Inter', sans-serif">LandUIHr</option>
+            <option value="'LandUI Mono Terminal', monospace">LandUI Mono Terminal</option>
             <option value="'Inter', sans-serif">Inter</option>
             <option value="Arial, Helvetica, sans-serif">Arial</option>
             <option value="Georgia, serif">Georgia</option>
@@ -190,6 +214,7 @@
           <select id="cmpFontB" aria-label="Choose font">
             <option value="'LandUIPro', 'Inter', sans-serif">LandUIPro</option>
             <option selected value="'LandUIHr', 'Inter', sans-serif">LandUIHr</option>
+            <option value="'LandUI Mono Terminal', monospace">LandUI Mono Terminal</option>
             <option value="'Inter', sans-serif">Inter</option>
             <option value="Arial, Helvetica, sans-serif">Arial</option>
             <option value="Georgia, serif">Georgia</option>
@@ -269,6 +294,7 @@
   try {
     check("LandUIPro", "statusPro", "LandUIPro");
     check("LandUIHr", "statusHr", "LandUIHr");
+    check("LandUI Mono Terminal", "statusMono", "LandUI Mono Terminal");
   } catch (e) {}
 </script>
 </body>
