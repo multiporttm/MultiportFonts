@@ -144,6 +144,10 @@ load ▁▂▃▅▇█▇▅▃▂▁▂▃▅▆▇</pre>
           <p>Download the zip from this page and unzip it. Install all four files, so terminals can use bold and italic too.</p>
           <h3>macOS</h3>
           <p>Double-click the four <code>.ttf</code> files (select them all first) and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/LandUI*</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
           <h3>Windows</h3>
           <p>Right-click the four <code>.ttf</code> files (select them all first) and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
           <h3>Linux</h3>
