@@ -4,12 +4,18 @@ Fonts in `MLFonts/`:
 
 - **LandUIPro** (`LandUIPro.ttf`), variable font derived from Inter.
 - **LandUIHr** (`LandUIHr.otf`).
-- **Inter** (`Inter-Variable.ttf`, `Inter-Variable-Italic.ttf`, both in `Inter.zip`), the official, unchanged Inter 4.001 by Rasmus Andersson and the Inter Project Authors, hosted under its own license in `Inter-OFL.txt`.
+- Open-source fonts by other designers, hosted unchanged, each with its own license file (`<Name>-OFL.txt`) and a zip with both:
+  - **Inter** (`Inter-Variable.ttf`, `Inter-Variable-Italic.ttf`), by Rasmus Andersson and the Inter Project Authors.
+  - **Roboto** (`Roboto-Variable*.ttf`), by Christian Robertson for Google.
+  - **Google Sans** (`GoogleSans-Variable*.ttf`), by Google.
+  - **Geist** (`Geist-Variable*.ttf`), by Vercel and Basement.studio.
+  - **Comfortaa** (`Comfortaa-Variable.ttf`), by Johan Aakerlund. Its license reserves the name "Comfortaa", so a changed version needs a new name.
+  - **Paper Mono** (`PaperMono-Variable.ttf`), by Paper.
 - **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors.
 
 ## Website
 
-`index.html` lists the fonts. Each card opens that font's own page: `landui-pro.html`, `landui-hr.html`, `landui-mono-terminal.html` and `inter.html`. The pages share `assets/font-page.css` and `assets/font-page.js`, and each one describes its font (styles, sliders, OpenType features) in a `font-config` block near the end.
+`index.html` lists the fonts. Each card opens that font's own page: `landui-pro.html`, `landui-hr.html`, `landui-mono-terminal.html`, `inter.html`, `roboto.html`, `google-sans.html`, `geist.html`, `comfortaa.html` and `paper-mono.html`. The pages share `assets/font-page.css` and `assets/font-page.js`, and each one describes its font (styles, sliders, OpenType features) in a `font-config` block near the end.
 
 The character tab on each page reads `MLFonts/<font>-glyphs.json`. After changing a font, regenerate its list:
 
@@ -47,4 +53,4 @@ cd MLFonts && zip -X LandUIMonoTerminal.zip LandUIMonoTerminal-*.ttf OFL.txt
 
 ## License
 
-LandUIPro and LandUI Mono Terminal are under the SIL Open Font License 1.1; see `MLFonts/OFL.txt`. Inter is under the same license, with its own notice in `MLFonts/Inter-OFL.txt`.
+LandUIPro and LandUI Mono Terminal are under the SIL Open Font License 1.1; see `MLFonts/OFL.txt`. The open-source fonts are under the same license, each with its own notice in `MLFonts/<Name>-OFL.txt`. Only add fonts whose license allows sharing them; commercial fonts like Arial, Helvetica, Proxima Nova and Times New Roman don't.

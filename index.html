@@ -7,6 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<!-- Just the letters the card previews use, so the page stays light. -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto&family=Google+Sans&family=Geist&family=Comfortaa&text=AaBbCc123&display=swap" rel="stylesheet">
 <style>
   /* Preview the downloadable fonts if the files sit next to this page.
      If a file is missing, the specimen falls back to Inter. */
@@ -14,6 +16,7 @@
   @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Regular.ttf") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
   @font-face { font-family: "LandUI Mono Terminal"; src: url("MLFonts/LandUIMonoTerminal-Bold.ttf") format("truetype"); font-weight: bold; font-style: normal; font-display: swap; }
   @font-face { font-family: "Inter File"; src: url("MLFonts/Inter-Variable.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Paper Mono File"; src: url("MLFonts/PaperMono-Variable.ttf") format("truetype"); font-weight: 100 800; font-style: normal; font-display: swap; }
   @font-face { font-family: "LandUIHr"; src: local("LandUIHr"), url("MLFonts/LandUIHr.otf") format("opentype"); font-weight: normal; font-style: normal; font-display: swap; }
 
   :root {
@@ -64,7 +67,15 @@
   }
   .hero p { max-width: 52ch; color: var(--muted); font-size: 1.15rem; margin: 0; }
 
-  .fonts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; padding: 24px 0 64px; }
+  .fonts { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; padding: 8px 0 48px; }
+  .group-title { font-size: 1.6rem; letter-spacing: -0.02em; margin: 16px 0 4px; }
+  .group-note { color: var(--muted); margin: 0 0 8px; }
+  .card-link .sample { font-weight: normal; font-synthesis: none; }
+  .f-roboto { font-family: "Roboto", sans-serif; }
+  .f-gsans { font-family: "Google Sans", sans-serif; }
+  .f-geist { font-family: "Geist", sans-serif; }
+  .f-comfortaa { font-family: "Comfortaa", sans-serif; }
+  .f-papermono { font-family: "Paper Mono File", monospace; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; }
   .card h2 { margin: 0 0 4px; font-size: 1.5rem; letter-spacing: -0.02em; }
   .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 20px; }
@@ -128,22 +139,19 @@
 <main>
   <section class="hero wrap">
     <h1>Fonts for interfaces that ship.</h1>
-    <p>Download LandUIPro, LandUIHr, LandUI Mono Terminal and Inter, free to grab and ready to drop into your project.</p>
+    <p>Download Multiport&rsquo;s LandUI fonts and popular open-source fonts like Inter, Roboto and Geist, free to grab and ready to drop into your project.</p>
   </section>
 
-  <section class="wrap fonts" id="fonts">
+  <section class="wrap" id="fonts">
+    <h2 class="group-title">Multiport fonts</h2>
+    <div class="fonts">
     <a class="card card-link" href="landui-pro.html" aria-label="LandUIPro: see weights, characters and downloads">
       <h2>LandUIPro</h2>
       <p class="big pro">Aa Bb Cc 123</p>
     </a>
-
     <a class="card card-link" href="landui-hr.html" aria-label="LandUIHr: see characters and downloads">
       <h2>LandUIHr</h2>
       <p class="big hr">Aa Bb Cc 123</p>
-    </a>
-    <a class="card card-link" href="inter.html" aria-label="Inter: see weights, characters and downloads">
-      <h2>Inter</h2>
-      <p class="big interf">Aa Bb Cc 123</p>
     </a>
     <a class="card card-link" href="landui-mono-terminal.html" aria-label="LandUI Mono Terminal: see styles, characters and downloads">
       <h2>LandUI Mono Terminal</h2>
@@ -157,6 +165,36 @@
       </div>
       <a class="btn" href="/MLFonts/AdditionalFiles/Profiles/LandUIProfile.mobileconfig">Install LandUI Fonts</a>
     </article>
+    </div>
+
+    <h2 class="group-title">Open-source fonts</h2>
+    <p class="group-note">Popular free fonts by other designers, hosted here unchanged under their own open licenses.</p>
+    <div class="fonts">
+    <a class="card card-link" href="inter.html" aria-label="Inter: see weights, characters and downloads">
+      <h2>Inter</h2>
+      <p class="big interf">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="roboto.html" aria-label="Roboto: see weights, characters and downloads">
+      <h2>Roboto</h2>
+      <p class="big sample f-roboto">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="google-sans.html" aria-label="Google Sans: see weights, characters and downloads">
+      <h2>Google Sans</h2>
+      <p class="big sample f-gsans">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="geist.html" aria-label="Geist: see weights, characters and downloads">
+      <h2>Geist</h2>
+      <p class="big sample f-geist">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="comfortaa.html" aria-label="Comfortaa: see weights, characters and downloads">
+      <h2>Comfortaa</h2>
+      <p class="big sample f-comfortaa">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="paper-mono.html" aria-label="Paper Mono: see weights, characters and downloads">
+      <h2>Paper Mono</h2>
+      <p class="big sample f-papermono">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    </div>
   </section>
   <section class="wrap compare" id="compare">
     <h2>Compare Fonts</h2>
