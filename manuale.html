@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuale · Multiport Fonts</title>
+<meta name="description" content="Manuale: A serif font by Omnibus-Type. Free download under the Open Font License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/font-page.css">
+<style>
+  @font-face { font-family: "Manuale File"; src: url("MLFonts/Manuale-Variable.ttf") format("truetype"); font-weight: 300 800; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Manuale File"; src: url("MLFonts/Manuale-Variable-Italic.ttf") format("truetype"); font-weight: 300 800; font-style: italic; font-display: swap; }
+  :root { --font: "Manuale File", serif; --baseline: 121px; --title-weight: 700; }
+  .ui-sample { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; font-family: var(--font); }
+  .ui-sample .tile { border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--bg); }
+  .ui-sample .k { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .ui-sample .v { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-feature-settings: "tnum" 1; }
+  .ui-sample .d { font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Multiport Fonts</a>
+    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Manuale</h1>
+    <p>Manuale is a serif font by Omnibus-Type. Variable weight from Light to ExtraBold, with italics. It covers Latin and Vietnamese.</p>
+    <ul class="facts">
+      <li>Variable</li>
+      <li>Weights <strong>300&ndash;800</strong></li>
+      <li>With <strong>italic</strong></li>
+      <li><strong data-char-count>654</strong> characters</li>
+      <li>Version <strong>1.002</strong></li>
+      <li>License <strong>OFL 1.1</strong></li>
+      <li>By <strong>Omnibus-Type</strong></li>
+    </ul>
+  </section>
+
+  <div class="layout">
+    <div>
+      <div class="tabs" role="tablist" aria-label="Manuale">
+        <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
+        <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
+        <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
+        <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
+      </div>
+
+      <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <div class="panel">
+          <h2>Type tester</h2>
+          <div class="controls">
+            <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
+            <select id="testStyle" aria-label="Style"></select>
+          </div>
+          <div class="size-row">
+            <label for="testSize">Size</label>
+            <input id="testSize" type="range" min="10" max="120" value="40">
+            <span id="testSizeVal">40px</span>
+          </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
+          <div id="testerRows"></div>
+        </div>
+
+        <div class="panel">
+          <h2>In a story</h2>
+          <div class="paragraph face">
+            <h3 style="font-weight:700;font-size:2rem;line-height:1.15;margin:0 0 12px">The quiet art of setting type</h3>
+            <p style="margin:0 0 12px">Good type disappears. The reader never notices the shapes of the letters, only the ideas they carry, line after line and page after page.</p>
+            <p style="margin:0">A serif's small strokes guide the eye along each line, which is why serifs have filled books and newspapers for five hundred years.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
+        <div class="panel">
+          <h2>Characters</h2>
+          <div class="glyph-tools">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
+            <span class="count" id="glyphCount" aria-live="polite"></span>
+          </div>
+          <div class="inspector" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
+            <dl>
+              <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
+              <dt>Code point</dt><dd id="inspCode">U+0041</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
+              <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
+              <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
+            </dl>
+          </div>
+          <p class="muted" style="font-size:0.88rem">The dashed line is the baseline.</p>
+          <div id="glyphBlocks"><p class="muted">Loading characters...</p></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
+        <div class="panel">
+          <h2>Install on your computer</h2>
+          <h3>macOS</h3>
+          <p>Double-click <code>Manuale-Variable.ttf</code> and <code>Manuale-Variable-Italic.ttf</code> and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/Manuale-Variable*.ttf</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
+          <h3>Windows</h3>
+          <p>Right-click <code>Manuale-Variable.ttf</code> and <code>Manuale-Variable-Italic.ttf</code> and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <h3>Linux</h3>
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
+cp Manuale-Variable*.ttf ~/.local/share/fonts/
+fc-cache -f</pre></div>
+        </div>
+
+        <div class="panel">
+          <h2>Use it on a website</h2>
+          <h3>From Google Fonts</h3>
+          <div class="code-wrap"><pre class="code">&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Manuale:ital,wght@0,300..800;1,300..800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Manuale&quot;, serif;
+}</pre></div>
+          <h3>With Fontsource (npm)</h3>
+          <div class="code-wrap"><pre class="code">npm install @fontsource-variable/manuale</pre></div>
+          <div class="code-wrap"><pre class="code">import &quot;@fontsource-variable/manuale&quot;;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Manuale Variable&quot;, serif;
+}</pre></div>
+          <h3>Self-hosted</h3>
+          <p>Copy <code>Manuale-Variable.ttf</code> and <code>Manuale-Variable-Italic.ttf</code> into your site, for example into a <code>/fonts</code> folder, and add:</p>
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;Manuale&quot;;
+  src: url(&quot;/fonts/Manuale-Variable.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Manuale&quot;;
+  src: url(&quot;/fonts/Manuale-Variable-Italic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 300 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  font-family: &quot;Manuale&quot;, serif;
+}</pre></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+        <div class="panel">
+          <h2>About this font</h2>
+          <table>
+            <tr><th>Family</th><td>Manuale</td></tr>
+            <tr><th>Designer</th><td>Omnibus-Type</td></tr>
+            <tr><th>Category</th><td>Serif</td></tr>
+            <tr><th>Type</th><td>Variable font: weight 300 to 800, with a separate italic</td></tr>
+            <tr><th>Styles</th><td>Light, Regular, Medium, SemiBold, Bold, ExtraBold, each with an italic</td></tr>
+            <tr><th>Version</th><td>1.002</td></tr>
+            <tr><th>Characters</th><td><span data-char-count>654</span> in the upright file</td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 389 KB in all</td></tr>
+            <tr><th>License</th><td><a href="MLFonts/Manuale-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
+            <tr><th>Official page</th><td><a href="https://fonts.google.com/specimen/Manuale" target="_blank" rel="noopener">fonts.google.com/specimen/Manuale</a></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>About this copy</h2>
+          <p style="margin:0">These are the official Manuale files, unchanged, hosted here under the Open Font License. </p>
+        </div>
+        <div class="panel">
+          <h2>OpenType features</h2>
+          <p>Turn these on in the type tester under <strong>OpenType features</strong>, or in CSS with <code>font-feature-settings</code>.</p>
+          <table>
+            <tr><th><code>tnum</code></th><td>Tabular numbers</td></tr>
+            <tr><th><code>pnum</code></th><td>Proportional numbers</td></tr>
+            <tr><th><code>lnum</code></th><td>Lining numbers</td></tr>
+            <tr><th><code>onum</code></th><td>Oldstyle numbers</td></tr>
+            <tr><th><code>zero</code></th><td>Slashed zero</td></tr>
+            <tr><th><code>frac</code></th><td>Fractions</td></tr>
+            <tr><th><code>case</code></th><td>Case-sensitive forms</td></tr>
+            <tr><th><code>sups</code></th><td>Superscript</td></tr>
+            <tr><th><code>subs</code></th><td>Subscript</td></tr>
+            <tr><th><code>ordn</code></th><td>Ordinals</td></tr>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <aside class="side" aria-label="Download">
+      <div class="panel">
+        <a class="btn" href="MLFonts/Manuale.zip" download>Download Manuale (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Manuale-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Manuale-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Manuale" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Manuale-OFL.txt">OFL license</a>. Manuale is by Omnibus-Type.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+</footer>
+
+<script type="application/json" id="font-config">
+{
+ "glyphs": "MLFonts/Manuale-glyphs.json",
+ "allLabel": "All styles",
+ "styles": [
+  {
+   "name": "Light",
+   "weight": 300,
+   "style": "normal"
+  },
+  {
+   "name": "Regular",
+   "weight": 400,
+   "style": "normal"
+  },
+  {
+   "name": "Medium",
+   "weight": 500,
+   "style": "normal"
+  },
+  {
+   "name": "SemiBold",
+   "weight": 600,
+   "style": "normal"
+  },
+  {
+   "name": "Bold",
+   "weight": 700,
+   "style": "normal"
+  },
+  {
+   "name": "ExtraBold",
+   "weight": 800,
+   "style": "normal"
+  },
+  {
+   "name": "Italic",
+   "weight": 400,
+   "style": "italic"
+  },
+  {
+   "name": "Bold Italic",
+   "weight": 700,
+   "style": "italic"
+  }
+ ],
+ "axes": [
+  {
+   "tag": "wght",
+   "name": "Weight",
+   "min": 300,
+   "max": 800,
+   "value": 400
+  }
+ ],
+ "features": [
+  [
+   "tnum",
+   "Tabular numbers"
+  ],
+  [
+   "pnum",
+   "Proportional numbers"
+  ],
+  [
+   "lnum",
+   "Lining numbers"
+  ],
+  [
+   "onum",
+   "Oldstyle numbers"
+  ],
+  [
+   "zero",
+   "Slashed zero"
+  ],
+  [
+   "frac",
+   "Fractions"
+  ],
+  [
+   "case",
+   "Case-sensitive forms"
+  ],
+  [
+   "sups",
+   "Superscript"
+  ],
+  [
+   "subs",
+   "Subscript"
+  ],
+  [
+   "ordn",
+   "Ordinals"
+  ]
+ ]
+}
+</script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
+</body>
+</html>

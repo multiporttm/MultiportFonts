@@ -4,7 +4,8 @@ Fonts in `MLFonts/`:
 
 - **LandUIPro** (`LandUIPro.ttf`), variable font derived from Inter.
 - **LandUIHr** (`LandUIHr.otf`).
-- 97 open-source fonts by other designers (Inter, Roboto, JetBrains Mono, Noto and many more), hosted unchanged. Each has its own license file (`<Name>-OFL.txt`, or `MaterialIcons-LICENSE.txt` for Material Icons, which is Apache 2.0), a zip, a character list (`<Name>-glyphs.json`) and a page (`<name>.html`). Most come from the Google Fonts repository; Paper Mono comes from its own repository.
+- 935 open-source fonts by other designers (Inter, Roboto, JetBrains Mono, Noto and many more), hosted unchanged. Each has its own license file (`<Name>-OFL.txt`; a few use Apache 2.0 or the Ubuntu Font Licence, with `-LICENSE.txt` or `-UFL.txt`), a character list (`<Name>-glyphs.json`), a page (`<name>.html`) and, for families with more than one file, a zip. Almost all come from the Google Fonts repository; Paper Mono and Material Icons come from their own repositories.
+- The site is served by Cloudflare Pages, which takes files of at most 25 MiB and at most 20,000 files in all. Chiron GoRound TC's font file is 51 MB, so the site keeps only a compressed web copy (`ChironGoRoundTC-Variable.woff2`) for its preview, and its page sends downloads to Google Fonts. Shippori Mincho B1's files are listed one by one, because their zip would be over the limit.
 - **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors.
 
 ## Website
