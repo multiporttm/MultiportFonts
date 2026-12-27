@@ -156,3 +156,4 @@
   .paragraph h3 { font-size: 2rem; line-height: 1.15; margin: 0 0 10px; }
   .note { border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; margin: 0 0 16px; color: var(--muted); }
 
+.show-more { margin-top: 12px; }

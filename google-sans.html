@@ -57,6 +57,7 @@
       </div>
 
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <p class="note">This font is large (10.1 MB), so it can take a moment to load.</p>
         <div class="panel">
           <h2>Type tester</h2>
           <div class="controls">
@@ -120,7 +121,7 @@
           <h3>macOS</h3>
           <p>Double-click <code>GoogleSans-Variable.ttf</code> and <code>GoogleSans-Variable-Italic.ttf</code> and click <strong>Install</strong> in Font Book.</p>
           <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
-          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/LandUI*</pre></div>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/GoogleSans-Variable*.ttf</pre></div>
           <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
           <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
           <h3>Windows</h3>
@@ -173,12 +174,13 @@ body {
           <table>
             <tr><th>Family</th><td>Google Sans</td></tr>
             <tr><th>Designer</th><td>Google</td></tr>
+            <tr><th>Category</th><td>Sans-serif</td></tr>
             <tr><th>Type</th><td>Variable font: weight 400 to 700, optical size 17 to 18, grade -50 to 200, with a separate italic</td></tr>
-            <tr><th>Named weights</th><td>Regular, Medium, Bold, each with an italic</td></tr>
+            <tr><th>Styles</th><td>Regular, Medium, SemiBold, Bold, each with an italic</td></tr>
             <tr><th>Version</th><td>14.000</td></tr>
             <tr><th>Characters</th><td><span data-char-count>3,699</span> in the upright file</td></tr>
             <tr><th>Scripts</th><td>Latin, Greek, Cyrillic and many more, with over 3,600 characters</td></tr>
-            <tr><th>Format</th><td>TrueType variable fonts (.ttf)</td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 10.1 MB in all</td></tr>
             <tr><th>License</th><td><a href="MLFonts/GoogleSans-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
             <tr><th>Official page</th><td><a href="https://fonts.google.com/specimen/Google+Sans" target="_blank" rel="noopener">fonts.google.com/specimen/Google+Sans</a></td></tr>
           </table>
@@ -238,7 +240,7 @@ body {
 <script type="application/json" id="font-config">
 {
  "glyphs": "MLFonts/GoogleSans-glyphs.json",
- "allLabel": "All weights",
+ "allLabel": "All styles",
  "styles": [
   {
    "name": "Regular",
@@ -248,6 +250,11 @@ body {
   {
    "name": "Medium",
    "weight": 500,
+   "style": "normal"
+  },
+  {
+   "name": "SemiBold",
+   "weight": 600,
    "style": "normal"
   },
   {
@@ -280,7 +287,7 @@ body {
    "min": 17.0,
    "max": 18.0,
    "value": 18.0,
-   "step": 0.5
+   "step": 1
   },
   {
    "tag": "GRAD",

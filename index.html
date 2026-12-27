@@ -7,8 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
-<!-- Just the letters the card previews use, so the page stays light. -->
-<link href="https://fonts.googleapis.com/css2?family=Roboto&family=Google+Sans&family=Geist&family=Comfortaa&text=AaBbCc123&display=swap" rel="stylesheet">
 <style>
   /* Preview the downloadable fonts if the files sit next to this page.
      If a file is missing, the specimen falls back to Inter. */
@@ -71,11 +69,15 @@
   .group-title { font-size: 1.6rem; letter-spacing: -0.02em; margin: 16px 0 4px; }
   .group-note { color: var(--muted); margin: 0 0 8px; }
   .card-link .sample { font-weight: normal; font-synthesis: none; }
-  .f-roboto { font-family: "Roboto", sans-serif; }
-  .f-gsans { font-family: "Google Sans", sans-serif; }
-  .f-geist { font-family: "Geist", sans-serif; }
-  .f-comfortaa { font-family: "Comfortaa", sans-serif; }
-  .f-papermono { font-family: "Paper Mono File", monospace; }
+  [hidden] { display: none !important; }
+  .finder { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 16px 0 8px; }
+  .finder input { flex: 1 1 260px; font: inherit; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips button { font: inherit; font-size: 0.9rem; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+  .chips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .cat-title { font-size: 1.15rem; margin: 20px 0 4px; }
+  .cat-title small { color: var(--muted); font-weight: 500; font-size: 0.9rem; margin-left: 6px; }
+  .card-link .sample { overflow-wrap: anywhere; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; }
   .card h2 { margin: 0 0 4px; font-size: 1.5rem; letter-spacing: -0.02em; }
   .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 20px; }
@@ -139,7 +141,7 @@
 <main>
   <section class="hero wrap">
     <h1>Fonts for interfaces that ship.</h1>
-    <p>Download Multiport&rsquo;s LandUI fonts and popular open-source fonts like Inter, Roboto and Geist, free to grab and ready to drop into your project.</p>
+    <p>Download Multiport&rsquo;s LandUI fonts and nearly 100 popular open-source fonts, from Inter and Roboto to JetBrains Mono, free to grab and ready to drop into your project.</p>
   </section>
 
   <section class="wrap" id="fonts">
@@ -167,34 +169,441 @@
     </article>
     </div>
 
+<!-- open-fonts:start -->
     <h2 class="group-title">Open-source fonts</h2>
-    <p class="group-note">Popular free fonts by other designers, hosted here unchanged under their own open licenses.</p>
+    <p class="group-note">97 popular free fonts by other designers, hosted here unchanged under their own open licenses.</p>
+    <div class="finder">
+      <input id="fontSearch" type="search" autocomplete="off" placeholder="Search fonts" aria-label="Search open-source fonts">
+      <div class="chips" role="group" aria-label="Category">
+        <button type="button" data-cat="" aria-pressed="true">All</button>
+        <button type="button" data-cat="SANS_SERIF" aria-pressed="false">Sans-serif</button>
+        <button type="button" data-cat="SERIF" aria-pressed="false">Serif</button>
+        <button type="button" data-cat="MONOSPACE" aria-pressed="false">Monospace</button>
+        <button type="button" data-cat="DISPLAY" aria-pressed="false">Display</button>
+        <button type="button" data-cat="HANDWRITING" aria-pressed="false">Handwriting</button>
+        <button type="button" data-cat="ICONS" aria-pressed="false">Icons</button>
+      </div>
+    </div>
+    <p class="muted" id="fontNone" hidden>No fonts match that search.</p>
+    <div class="font-group" data-group="SANS_SERIF">
+    <h3 class="cat-title">Sans-serif <small>54</small></h3>
     <div class="fonts">
-    <a class="card card-link" href="inter.html" aria-label="Inter: see weights, characters and downloads">
-      <h2>Inter</h2>
-      <p class="big interf">Aa Bb Cc 123</p>
+    <a class="card card-link" href="archivo.html" data-name="archivo" aria-label="Archivo: see styles, characters and downloads">
+      <h2>Archivo</h2>
+      <p class="big sample" data-gf="Archivo" data-text="AaBbCc123" style="font-family: 'Archivo', sans-serif" lang="en">Aa Bb Cc 123</p>
     </a>
-    <a class="card card-link" href="roboto.html" aria-label="Roboto: see weights, characters and downloads">
-      <h2>Roboto</h2>
-      <p class="big sample f-roboto">Aa Bb Cc 123</p>
+    <a class="card card-link" href="archivo-black.html" data-name="archivo black" aria-label="Archivo Black: see styles, characters and downloads">
+      <h2>Archivo Black</h2>
+      <p class="big sample" data-gf="Archivo+Black" data-text="AaBbCc123" style="font-family: 'Archivo Black', sans-serif" lang="en">Aa Bb Cc 123</p>
     </a>
-    <a class="card card-link" href="google-sans.html" aria-label="Google Sans: see weights, characters and downloads">
-      <h2>Google Sans</h2>
-      <p class="big sample f-gsans">Aa Bb Cc 123</p>
+    <a class="card card-link" href="arimo.html" data-name="arimo" aria-label="Arimo: see styles, characters and downloads">
+      <h2>Arimo</h2>
+      <p class="big sample" data-gf="Arimo" data-text="AaBbCc123" style="font-family: 'Arimo', sans-serif" lang="en">Aa Bb Cc 123</p>
     </a>
-    <a class="card card-link" href="geist.html" aria-label="Geist: see weights, characters and downloads">
+    <a class="card card-link" href="atkinson-hyperlegible.html" data-name="atkinson hyperlegible" aria-label="Atkinson Hyperlegible: see styles, characters and downloads">
+      <h2>Atkinson Hyperlegible</h2>
+      <p class="big sample" data-gf="Atkinson+Hyperlegible" data-text="AaBbCc123" style="font-family: 'Atkinson Hyperlegible', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="atkinson-hyperlegible-next.html" data-name="atkinson hyperlegible next" aria-label="Atkinson Hyperlegible Next: see styles, characters and downloads">
+      <h2>Atkinson Hyperlegible Next</h2>
+      <p class="big sample" data-gf="Atkinson+Hyperlegible+Next" data-text="AaBbCc123" style="font-family: 'Atkinson Hyperlegible Next', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="barlow.html" data-name="barlow" aria-label="Barlow: see styles, characters and downloads">
+      <h2>Barlow</h2>
+      <p class="big sample" data-gf="Barlow" data-text="AaBbCc123" style="font-family: 'Barlow', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="barlow-condensed.html" data-name="barlow condensed" aria-label="Barlow Condensed: see styles, characters and downloads">
+      <h2>Barlow Condensed</h2>
+      <p class="big sample" data-gf="Barlow+Condensed" data-text="AaBbCc123" style="font-family: 'Barlow Condensed', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="be-vietnam-pro.html" data-name="be vietnam pro" aria-label="Be Vietnam Pro: see styles, characters and downloads">
+      <h2>Be Vietnam Pro</h2>
+      <p class="big sample" data-gf="Be+Vietnam+Pro" data-text="AaBbCc123" style="font-family: 'Be Vietnam Pro', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="bricolage-grotesque.html" data-name="bricolage grotesque" aria-label="Bricolage Grotesque: see styles, characters and downloads">
+      <h2>Bricolage Grotesque</h2>
+      <p class="big sample" data-gf="Bricolage+Grotesque" data-text="AaBbCc123" style="font-family: 'Bricolage Grotesque', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="cairo.html" data-name="cairo" aria-label="Cairo: see styles, characters and downloads">
+      <h2>Cairo</h2>
+      <p class="big sample" data-gf="Cairo" data-text="Aaمرحبا" style="font-family: 'Cairo', sans-serif" lang="en">Aa مرحبا</p>
+    </a>
+    <a class="card card-link" href="carlito.html" data-name="carlito" aria-label="Carlito: see styles, characters and downloads">
+      <h2>Carlito</h2>
+      <p class="big sample" data-gf="Carlito" data-text="AaBbCc123" style="font-family: 'Carlito', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="dm-sans.html" data-name="dm sans" aria-label="DM Sans: see styles, characters and downloads">
+      <h2>DM Sans</h2>
+      <p class="big sample" data-gf="DM+Sans" data-text="AaBbCc123" style="font-family: 'DM Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="figtree.html" data-name="figtree" aria-label="Figtree: see styles, characters and downloads">
+      <h2>Figtree</h2>
+      <p class="big sample" data-gf="Figtree" data-text="AaBbCc123" style="font-family: 'Figtree', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="fira-sans.html" data-name="fira sans" aria-label="Fira Sans: see styles, characters and downloads">
+      <h2>Fira Sans</h2>
+      <p class="big sample" data-gf="Fira+Sans" data-text="AaBbCc123" style="font-family: 'Fira Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="fredoka.html" data-name="fredoka" aria-label="Fredoka: see styles, characters and downloads">
+      <h2>Fredoka</h2>
+      <p class="big sample" data-gf="Fredoka" data-text="AaBbCc123" style="font-family: 'Fredoka', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="geist.html" data-name="geist" aria-label="Geist: see styles, characters and downloads">
       <h2>Geist</h2>
-      <p class="big sample f-geist">Aa Bb Cc 123</p>
+      <p class="big sample" data-gf="Geist" data-text="AaBbCc123" style="font-family: 'Geist', sans-serif" lang="en">Aa Bb Cc 123</p>
     </a>
-    <a class="card card-link" href="comfortaa.html" aria-label="Comfortaa: see weights, characters and downloads">
-      <h2>Comfortaa</h2>
-      <p class="big sample f-comfortaa">Aa Bb Cc 123</p>
+    <a class="card card-link" href="google-sans.html" data-name="google sans" aria-label="Google Sans: see styles, characters and downloads">
+      <h2>Google Sans</h2>
+      <p class="big sample" data-gf="Google+Sans" data-text="AaBbCc123" style="font-family: 'Google Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
     </a>
-    <a class="card card-link" href="paper-mono.html" aria-label="Paper Mono: see weights, characters and downloads">
-      <h2>Paper Mono</h2>
-      <p class="big sample f-papermono">Il1| O0o {[()]} =&gt;</p>
+    <a class="card card-link" href="hanken-grotesk.html" data-name="hanken grotesk" aria-label="Hanken Grotesk: see styles, characters and downloads">
+      <h2>Hanken Grotesk</h2>
+      <p class="big sample" data-gf="Hanken+Grotesk" data-text="AaBbCc123" style="font-family: 'Hanken Grotesk', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="heebo.html" data-name="heebo" aria-label="Heebo: see styles, characters and downloads">
+      <h2>Heebo</h2>
+      <p class="big sample" data-gf="Heebo" data-text="Aaשלום" style="font-family: 'Heebo', sans-serif" lang="en">Aa שלום</p>
+    </a>
+    <a class="card card-link" href="ibm-plex-sans.html" data-name="ibm plex sans" aria-label="IBM Plex Sans: see styles, characters and downloads">
+      <h2>IBM Plex Sans</h2>
+      <p class="big sample" data-gf="IBM+Plex+Sans" data-text="AaBbCc123" style="font-family: 'IBM Plex Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="instrument-sans.html" data-name="instrument sans" aria-label="Instrument Sans: see styles, characters and downloads">
+      <h2>Instrument Sans</h2>
+      <p class="big sample" data-gf="Instrument+Sans" data-text="AaBbCc123" style="font-family: 'Instrument Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="inter.html" data-name="inter" aria-label="Inter: see styles, characters and downloads">
+      <h2>Inter</h2>
+      <p class="big sample" style="font-family: 'Inter File', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="inter-tight.html" data-name="inter tight" aria-label="Inter Tight: see styles, characters and downloads">
+      <h2>Inter Tight</h2>
+      <p class="big sample" data-gf="Inter+Tight" data-text="AaBbCc123" style="font-family: 'Inter Tight', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="jost.html" data-name="jost" aria-label="Jost: see styles, characters and downloads">
+      <h2>Jost</h2>
+      <p class="big sample" data-gf="Jost" data-text="AaBbCc123" style="font-family: 'Jost', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="league-gothic.html" data-name="league gothic" aria-label="League Gothic: see styles, characters and downloads">
+      <h2>League Gothic</h2>
+      <p class="big sample" data-gf="League+Gothic" data-text="AaBbCc123" style="font-family: 'League Gothic', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="lexend.html" data-name="lexend" aria-label="Lexend: see styles, characters and downloads">
+      <h2>Lexend</h2>
+      <p class="big sample" data-gf="Lexend" data-text="AaBbCc123" style="font-family: 'Lexend', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="libre-franklin.html" data-name="libre franklin" aria-label="Libre Franklin: see styles, characters and downloads">
+      <h2>Libre Franklin</h2>
+      <p class="big sample" data-gf="Libre+Franklin" data-text="AaBbCc123" style="font-family: 'Libre Franklin', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="manrope.html" data-name="manrope" aria-label="Manrope: see styles, characters and downloads">
+      <h2>Manrope</h2>
+      <p class="big sample" data-gf="Manrope" data-text="AaBbCc123" style="font-family: 'Manrope', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="montserrat.html" data-name="montserrat" aria-label="Montserrat: see styles, characters and downloads">
+      <h2>Montserrat</h2>
+      <p class="big sample" data-gf="Montserrat" data-text="AaBbCc123" style="font-family: 'Montserrat', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="mulish.html" data-name="mulish" aria-label="Mulish: see styles, characters and downloads">
+      <h2>Mulish</h2>
+      <p class="big sample" data-gf="Mulish" data-text="AaBbCc123" style="font-family: 'Mulish', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="noto-emoji.html" data-name="noto emoji" aria-label="Noto Emoji: see styles, characters and downloads">
+      <h2>Noto Emoji</h2>
+      <p class="big sample" data-gf="Noto+Emoji" data-text="😀🎉🚀❤" style="font-family: 'Noto Emoji', sans-serif" lang="en">😀🎉🚀❤</p>
+    </a>
+    <a class="card card-link" href="noto-sans.html" data-name="noto sans" aria-label="Noto Sans: see styles, characters and downloads">
+      <h2>Noto Sans</h2>
+      <p class="big sample" data-gf="Noto+Sans" data-text="AaBbCc123" style="font-family: 'Noto Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="noto-sans-bengali.html" data-name="noto sans bengali" aria-label="Noto Sans Bengali: see styles, characters and downloads">
+      <h2>Noto Sans Bengali</h2>
+      <p class="big sample" data-gf="Noto+Sans+Bengali" data-text="নমস্কার" style="font-family: 'Noto Sans Bengali', sans-serif" lang="en">নমস্কার</p>
+    </a>
+    <a class="card card-link" href="noto-sans-hebrew.html" data-name="noto sans hebrew" aria-label="Noto Sans Hebrew: see styles, characters and downloads">
+      <h2>Noto Sans Hebrew</h2>
+      <p class="big sample" data-gf="Noto+Sans+Hebrew" data-text="שלוםAa" style="font-family: 'Noto Sans Hebrew', sans-serif" lang="en">שלום Aa</p>
+    </a>
+    <a class="card card-link" href="noto-sans-thai.html" data-name="noto sans thai" aria-label="Noto Sans Thai: see styles, characters and downloads">
+      <h2>Noto Sans Thai</h2>
+      <p class="big sample" data-gf="Noto+Sans+Thai" data-text="สวัสดี" style="font-family: 'Noto Sans Thai', sans-serif" lang="en">สวัสดี</p>
+    </a>
+    <a class="card card-link" href="nunito.html" data-name="nunito" aria-label="Nunito: see styles, characters and downloads">
+      <h2>Nunito</h2>
+      <p class="big sample" data-gf="Nunito" data-text="AaBbCc123" style="font-family: 'Nunito', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="nunito-sans.html" data-name="nunito sans" aria-label="Nunito Sans: see styles, characters and downloads">
+      <h2>Nunito Sans</h2>
+      <p class="big sample" data-gf="Nunito+Sans" data-text="AaBbCc123" style="font-family: 'Nunito Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="onest.html" data-name="onest" aria-label="Onest: see styles, characters and downloads">
+      <h2>Onest</h2>
+      <p class="big sample" data-gf="Onest" data-text="AaBbCc123" style="font-family: 'Onest', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="open-sans.html" data-name="open sans" aria-label="Open Sans: see styles, characters and downloads">
+      <h2>Open Sans</h2>
+      <p class="big sample" data-gf="Open+Sans" data-text="AaBbCc123" style="font-family: 'Open Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="oswald.html" data-name="oswald" aria-label="Oswald: see styles, characters and downloads">
+      <h2>Oswald</h2>
+      <p class="big sample" data-gf="Oswald" data-text="AaBbCc123" style="font-family: 'Oswald', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="outfit.html" data-name="outfit" aria-label="Outfit: see styles, characters and downloads">
+      <h2>Outfit</h2>
+      <p class="big sample" data-gf="Outfit" data-text="AaBbCc123" style="font-family: 'Outfit', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="plus-jakarta-sans.html" data-name="plus jakarta sans" aria-label="Plus Jakarta Sans: see styles, characters and downloads">
+      <h2>Plus Jakarta Sans</h2>
+      <p class="big sample" data-gf="Plus+Jakarta+Sans" data-text="AaBbCc123" style="font-family: 'Plus Jakarta Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="public-sans.html" data-name="public sans" aria-label="Public Sans: see styles, characters and downloads">
+      <h2>Public Sans</h2>
+      <p class="big sample" data-gf="Public+Sans" data-text="AaBbCc123" style="font-family: 'Public Sans', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="quicksand.html" data-name="quicksand" aria-label="Quicksand: see styles, characters and downloads">
+      <h2>Quicksand</h2>
+      <p class="big sample" data-gf="Quicksand" data-text="AaBbCc123" style="font-family: 'Quicksand', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="raleway.html" data-name="raleway" aria-label="Raleway: see styles, characters and downloads">
+      <h2>Raleway</h2>
+      <p class="big sample" data-gf="Raleway" data-text="AaBbCc123" style="font-family: 'Raleway', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="recursive.html" data-name="recursive" aria-label="Recursive: see styles, characters and downloads">
+      <h2>Recursive</h2>
+      <p class="big sample" data-gf="Recursive" data-text="AaBbCc123" style="font-family: 'Recursive', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="roboto.html" data-name="roboto" aria-label="Roboto: see styles, characters and downloads">
+      <h2>Roboto</h2>
+      <p class="big sample" data-gf="Roboto" data-text="AaBbCc123" style="font-family: 'Roboto', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="roboto-condensed.html" data-name="roboto condensed" aria-label="Roboto Condensed: see styles, characters and downloads">
+      <h2>Roboto Condensed</h2>
+      <p class="big sample" data-gf="Roboto+Condensed" data-text="AaBbCc123" style="font-family: 'Roboto Condensed', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="rubik.html" data-name="rubik" aria-label="Rubik: see styles, characters and downloads">
+      <h2>Rubik</h2>
+      <p class="big sample" data-gf="Rubik" data-text="AaBbCc123" style="font-family: 'Rubik', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="schibsted-grotesk.html" data-name="schibsted grotesk" aria-label="Schibsted Grotesk: see styles, characters and downloads">
+      <h2>Schibsted Grotesk</h2>
+      <p class="big sample" data-gf="Schibsted+Grotesk" data-text="AaBbCc123" style="font-family: 'Schibsted Grotesk', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="space-grotesk.html" data-name="space grotesk" aria-label="Space Grotesk: see styles, characters and downloads">
+      <h2>Space Grotesk</h2>
+      <p class="big sample" data-gf="Space+Grotesk" data-text="AaBbCc123" style="font-family: 'Space Grotesk', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="unbounded.html" data-name="unbounded" aria-label="Unbounded: see styles, characters and downloads">
+      <h2>Unbounded</h2>
+      <p class="big sample" data-gf="Unbounded" data-text="AaBbCc123" style="font-family: 'Unbounded', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="vazirmatn.html" data-name="vazirmatn" aria-label="Vazirmatn: see styles, characters and downloads">
+      <h2>Vazirmatn</h2>
+      <p class="big sample" data-gf="Vazirmatn" data-text="سلامAa" style="font-family: 'Vazirmatn', sans-serif" lang="en">سلام Aa</p>
+    </a>
+    <a class="card card-link" href="zen-kaku-gothic-new.html" data-name="zen kaku gothic new" aria-label="Zen Kaku Gothic New: see styles, characters and downloads">
+      <h2>Zen Kaku Gothic New</h2>
+      <p class="big sample" data-gf="Zen+Kaku+Gothic+New" data-text="こんにちは" style="font-family: 'Zen Kaku Gothic New', sans-serif" lang="en">こんにちは</p>
     </a>
     </div>
+    </div>
+    <div class="font-group" data-group="SERIF">
+    <h3 class="cat-title">Serif <small>23</small></h3>
+    <div class="fonts">
+    <a class="card card-link" href="bodoni-moda.html" data-name="bodoni moda" aria-label="Bodoni Moda: see styles, characters and downloads">
+      <h2>Bodoni Moda</h2>
+      <p class="big sample" data-gf="Bodoni+Moda" data-text="AaBbCc123" style="font-family: 'Bodoni Moda', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="caladea.html" data-name="caladea" aria-label="Caladea: see styles, characters and downloads">
+      <h2>Caladea</h2>
+      <p class="big sample" data-gf="Caladea" data-text="AaBbCc123" style="font-family: 'Caladea', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="cinzel.html" data-name="cinzel" aria-label="Cinzel: see styles, characters and downloads">
+      <h2>Cinzel</h2>
+      <p class="big sample" data-gf="Cinzel" data-text="AaBbCc123" style="font-family: 'Cinzel', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="cormorant-garamond.html" data-name="cormorant garamond" aria-label="Cormorant Garamond: see styles, characters and downloads">
+      <h2>Cormorant Garamond</h2>
+      <p class="big sample" data-gf="Cormorant+Garamond" data-text="AaBbCc123" style="font-family: 'Cormorant Garamond', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="dm-serif-display.html" data-name="dm serif display" aria-label="DM Serif Display: see styles, characters and downloads">
+      <h2>DM Serif Display</h2>
+      <p class="big sample" data-gf="DM+Serif+Display" data-text="AaBbCc123" style="font-family: 'DM Serif Display', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="eb-garamond.html" data-name="eb garamond" aria-label="EB Garamond: see styles, characters and downloads">
+      <h2>EB Garamond</h2>
+      <p class="big sample" data-gf="EB+Garamond" data-text="AaBbCc123" style="font-family: 'EB Garamond', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="fraunces.html" data-name="fraunces" aria-label="Fraunces: see styles, characters and downloads">
+      <h2>Fraunces</h2>
+      <p class="big sample" data-gf="Fraunces" data-text="AaBbCc123" style="font-family: 'Fraunces', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="gelasio.html" data-name="gelasio" aria-label="Gelasio: see styles, characters and downloads">
+      <h2>Gelasio</h2>
+      <p class="big sample" data-gf="Gelasio" data-text="AaBbCc123" style="font-family: 'Gelasio', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="ibm-plex-serif.html" data-name="ibm plex serif" aria-label="IBM Plex Serif: see styles, characters and downloads">
+      <h2>IBM Plex Serif</h2>
+      <p class="big sample" data-gf="IBM+Plex+Serif" data-text="AaBbCc123" style="font-family: 'IBM Plex Serif', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="instrument-serif.html" data-name="instrument serif" aria-label="Instrument Serif: see styles, characters and downloads">
+      <h2>Instrument Serif</h2>
+      <p class="big sample" data-gf="Instrument+Serif" data-text="AaBbCc123" style="font-family: 'Instrument Serif', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="libre-baskerville.html" data-name="libre baskerville" aria-label="Libre Baskerville: see styles, characters and downloads">
+      <h2>Libre Baskerville</h2>
+      <p class="big sample" data-gf="Libre+Baskerville" data-text="AaBbCc123" style="font-family: 'Libre Baskerville', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="literata.html" data-name="literata" aria-label="Literata: see styles, characters and downloads">
+      <h2>Literata</h2>
+      <p class="big sample" data-gf="Literata" data-text="AaBbCc123" style="font-family: 'Literata', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="lora.html" data-name="lora" aria-label="Lora: see styles, characters and downloads">
+      <h2>Lora</h2>
+      <p class="big sample" data-gf="Lora" data-text="AaBbCc123" style="font-family: 'Lora', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="merriweather.html" data-name="merriweather" aria-label="Merriweather: see styles, characters and downloads">
+      <h2>Merriweather</h2>
+      <p class="big sample" data-gf="Merriweather" data-text="AaBbCc123" style="font-family: 'Merriweather', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="newsreader.html" data-name="newsreader" aria-label="Newsreader: see styles, characters and downloads">
+      <h2>Newsreader</h2>
+      <p class="big sample" data-gf="Newsreader" data-text="AaBbCc123" style="font-family: 'Newsreader', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="noto-naskh-arabic.html" data-name="noto naskh arabic" aria-label="Noto Naskh Arabic: see styles, characters and downloads">
+      <h2>Noto Naskh Arabic</h2>
+      <p class="big sample" data-gf="Noto+Naskh+Arabic" data-text="مرحبا" style="font-family: 'Noto Naskh Arabic', serif" lang="en">مرحبا</p>
+    </a>
+    <a class="card card-link" href="noto-serif.html" data-name="noto serif" aria-label="Noto Serif: see styles, characters and downloads">
+      <h2>Noto Serif</h2>
+      <p class="big sample" data-gf="Noto+Serif" data-text="AaBbCc123" style="font-family: 'Noto Serif', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="noto-serif-jp.html" data-name="noto serif jp" aria-label="Noto Serif JP: see styles, characters and downloads">
+      <h2>Noto Serif JP</h2>
+      <p class="big sample" data-gf="Noto+Serif+JP" data-text="こんにちは" style="font-family: 'Noto Serif JP', serif" lang="en">こんにちは</p>
+    </a>
+    <a class="card card-link" href="noto-serif-sc.html" data-name="noto serif sc" aria-label="Noto Serif SC: see styles, characters and downloads">
+      <h2>Noto Serif SC</h2>
+      <p class="big sample" data-gf="Noto+Serif+SC" data-text="你好世界" style="font-family: 'Noto Serif SC', serif" lang="en">你好世界</p>
+    </a>
+    <a class="card card-link" href="noto-serif-tc.html" data-name="noto serif tc" aria-label="Noto Serif TC: see styles, characters and downloads">
+      <h2>Noto Serif TC</h2>
+      <p class="big sample" data-gf="Noto+Serif+TC" data-text="你好世界" style="font-family: 'Noto Serif TC', serif" lang="en">你好世界</p>
+    </a>
+    <a class="card card-link" href="playfair-display.html" data-name="playfair display" aria-label="Playfair Display: see styles, characters and downloads">
+      <h2>Playfair Display</h2>
+      <p class="big sample" data-gf="Playfair+Display" data-text="AaBbCc123" style="font-family: 'Playfair Display', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="source-serif-4.html" data-name="source serif 4" aria-label="Source Serif 4: see styles, characters and downloads">
+      <h2>Source Serif 4</h2>
+      <p class="big sample" data-gf="Source+Serif+4" data-text="AaBbCc123" style="font-family: 'Source Serif 4', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="tinos.html" data-name="tinos" aria-label="Tinos: see styles, characters and downloads">
+      <h2>Tinos</h2>
+      <p class="big sample" data-gf="Tinos" data-text="AaBbCc123" style="font-family: 'Tinos', serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    </div>
+    </div>
+    <div class="font-group" data-group="MONOSPACE">
+    <h3 class="cat-title">Monospace <small>9</small></h3>
+    <div class="fonts">
+    <a class="card card-link" href="cousine.html" data-name="cousine" aria-label="Cousine: see styles, characters and downloads">
+      <h2>Cousine</h2>
+      <p class="big sample" data-gf="Cousine" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'Cousine', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="dm-mono.html" data-name="dm mono" aria-label="DM Mono: see styles, characters and downloads">
+      <h2>DM Mono</h2>
+      <p class="big sample" data-gf="DM+Mono" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'DM Mono', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="fira-code.html" data-name="fira code" aria-label="Fira Code: see styles, characters and downloads">
+      <h2>Fira Code</h2>
+      <p class="big sample" data-gf="Fira+Code" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'Fira Code', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="geist-mono.html" data-name="geist mono" aria-label="Geist Mono: see styles, characters and downloads">
+      <h2>Geist Mono</h2>
+      <p class="big sample" data-gf="Geist+Mono" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'Geist Mono', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="ibm-plex-mono.html" data-name="ibm plex mono" aria-label="IBM Plex Mono: see styles, characters and downloads">
+      <h2>IBM Plex Mono</h2>
+      <p class="big sample" data-gf="IBM+Plex+Mono" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'IBM Plex Mono', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="jetbrains-mono.html" data-name="jetbrains mono" aria-label="JetBrains Mono: see styles, characters and downloads">
+      <h2>JetBrains Mono</h2>
+      <p class="big sample" data-gf="JetBrains+Mono" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'JetBrains Mono', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="paper-mono.html" data-name="paper mono" aria-label="Paper Mono: see styles, characters and downloads">
+      <h2>Paper Mono</h2>
+      <p class="big sample" style="font-family: 'Paper Mono File', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="source-code-pro.html" data-name="source code pro" aria-label="Source Code Pro: see styles, characters and downloads">
+      <h2>Source Code Pro</h2>
+      <p class="big sample" data-gf="Source+Code+Pro" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'Source Code Pro', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    <a class="card card-link" href="space-mono.html" data-name="space mono" aria-label="Space Mono: see styles, characters and downloads">
+      <h2>Space Mono</h2>
+      <p class="big sample" data-gf="Space+Mono" data-text="Il1|O0o{[()]}=&gt;" style="font-family: 'Space Mono', monospace" lang="en">Il1| O0o {[()]} =&gt;</p>
+    </a>
+    </div>
+    </div>
+    <div class="font-group" data-group="DISPLAY">
+    <h3 class="cat-title">Display <small>6</small></h3>
+    <div class="fonts">
+    <a class="card card-link" href="anton.html" data-name="anton" aria-label="Anton: see styles, characters and downloads">
+      <h2>Anton</h2>
+      <p class="big sample" data-gf="Anton" data-text="AaBbCc123" style="font-family: 'Anton', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="baloo-2.html" data-name="baloo 2" aria-label="Baloo 2: see styles, characters and downloads">
+      <h2>Baloo 2</h2>
+      <p class="big sample" data-gf="Baloo+2" data-text="AaBbCc123" style="font-family: 'Baloo 2', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="bebas-neue.html" data-name="bebas neue" aria-label="Bebas Neue: see styles, characters and downloads">
+      <h2>Bebas Neue</h2>
+      <p class="big sample" data-gf="Bebas+Neue" data-text="AaBbCc123" style="font-family: 'Bebas Neue', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="comfortaa.html" data-name="comfortaa" aria-label="Comfortaa: see styles, characters and downloads">
+      <h2>Comfortaa</h2>
+      <p class="big sample" data-gf="Comfortaa" data-text="AaBbCc123" style="font-family: 'Comfortaa', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="press-start-2p.html" data-name="press start 2p" aria-label="Press Start 2P: see styles, characters and downloads">
+      <h2>Press Start 2P</h2>
+      <p class="big sample" data-gf="Press+Start+2P" data-text="AaBbCc123" style="font-family: 'Press Start 2P', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="syne.html" data-name="syne" aria-label="Syne: see styles, characters and downloads">
+      <h2>Syne</h2>
+      <p class="big sample" data-gf="Syne" data-text="AaBbCc123" style="font-family: 'Syne', sans-serif" lang="en">Aa Bb Cc 123</p>
+    </a>
+    </div>
+    </div>
+    <div class="font-group" data-group="HANDWRITING">
+    <h3 class="cat-title">Handwriting <small>4</small></h3>
+    <div class="fonts">
+    <a class="card card-link" href="caveat.html" data-name="caveat" aria-label="Caveat: see styles, characters and downloads">
+      <h2>Caveat</h2>
+      <p class="big sample" data-gf="Caveat" data-text="AaBbCc123" style="font-family: 'Caveat', cursive" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="dancing-script.html" data-name="dancing script" aria-label="Dancing Script: see styles, characters and downloads">
+      <h2>Dancing Script</h2>
+      <p class="big sample" data-gf="Dancing+Script" data-text="AaBbCc123" style="font-family: 'Dancing Script', cursive" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="great-vibes.html" data-name="great vibes" aria-label="Great Vibes: see styles, characters and downloads">
+      <h2>Great Vibes</h2>
+      <p class="big sample" data-gf="Great+Vibes" data-text="AaBbCc123" style="font-family: 'Great Vibes', cursive" lang="en">Aa Bb Cc 123</p>
+    </a>
+    <a class="card card-link" href="pacifico.html" data-name="pacifico" aria-label="Pacifico: see styles, characters and downloads">
+      <h2>Pacifico</h2>
+      <p class="big sample" data-gf="Pacifico" data-text="AaBbCc123" style="font-family: 'Pacifico', cursive" lang="en">Aa Bb Cc 123</p>
+    </a>
+    </div>
+    </div>
+    <div class="font-group" data-group="ICONS">
+    <h3 class="cat-title">Icons <small>1</small></h3>
+    <div class="fonts">
+    <a class="card card-link" href="material-icons.html" data-name="material icons" aria-label="Material Icons: see styles, characters and downloads">
+      <h2>Material Icons</h2>
+      <p class="big sample" data-gf="Material+Icons" data-text="" style="font-family: 'Material Icons', sans-serif" aria-hidden="true"></p>
+    </a>
+    </div>
+    </div>
+<!-- open-fonts:end -->
   </section>
   <section class="wrap compare" id="compare">
     <h2>Compare Fonts</h2>
@@ -285,6 +694,45 @@
     showSize();
   })();
 
+</script>
+<script data-cfasync="false">
+(function () {
+  // Card previews come from Google Fonts, only the few letters each card shows, and only once the card is near the screen.
+  var seen = window.IntersectionObserver ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { load(e.target); seen.unobserve(e.target); } });
+  }, { rootMargin: "400px" }) : null;
+  function load(p) {
+    var l = document.createElement("link");
+    l.rel = "stylesheet";
+    l.href = "https://fonts.googleapis.com/css2?family=" + p.getAttribute("data-gf") + "&text=" + encodeURIComponent(p.getAttribute("data-text")) + "&display=swap";
+    document.head.appendChild(l);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-gf]"), function (p) { seen ? seen.observe(p) : load(p); });
+
+  var search = document.getElementById("fontSearch"), none = document.getElementById("fontNone");
+  if (!search) return;
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chips button")), cat = "";
+  function filter() {
+    var q = search.value.trim().toLowerCase(), any = false;
+    Array.prototype.forEach.call(document.querySelectorAll(".font-group"), function (g) {
+      var shown = 0, inCat = !cat || g.getAttribute("data-group") === cat;
+      Array.prototype.forEach.call(g.querySelectorAll(".card-link"), function (c) {
+        var ok = inCat && c.getAttribute("data-name").indexOf(q) !== -1;
+        c.hidden = !ok; if (ok) shown++;
+      });
+      g.hidden = !shown; if (shown) any = true;
+    });
+    none.hidden = any;
+  }
+  search.addEventListener("input", filter);
+  chips.forEach(function (b) {
+    b.addEventListener("click", function () {
+      cat = b.getAttribute("data-cat");
+      chips.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      filter();
+    });
+  });
+})();
 </script>
 </body>
 </html>

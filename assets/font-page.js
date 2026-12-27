@@ -111,7 +111,7 @@
   }
   function applyFace(node, s, custom) {
     node.style.fontFamily = "var(--font)";
-    node.style.fontWeight = custom ? axisInputs.wght.input.value : s.weight;
+    node.style.fontWeight = custom && axisInputs.wght ? axisInputs.wght.input.value : s.weight;
     node.style.fontStyle = s.style || "normal";
     node.style.fontVariationSettings = variations(custom);
     node.style.fontFeatureSettings = featureSettings();
@@ -131,7 +131,7 @@
       var s = p[0];
       var row = el("div", "tester-row");
       if (styles.length > 1 || axes.length) {
-        row.appendChild(el("div", "label", p[1] ? "Weight " + axisInputs.wght.input.value : s.name + (s.weight && styles.length > 2 ? " " + s.weight : "")));
+        row.appendChild(el("div", "label", p[1] ? (axisInputs.wght ? "Weight " + axisInputs.wght.input.value : "Custom") : s.name + (s.weight && styles.length > 2 ? " " + s.weight : "")));
       }
       var out = el("p", "out", t);
       applyFace(out, s, p[1]);
@@ -197,11 +197,12 @@
   $("inspCopy").addEventListener("click", function () {
     if (current) copy(String.fromCodePoint(current.u), this, "Copy character");
   });
+  var expanded = {};
   function renderGlyphs() {
     var raw = search.value.trim(), q = raw.toLowerCase();
     var qHex = q.replace(/^u\+/, "").replace(/^0x/, "");
     var isHex = /^[0-9a-f]{2,6}$/.test(qHex);
-    var groups = [], byBlock = {}, shown = 0;
+    var groups = [], byBlock = {}, shown = 0, CAP = 600;
     all.forEach(function (it) {
       var match = !q || String.fromCodePoint(it.u) === raw || it.name.toLowerCase().indexOf(q) !== -1 ||
         it.block.toLowerCase().indexOf(q) !== -1 || (isHex && parseInt(qHex, 16) === it.u);
@@ -216,7 +217,10 @@
       var h = el("h3", null, name + " ");
       h.appendChild(el("small", null, String(byBlock[name].length)));
       var grid = el("div", "grid");
-      byBlock[name].forEach(function (it) {
+      var items = byBlock[name];
+      var more = !q && !expanded[name] && items.length > CAP ? items.length - CAP : 0;
+      if (more) items = items.slice(0, CAP);
+      items.forEach(function (it) {
         var b = el("button", null, face(it));
         b.type = "button";
         b.title = "U+" + hex(it.u) + " " + it.name;
@@ -227,6 +231,12 @@
         grid.appendChild(b);
       });
       sec.appendChild(h); sec.appendChild(grid);
+      if (more) {
+        var btn = el("button", "copy show-more", "Show " + more.toLocaleString() + " more");
+        btn.type = "button";
+        btn.addEventListener("click", function () { expanded[name] = true; renderGlyphs(); });
+        sec.appendChild(btn);
+      }
       frag.appendChild(sec);
     });
     if (!shown) frag.appendChild(el("p", "muted", "No characters match that search."));

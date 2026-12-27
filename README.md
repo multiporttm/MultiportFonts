@@ -4,18 +4,12 @@ Fonts in `MLFonts/`:
 
 - **LandUIPro** (`LandUIPro.ttf`), variable font derived from Inter.
 - **LandUIHr** (`LandUIHr.otf`).
-- Open-source fonts by other designers, hosted unchanged, each with its own license file (`<Name>-OFL.txt`) and a zip with both:
-  - **Inter** (`Inter-Variable.ttf`, `Inter-Variable-Italic.ttf`), by Rasmus Andersson and the Inter Project Authors.
-  - **Roboto** (`Roboto-Variable*.ttf`), by Christian Robertson for Google.
-  - **Google Sans** (`GoogleSans-Variable*.ttf`), by Google.
-  - **Geist** (`Geist-Variable*.ttf`), by Vercel and Basement.studio.
-  - **Comfortaa** (`Comfortaa-Variable.ttf`), by Johan Aakerlund. Its license reserves the name "Comfortaa", so a changed version needs a new name.
-  - **Paper Mono** (`PaperMono-Variable.ttf`), by Paper.
+- 97 open-source fonts by other designers (Inter, Roboto, JetBrains Mono, Noto and many more), hosted unchanged. Each has its own license file (`<Name>-OFL.txt`, or `MaterialIcons-LICENSE.txt` for Material Icons, which is Apache 2.0), a zip, a character list (`<Name>-glyphs.json`) and a page (`<name>.html`). Most come from the Google Fonts repository; Paper Mono comes from its own repository.
 - **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors.
 
 ## Website
 
-`index.html` lists the fonts. Each card opens that font's own page: `landui-pro.html`, `landui-hr.html`, `landui-mono-terminal.html`, `inter.html`, `roboto.html`, `google-sans.html`, `geist.html`, `comfortaa.html` and `paper-mono.html`. The pages share `assets/font-page.css` and `assets/font-page.js`, and each one describes its font (styles, sliders, OpenType features) in a `font-config` block near the end.
+`index.html` lists the fonts. Each card opens that font's own page: `landui-pro.html`, `landui-hr.html`, `landui-mono-terminal.html` and one page for each open-source font. The pages share `assets/font-page.css` and `assets/font-page.js`, and each one describes its font (styles, sliders, OpenType features) in a `font-config` block near the end.
 
 The character tab on each page reads `MLFonts/<font>-glyphs.json`. After changing a font, regenerate its list:
 

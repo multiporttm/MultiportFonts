@@ -118,14 +118,14 @@
           <h3>macOS</h3>
           <p>Double-click <code>Comfortaa-Variable.ttf</code> and click <strong>Install</strong> in Font Book.</p>
           <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
-          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/LandUI*</pre></div>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/Comfortaa-Variable.ttf</pre></div>
           <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
           <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
           <h3>Windows</h3>
           <p>Right-click <code>Comfortaa-Variable.ttf</code> and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
           <h3>Linux</h3>
           <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
-cp Comfortaa-Variable*.ttf ~/.local/share/fonts/
+cp Comfortaa-Variable.ttf ~/.local/share/fonts/
 fc-cache -f</pre></div>
         </div>
 
@@ -164,11 +164,12 @@ body {
           <table>
             <tr><th>Family</th><td>Comfortaa</td></tr>
             <tr><th>Designer</th><td>Johan Aakerlund</td></tr>
+            <tr><th>Category</th><td>Sans-serif</td></tr>
             <tr><th>Type</th><td>Variable font: weight 300 to 700</td></tr>
-            <tr><th>Named weights</th><td>Light, Regular, Medium, SemiBold, Bold</td></tr>
+            <tr><th>Styles</th><td>Light, Regular, Medium, SemiBold, Bold</td></tr>
             <tr><th>Version</th><td>3.105</td></tr>
             <tr><th>Characters</th><td><span data-char-count>845</span></td></tr>
-            <tr><th>Format</th><td>TrueType variable font (.ttf)</td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 202 KB in all</td></tr>
             <tr><th>License</th><td><a href="MLFonts/Comfortaa-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
             <tr><th>Official page</th><td><a href="https://fonts.google.com/specimen/Comfortaa" target="_blank" rel="noopener">fonts.google.com/specimen/Comfortaa</a></td></tr>
           </table>

@@ -120,7 +120,7 @@
           <h3>macOS</h3>
           <p>Double-click <code>Geist-Variable.ttf</code> and <code>Geist-Variable-Italic.ttf</code> and click <strong>Install</strong> in Font Book.</p>
           <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
-          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/LandUI*</pre></div>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/Geist-Variable*.ttf</pre></div>
           <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
           <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
           <h3>Windows</h3>
@@ -173,11 +173,12 @@ body {
           <table>
             <tr><th>Family</th><td>Geist</td></tr>
             <tr><th>Designer</th><td>Basement.studio, Andrés Briganti, Mateo Zaragoza</td></tr>
+            <tr><th>Category</th><td>Sans-serif</td></tr>
             <tr><th>Type</th><td>Variable font: weight 100 to 900, with a separate italic</td></tr>
-            <tr><th>Named weights</th><td>Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Black, each with an italic</td></tr>
+            <tr><th>Styles</th><td>Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Black, each with an italic</td></tr>
             <tr><th>Version</th><td>1.800</td></tr>
             <tr><th>Characters</th><td><span data-char-count>723</span> in the upright file</td></tr>
-            <tr><th>Format</th><td>TrueType variable fonts (.ttf)</td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 344 KB in all</td></tr>
             <tr><th>License</th><td><a href="MLFonts/Geist-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
             <tr><th>Official page</th><td><a href="https://vercel.com/font" target="_blank" rel="noopener">vercel.com/font</a></td></tr>
           </table>
@@ -235,7 +236,7 @@ body {
 <script type="application/json" id="font-config">
 {
  "glyphs": "MLFonts/Geist-glyphs.json",
- "allLabel": "All weights",
+ "allLabel": "All styles",
  "styles": [
   {
    "name": "Thin",

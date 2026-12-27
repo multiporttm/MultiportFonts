@@ -120,7 +120,7 @@
           <h3>macOS</h3>
           <p>Double-click <code>Inter-Variable.ttf</code> and <code>Inter-Variable-Italic.ttf</code> and click <strong>Install</strong> in Font Book.</p>
           <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
-          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/LandUI*</pre></div>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/Inter-Variable*.ttf</pre></div>
           <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
           <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
           <h3>Windows</h3>
