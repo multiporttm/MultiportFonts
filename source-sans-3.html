@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source Sans 3 · Multiport Fonts</title>
+<meta name="description" content="Source Sans 3: A sans-serif by Paul D. Hunt. Free download under the Open Font License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/font-page.css">
+<style>
+  @font-face { font-family: "Source Sans 3 File"; src: url("MLFonts/SourceSans3-Variable.ttf") format("truetype"); font-weight: 200 900; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Source Sans 3 File"; src: url("MLFonts/SourceSans3-Variable-Italic.ttf") format("truetype"); font-weight: 200 900; font-style: italic; font-display: swap; }
+  :root { --font: "Source Sans 3 File", sans-serif; --baseline: 115px; --title-weight: 700; }
+  .ui-sample { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; font-family: var(--font); }
+  .ui-sample .tile { border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--bg); }
+  .ui-sample .k { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .ui-sample .v { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-feature-settings: "tnum" 1; }
+  .ui-sample .d { font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Multiport Fonts</a>
+    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Source Sans 3</h1>
+    <p>Source Sans 3 is a sans-serif by Paul D. Hunt. Variable weight from ExtraLight to Black, with italics. It covers Cyrillic, Greek, Latin and Vietnamese.</p>
+    <ul class="facts">
+      <li>Variable</li>
+      <li>Weights <strong>200&ndash;900</strong></li>
+      <li>With <strong>italic</strong></li>
+      <li><strong data-char-count>1,606</strong> characters</li>
+      <li>Version <strong>3.052</strong></li>
+      <li>License <strong>OFL 1.1</strong></li>
+      <li>By <strong>Paul D. Hunt</strong></li>
+    </ul>
+  </section>
+
+  <div class="layout">
+    <div>
+      <div class="tabs" role="tablist" aria-label="Source Sans 3">
+        <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
+        <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
+        <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
+        <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
+      </div>
+
+      <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <div class="panel">
+          <h2>Type tester</h2>
+          <div class="controls">
+            <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
+            <select id="testStyle" aria-label="Style"></select>
+          </div>
+          <div class="size-row">
+            <label for="testSize">Size</label>
+            <input id="testSize" type="range" min="10" max="120" value="40">
+            <span id="testSizeVal">40px</span>
+          </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
+          <div id="testerRows"></div>
+        </div>
+
+        <div class="panel">
+          <h2>In an interface</h2>
+          <div class="ui-sample">
+            <div class="tile"><div class="k">Revenue</div><div class="v">$48,210</div><div class="d">+12.4% this month</div></div>
+            <div class="tile"><div class="k">Active users</div><div class="v">3,982</div><div class="d">+318 since Monday</div></div>
+            <div class="tile"><div class="k">Uptime</div><div class="v">99.98%</div><div class="d">Last 90 days</div></div>
+          </div>
+          <div class="paragraph face" style="margin-top:20px">
+            <h3 style="font-weight:700">Clear type for interfaces and text</h3>
+            <p style="margin:0">Good interface type stays out of the way. It reads clearly at small sizes, keeps numbers lined up in tables and still has enough character to make a headline feel like yours.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
+        <div class="panel">
+          <h2>Characters</h2>
+          <div class="glyph-tools">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
+            <span class="count" id="glyphCount" aria-live="polite"></span>
+          </div>
+          <div class="inspector" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
+            <dl>
+              <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
+              <dt>Code point</dt><dd id="inspCode">U+0041</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
+              <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
+              <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
+            </dl>
+          </div>
+          <p class="muted" style="font-size:0.88rem">The dashed line is the baseline.</p>
+          <div id="glyphBlocks"><p class="muted">Loading characters...</p></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
+        <div class="panel">
+          <h2>Install on your computer</h2>
+          <h3>macOS</h3>
+          <p>Double-click <code>SourceSans3-Variable.ttf</code> and <code>SourceSans3-Variable-Italic.ttf</code> and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/SourceSans3-Variable*.ttf</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
+          <h3>Windows</h3>
+          <p>Right-click <code>SourceSans3-Variable.ttf</code> and <code>SourceSans3-Variable-Italic.ttf</code> and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <h3>Linux</h3>
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
+cp SourceSans3-Variable*.ttf ~/.local/share/fonts/
+fc-cache -f</pre></div>
+        </div>
+
+        <div class="panel">
+          <h2>Use it on a website</h2>
+          <h3>From Google Fonts</h3>
+          <div class="code-wrap"><pre class="code">&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Source Sans 3&quot;, sans-serif;
+}</pre></div>
+          <h3>With Fontsource (npm)</h3>
+          <div class="code-wrap"><pre class="code">npm install @fontsource-variable/source-sans-3</pre></div>
+          <div class="code-wrap"><pre class="code">import &quot;@fontsource-variable/source-sans-3&quot;;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Source Sans 3 Variable&quot;, sans-serif;
+}</pre></div>
+          <h3>Self-hosted</h3>
+          <p>Copy <code>SourceSans3-Variable.ttf</code> and <code>SourceSans3-Variable-Italic.ttf</code> into your site, for example into a <code>/fonts</code> folder, and add:</p>
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;Source Sans 3&quot;;
+  src: url(&quot;/fonts/SourceSans3-Variable.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Source Sans 3&quot;;
+  src: url(&quot;/fonts/SourceSans3-Variable-Italic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  font-family: &quot;Source Sans 3&quot;, sans-serif;
+}</pre></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+        <div class="panel">
+          <h2>About this font</h2>
+          <table>
+            <tr><th>Family</th><td>Source Sans 3</td></tr>
+            <tr><th>Designer</th><td>Paul D. Hunt</td></tr>
+            <tr><th>Category</th><td>Sans-serif</td></tr>
+            <tr><th>Type</th><td>Variable font: weight 200 to 900, with a separate italic</td></tr>
+            <tr><th>Styles</th><td>ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Black, each with an italic</td></tr>
+            <tr><th>Version</th><td>3.052</td></tr>
+            <tr><th>Characters</th><td><span data-char-count>1,606</span> in the upright file</td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 1.0 MB in all</td></tr>
+            <tr><th>License</th><td><a href="MLFonts/SourceSans3-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
+            <tr><th>Official page</th><td><a href="https://fonts.google.com/specimen/Source+Sans+3" target="_blank" rel="noopener">fonts.google.com/specimen/Source+Sans+3</a></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>About this copy</h2>
+          <p style="margin:0">These are the official Source Sans 3 files, unchanged, hosted here under the Open Font License. Its license reserves the font's name, so a changed version would need a new name; these files are unchanged.</p>
+        </div>
+        <div class="panel">
+          <h2>OpenType features</h2>
+          <p>Turn these on in the type tester under <strong>OpenType features</strong>, or in CSS with <code>font-feature-settings</code>.</p>
+          <table>
+            <tr><th><code>pnum</code></th><td>Proportional numbers</td></tr>
+            <tr><th><code>onum</code></th><td>Oldstyle numbers</td></tr>
+            <tr><th><code>zero</code></th><td>Slashed zero</td></tr>
+            <tr><th><code>frac</code></th><td>Fractions</td></tr>
+            <tr><th><code>case</code></th><td>Case-sensitive forms</td></tr>
+            <tr><th><code>sups</code></th><td>Superscript</td></tr>
+            <tr><th><code>subs</code></th><td>Subscript</td></tr>
+            <tr><th><code>ordn</code></th><td>Ordinals</td></tr>
+            <tr><th><code>dlig</code></th><td>Discretionary ligatures</td></tr>
+            <tr><th><code>smcp</code></th><td>Small capitals</td></tr>
+            <tr><th><code>c2sc</code></th><td>Capitals to small capitals</td></tr>
+            <tr><th><code>salt</code></th><td>Stylistic alternates</td></tr>
+            <tr><th><code>ss01</code></th><td>Serifed I (▲ i)</td></tr>
+            <tr><th><code>ss02</code></th><td>Simple a g l</td></tr>
+            <tr><th><code>ss03</code></th><td>Simple a</td></tr>
+            <tr><th><code>ss04</code></th><td>Simple g</td></tr>
+            <tr><th><code>ss05</code></th><td>Simple l (▼ L)</td></tr>
+            <tr><th><code>ss06</code></th><td>Serifed a</td></tr>
+            <tr><th><code>ss07</code></th><td>Centered ogoneks [ Ą Ę ą ę ų ] (Na-Dené)</td></tr>
+            <tr><th><code>ss08</code></th><td>N-shaped Eng [ Ŋ ] (Sami)</td></tr>
+            <tr><th><code>ss09</code></th><td>Capital figures</td></tr>
+            <tr><th><code>ss10</code></th><td>Dotted zero [ 0 ]</td></tr>
+            <tr><th><code>cv01</code></th><td>Serifed I (▲ i)</td></tr>
+            <tr><th><code>cv02</code></th><td>Simple a</td></tr>
+            <tr><th><code>cv03</code></th><td>Simple g</td></tr>
+            <tr><th><code>cv04</code></th><td>Simple l (▼ L)</td></tr>
+            <tr><th><code>cv05</code></th><td>Serifed a</td></tr>
+            <tr><th><code>cv06</code></th><td>Centered ogoneks [ Ą Ę ą ę ų ] (Na-Dené)</td></tr>
+            <tr><th><code>cv07</code></th><td>N-shaped Eng [ Ŋ ] (Sami)</td></tr>
+            <tr><th><code>cv08</code></th><td>Greek alternates for phonetics [ ɑ ꞵ ɣ ɩ ʊ ɸ ꭓ ] (IPA)</td></tr>
+            <tr><th><code>cv09</code></th><td>Greek cursive beta [ β ]</td></tr>
+            <tr><th><code>cv10</code></th><td>Greek alternate theta [ θ ]</td></tr>
+            <tr><th><code>cv11</code></th><td>Greek alternate phi [ φ ]</td></tr>
+            <tr><th><code>cv12</code></th><td>Cyrillic lowercase alternates with ascenders [ ж к ю ] (Bulgarian)</td></tr>
+            <tr><th><code>cv13</code></th><td>Cyrillic cursive be [ б ] (Serbian)</td></tr>
+            <tr><th><code>cv14</code></th><td>Cyrillic cursive forms [ в г д з и й п т ц ш щ ѝ ]</td></tr>
+            <tr><th><code>cv15</code></th><td>Cyrillic geometric forms [ Д Л Љ д л љ ]</td></tr>
+            <tr><th><code>cv16</code></th><td>Cyrillic simple forms [ Ж К ж к ӏ ]</td></tr>
+            <tr><th><code>cv17</code></th><td>Capital figures</td></tr>
+            <tr><th><code>cv18</code></th><td>Dotted zero [ 0 ]</td></tr>
+            <tr><th><code>cv19</code></th><td>Slashed zero [ 0 ]</td></tr>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <aside class="side" aria-label="Download">
+      <div class="panel">
+        <a class="btn" href="MLFonts/SourceSans3.zip" download>Download Source Sans 3 (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/SourceSans3-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/SourceSans3-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Source+Sans+3" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/SourceSans3-OFL.txt">OFL license</a>. Source Sans 3 is by Paul D. Hunt.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+</footer>
+
+<script type="application/json" id="font-config">
+{
+ "glyphs": "MLFonts/SourceSans3-glyphs.json",
+ "allLabel": "All styles",
+ "styles": [
+  {
+   "name": "ExtraLight",
+   "weight": 200,
+   "style": "normal"
+  },
+  {
+   "name": "Light",
+   "weight": 300,
+   "style": "normal"
+  },
+  {
+   "name": "Regular",
+   "weight": 400,
+   "style": "normal"
+  },
+  {
+   "name": "Medium",
+   "weight": 500,
+   "style": "normal"
+  },
+  {
+   "name": "SemiBold",
+   "weight": 600,
+   "style": "normal"
+  },
+  {
+   "name": "Bold",
+   "weight": 700,
+   "style": "normal"
+  },
+  {
+   "name": "ExtraBold",
+   "weight": 800,
+   "style": "normal"
+  },
+  {
+   "name": "Black",
+   "weight": 900,
+   "style": "normal"
+  },
+  {
+   "name": "Italic",
+   "weight": 400,
+   "style": "italic"
+  },
+  {
+   "name": "Bold Italic",
+   "weight": 700,
+   "style": "italic"
+  }
+ ],
+ "axes": [
+  {
+   "tag": "wght",
+   "name": "Weight",
+   "min": 200,
+   "max": 900,
+   "value": 400
+  }
+ ],
+ "features": [
+  [
+   "pnum",
+   "Proportional numbers"
+  ],
+  [
+   "onum",
+   "Oldstyle numbers"
+  ],
+  [
+   "zero",
+   "Slashed zero"
+  ],
+  [
+   "frac",
+   "Fractions"
+  ],
+  [
+   "case",
+   "Case-sensitive forms"
+  ],
+  [
+   "sups",
+   "Superscript"
+  ],
+  [
+   "subs",
+   "Subscript"
+  ],
+  [
+   "ordn",
+   "Ordinals"
+  ],
+  [
+   "dlig",
+   "Discretionary ligatures"
+  ],
+  [
+   "smcp",
+   "Small capitals"
+  ],
+  [
+   "c2sc",
+   "Capitals to small capitals"
+  ],
+  [
+   "salt",
+   "Stylistic alternates"
+  ],
+  [
+   "ss01",
+   "Serifed I (▲ i)"
+  ],
+  [
+   "ss02",
+   "Simple a g l"
+  ],
+  [
+   "ss03",
+   "Simple a"
+  ],
+  [
+   "ss04",
+   "Simple g"
+  ],
+  [
+   "ss05",
+   "Simple l (▼ L)"
+  ],
+  [
+   "ss06",
+   "Serifed a"
+  ],
+  [
+   "ss07",
+   "Centered ogoneks [ Ą Ę ą ę ų ] (Na-Dené)"
+  ],
+  [
+   "ss08",
+   "N-shaped Eng [ Ŋ ] (Sami)"
+  ],
+  [
+   "ss09",
+   "Capital figures"
+  ],
+  [
+   "ss10",
+   "Dotted zero [ 0 ]"
+  ],
+  [
+   "cv01",
+   "Serifed I (▲ i)"
+  ],
+  [
+   "cv02",
+   "Simple a"
+  ],
+  [
+   "cv03",
+   "Simple g"
+  ],
+  [
+   "cv04",
+   "Simple l (▼ L)"
+  ],
+  [
+   "cv05",
+   "Serifed a"
+  ],
+  [
+   "cv06",
+   "Centered ogoneks [ Ą Ę ą ę ų ] (Na-Dené)"
+  ],
+  [
+   "cv07",
+   "N-shaped Eng [ Ŋ ] (Sami)"
+  ],
+  [
+   "cv08",
+   "Greek alternates for phonetics [ ɑ ꞵ ɣ ɩ ʊ ɸ ꭓ ] (IPA)"
+  ],
+  [
+   "cv09",
+   "Greek cursive beta [ β ]"
+  ],
+  [
+   "cv10",
+   "Greek alternate theta [ θ ]"
+  ],
+  [
+   "cv11",
+   "Greek alternate phi [ φ ]"
+  ],
+  [
+   "cv12",
+   "Cyrillic lowercase alternates with ascenders [ ж к ю ] (Bulgarian)"
+  ],
+  [
+   "cv13",
+   "Cyrillic cursive be [ б ] (Serbian)"
+  ],
+  [
+   "cv14",
+   "Cyrillic cursive forms [ в г д з и й п т ц ш щ ѝ ]"
+  ],
+  [
+   "cv15",
+   "Cyrillic geometric forms [ Д Л Љ д л љ ]"
+  ],
+  [
+   "cv16",
+   "Cyrillic simple forms [ Ж К ж к ӏ ]"
+  ],
+  [
+   "cv17",
+   "Capital figures"
+  ],
+  [
+   "cv18",
+   "Dotted zero [ 0 ]"
+  ],
+  [
+   "cv19",
+   "Slashed zero [ 0 ]"
+  ]
+ ]
+}
+</script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
+</body>
+</html>
