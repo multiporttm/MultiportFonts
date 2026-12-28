@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gentium Book · Multiport Fonts</title>
+<meta name="description" content="Gentium Book: A serif font by SIL Global. Free download under the Open Font License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/font-page.css">
+<style>
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-MediumItalic.ttf") format("truetype"); font-weight: 500; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-SemiBoldItalic.ttf") format("truetype"); font-weight: 600; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-BoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; font-display: swap; }
+  :root { --font: "Gentium Book File", serif; --baseline: 118px; --title-weight: 700; }
+  .ui-sample { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; font-family: var(--font); }
+  .ui-sample .tile { border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--bg); }
+  .ui-sample .k { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .ui-sample .v { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-feature-settings: "tnum" 1; }
+  .ui-sample .d { font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Multiport Fonts</a>
+    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Gentium Book</h1>
+    <p>Gentium Book is a serif font by SIL Global. 4 weights from Regular to Bold, with italics.</p>
+    <ul class="facts">
+      <li>8 styles</li>
+      <li>Weights <strong>400&ndash;700</strong></li>
+      <li>With <strong>italic</strong></li>
+      <li><strong data-char-count>2,725</strong> characters</li>
+      <li>Version <strong>7.000</strong></li>
+      <li>License <strong>OFL 1.1</strong></li>
+      <li>By <strong>SIL Global</strong></li>
+    </ul>
+  </section>
+
+  <div class="layout">
+    <div>
+      <div class="tabs" role="tablist" aria-label="Gentium Book">
+        <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
+        <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
+        <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
+        <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
+      </div>
+
+      <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <p class="note">This font is large (8.1 MB), so it can take a moment to load.</p>
+        <div class="panel">
+          <h2>Type tester</h2>
+          <div class="controls">
+            <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
+            <select id="testStyle" aria-label="Style"></select>
+          </div>
+          <div class="size-row">
+            <label for="testSize">Size</label>
+            <input id="testSize" type="range" min="10" max="120" value="40">
+            <span id="testSizeVal">40px</span>
+          </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
+          <div id="testerRows"></div>
+        </div>
+
+        <div class="panel">
+          <h2>In a story</h2>
+          <div class="paragraph face">
+            <h3 style="font-weight:700;font-size:2rem;line-height:1.15;margin:0 0 12px">The quiet art of setting type</h3>
+            <p style="margin:0 0 12px">Good type disappears. The reader never notices the shapes of the letters, only the ideas they carry, line after line and page after page.</p>
+            <p style="margin:0">A serif's small strokes guide the eye along each line, which is why serifs have filled books and newspapers for five hundred years.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
+        <div class="panel">
+          <h2>Characters</h2>
+          <div class="glyph-tools">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
+            <span class="count" id="glyphCount" aria-live="polite"></span>
+          </div>
+          <div class="inspector" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
+            <dl>
+              <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
+              <dt>Code point</dt><dd id="inspCode">U+0041</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
+              <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
+              <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
+            </dl>
+          </div>
+          <p class="muted" style="font-size:0.88rem">The dashed line is the baseline.</p>
+          <div id="glyphBlocks"><p class="muted">Loading characters...</p></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
+        <div class="panel">
+          <h2>Install on your computer</h2>
+          <h3>macOS</h3>
+          <p>Double-click the 8 <code>.ttf</code> files (select them all first) and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/GentiumBook-*.ttf</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
+          <h3>Windows</h3>
+          <p>Right-click the 8 <code>.ttf</code> files (select them all first) and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <h3>Linux</h3>
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
+cp GentiumBook-*.ttf ~/.local/share/fonts/
+fc-cache -f</pre></div>
+        </div>
+
+        <div class="panel">
+          <h2>Use it on a website</h2>
+          <h3>With Fontsource (npm)</h3>
+          <div class="code-wrap"><pre class="code">npm install @fontsource/gentium-book</pre></div>
+          <div class="code-wrap"><pre class="code">import &quot;@fontsource/gentium-book&quot;;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Gentium Book&quot;, serif;
+}</pre></div>
+          <h3>Self-hosted</h3>
+          <p>Copy the 8 <code>.ttf</code> files into your site, for example into a <code>/fonts</code> folder, and add:</p>
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-Regular.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-Medium.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-SemiBold.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-Bold.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-Italic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-MediumItalic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-SemiBoldItalic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Gentium Book&quot;;
+  src: url(&quot;/fonts/GentiumBook-BoldItalic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  font-family: &quot;Gentium Book&quot;, serif;
+}</pre></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+        <div class="panel">
+          <h2>About this font</h2>
+          <table>
+            <tr><th>Family</th><td>Gentium Book</td></tr>
+            <tr><th>Designer</th><td>SIL Global</td></tr>
+            <tr><th>Category</th><td>Serif</td></tr>
+            <tr><th>Type</th><td>Static fonts: 8 files</td></tr>
+            <tr><th>Styles</th><td>Regular, Medium, SemiBold, Bold, Italic, Medium Italic, SemiBold Italic, Bold Italic</td></tr>
+            <tr><th>Version</th><td>7.000</td></tr>
+            <tr><th>Characters</th><td><span data-char-count>2,725</span></td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 8.1 MB in all</td></tr>
+            <tr><th>License</th><td><a href="MLFonts/GentiumBook-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
+            <tr><th>Official page</th><td><a href="https://github.com/silnrsi/font-gentium" target="_blank" rel="noopener">github.com/silnrsi/font-gentium</a></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>About this copy</h2>
+          <p style="margin:0">These are the official Gentium Book files, unchanged, hosted here under the Open Font License.  Hosted here from the official Gentium Book project files.</p>
+        </div>
+        <div class="panel">
+          <h2>OpenType features</h2>
+          <p>Turn these on in the type tester under <strong>OpenType features</strong>, or in CSS with <code>font-feature-settings</code>.</p>
+          <table>
+            <tr><th><code>lnum</code></th><td>Lining numbers</td></tr>
+            <tr><th><code>onum</code></th><td>Oldstyle numbers</td></tr>
+            <tr><th><code>frac</code></th><td>Fractions</td></tr>
+            <tr><th><code>sups</code></th><td>Superscript</td></tr>
+            <tr><th><code>subs</code></th><td>Subscript</td></tr>
+            <tr><th><code>smcp</code></th><td>Small capitals</td></tr>
+            <tr><th><code>c2sc</code></th><td>Capitals to small capitals</td></tr>
+            <tr><th><code>ss01</code></th><td>Single-story a and g</td></tr>
+            <tr><th><code>ss04</code></th><td>Barred-bowl forms</td></tr>
+            <tr><th><code>ss05</code></th><td>Slanted italic specials</td></tr>
+            <tr><th><code>ss07</code></th><td>Low-profile diacritics</td></tr>
+            <tr><th><code>ss11</code></th><td>Single-story a</td></tr>
+            <tr><th><code>ss12</code></th><td>Single-story g</td></tr>
+            <tr><th><code>cv13</code></th><td>Capital B hook</td></tr>
+            <tr><th><code>cv14</code></th><td>Lowercase beta</td></tr>
+            <tr><th><code>cv17</code></th><td>Capital D hook</td></tr>
+            <tr><th><code>cv19</code></th><td>Lowercase ezh curl</td></tr>
+            <tr><th><code>cv20</code></th><td>Capital Ezh</td></tr>
+            <tr><th><code>cv25</code></th><td>Lowercase rams horn</td></tr>
+            <tr><th><code>cv28</code></th><td>Capital H stroke</td></tr>
+            <tr><th><code>cv37</code></th><td>Lowercase J stroke hook</td></tr>
+            <tr><th><code>cv43</code></th><td>Capital Eng</td></tr>
+            <tr><th><code>cv44</code></th><td>Capital N left hook</td></tr>
+            <tr><th><code>cv46</code></th><td>Open O</td></tr>
+            <tr><th><code>cv47</code></th><td>OU</td></tr>
+            <tr><th><code>cv49</code></th><td>Lowercase p hook</td></tr>
+            <tr><th><code>cv55</code></th><td>Capital R tail</td></tr>
+            <tr><th><code>cv57</code></th><td>Capital T hook</td></tr>
+            <tr><th><code>cv62</code></th><td>V hook</td></tr>
+            <tr><th><code>cv68</code></th><td>Capital Y hook</td></tr>
+            <tr><th><code>cv69</code></th><td>Clicks</td></tr>
+            <tr><th><code>cv70</code></th><td>Modifier apostrophe</td></tr>
+            <tr><th><code>cv71</code></th><td>Modifier colon</td></tr>
+            <tr><th><code>cv75</code></th><td>Vietnamese diacritics</td></tr>
+            <tr><th><code>cv76</code></th><td>Ogonek</td></tr>
+            <tr><th><code>cv77</code></th><td>Caron</td></tr>
+            <tr><th><code>cv78</code></th><td>Greek circumflex</td></tr>
+            <tr><th><code>cv79</code></th><td>Kayan diacritics</td></tr>
+            <tr><th><code>cv80</code></th><td>Cyrillic E</td></tr>
+            <tr><th><code>cv81</code></th><td>Cyrillic lowercase shha</td></tr>
+            <tr><th><code>cv82</code></th><td>Cyrillic breve</td></tr>
+            <tr><th><code>cv83</code></th><td>Greek iota adscript</td></tr>
+            <tr><th><code>cv84</code></th><td>Cyr Serbian Macedonian</td></tr>
+            <tr><th><code>cv90</code></th><td>Chinantec tones</td></tr>
+            <tr><th><code>cv91</code></th><td>Tone letters</td></tr>
+            <tr><th><code>cv92</code></th><td>Tone contour staves</td></tr>
+            <tr><th><code>cv98</code></th><td>Empty set</td></tr>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <aside class="side" aria-label="Download">
+      <div class="panel">
+        <a class="btn" href="MLFonts/GentiumBook.zip" download>Download Gentium Book (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">8 font files <span>8.1 MB</span></span></li>
+          <li><a href="https://github.com/silnrsi/font-gentium" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 8 files and the <a href="MLFonts/GentiumBook-OFL.txt">OFL license</a>. Gentium Book is by SIL Global.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+</footer>
+
+<script type="application/json" id="font-config">
+{
+ "glyphs": "MLFonts/GentiumBook-glyphs.json",
+ "allLabel": "All styles",
+ "styles": [
+  {
+   "name": "Regular",
+   "weight": 400,
+   "style": "normal"
+  },
+  {
+   "name": "Medium",
+   "weight": 500,
+   "style": "normal"
+  },
+  {
+   "name": "SemiBold",
+   "weight": 600,
+   "style": "normal"
+  },
+  {
+   "name": "Bold",
+   "weight": 700,
+   "style": "normal"
+  },
+  {
+   "name": "Italic",
+   "weight": 400,
+   "style": "italic"
+  },
+  {
+   "name": "Medium Italic",
+   "weight": 500,
+   "style": "italic"
+  },
+  {
+   "name": "SemiBold Italic",
+   "weight": 600,
+   "style": "italic"
+  },
+  {
+   "name": "Bold Italic",
+   "weight": 700,
+   "style": "italic"
+  }
+ ],
+ "axes": [],
+ "features": [
+  [
+   "lnum",
+   "Lining numbers"
+  ],
+  [
+   "onum",
+   "Oldstyle numbers"
+  ],
+  [
+   "frac",
+   "Fractions"
+  ],
+  [
+   "sups",
+   "Superscript"
+  ],
+  [
+   "subs",
+   "Subscript"
+  ],
+  [
+   "smcp",
+   "Small capitals"
+  ],
+  [
+   "c2sc",
+   "Capitals to small capitals"
+  ],
+  [
+   "ss01",
+   "Single-story a and g"
+  ],
+  [
+   "ss04",
+   "Barred-bowl forms"
+  ],
+  [
+   "ss05",
+   "Slanted italic specials"
+  ],
+  [
+   "ss07",
+   "Low-profile diacritics"
+  ],
+  [
+   "ss11",
+   "Single-story a"
+  ],
+  [
+   "ss12",
+   "Single-story g"
+  ],
+  [
+   "cv13",
+   "Capital B hook"
+  ],
+  [
+   "cv14",
+   "Lowercase beta"
+  ],
+  [
+   "cv17",
+   "Capital D hook"
+  ],
+  [
+   "cv19",
+   "Lowercase ezh curl"
+  ],
+  [
+   "cv20",
+   "Capital Ezh"
+  ],
+  [
+   "cv25",
+   "Lowercase rams horn"
+  ],
+  [
+   "cv28",
+   "Capital H stroke"
+  ],
+  [
+   "cv37",
+   "Lowercase J stroke hook"
+  ],
+  [
+   "cv43",
+   "Capital Eng"
+  ],
+  [
+   "cv44",
+   "Capital N left hook"
+  ],
+  [
+   "cv46",
+   "Open O"
+  ],
+  [
+   "cv47",
+   "OU"
+  ],
+  [
+   "cv49",
+   "Lowercase p hook"
+  ],
+  [
+   "cv55",
+   "Capital R tail"
+  ],
+  [
+   "cv57",
+   "Capital T hook"
+  ],
+  [
+   "cv62",
+   "V hook"
+  ],
+  [
+   "cv68",
+   "Capital Y hook"
+  ],
+  [
+   "cv69",
+   "Clicks"
+  ],
+  [
+   "cv70",
+   "Modifier apostrophe"
+  ],
+  [
+   "cv71",
+   "Modifier colon"
+  ],
+  [
+   "cv75",
+   "Vietnamese diacritics"
+  ],
+  [
+   "cv76",
+   "Ogonek"
+  ],
+  [
+   "cv77",
+   "Caron"
+  ],
+  [
+   "cv78",
+   "Greek circumflex"
+  ],
+  [
+   "cv79",
+   "Kayan diacritics"
+  ],
+  [
+   "cv80",
+   "Cyrillic E"
+  ],
+  [
+   "cv81",
+   "Cyrillic lowercase shha"
+  ],
+  [
+   "cv82",
+   "Cyrillic breve"
+  ],
+  [
+   "cv83",
+   "Greek iota adscript"
+  ],
+  [
+   "cv84",
+   "Cyr Serbian Macedonian"
+  ],
+  [
+   "cv90",
+   "Chinantec tones"
+  ],
+  [
+   "cv91",
+   "Tone letters"
+  ],
+  [
+   "cv92",
+   "Tone contour staves"
+  ],
+  [
+   "cv98",
+   "Empty set"
+  ]
+ ]
+}
+</script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
+</body>
+</html>

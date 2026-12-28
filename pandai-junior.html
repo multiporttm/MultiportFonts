@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pandai Junior · Multiport Fonts</title>
+<meta name="description" content="Pandai Junior: A sans-serif by Pandai Education. Free download under the Open Font License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/font-page.css">
+<style>
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-LightItalic.ttf") format("truetype"); font-weight: 300; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-MediumItalic.ttf") format("truetype"); font-weight: 500; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-SemiBoldItalic.ttf") format("truetype"); font-weight: 600; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Pandai Junior File"; src: url("MLFonts/PandaiJunior-BoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; font-display: swap; }
+  :root { --font: "Pandai Junior File", sans-serif; --baseline: 126px; --title-weight: 700; }
+  .ui-sample { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; font-family: var(--font); }
+  .ui-sample .tile { border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--bg); }
+  .ui-sample .k { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .ui-sample .v { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-feature-settings: "tnum" 1; }
+  .ui-sample .d { font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Multiport Fonts</a>
+    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Pandai Junior</h1>
+    <p>Pandai Junior is a sans-serif by Pandai Education. 5 weights from Light to Bold, with italics.</p>
+    <ul class="facts">
+      <li>10 styles</li>
+      <li>Weights <strong>300&ndash;700</strong></li>
+      <li>With <strong>italic</strong></li>
+      <li><strong data-char-count>3,108</strong> characters</li>
+      <li>Version <strong>1.001</strong></li>
+      <li>License <strong>OFL 1.1</strong></li>
+      <li>By <strong>Pandai Education</strong></li>
+    </ul>
+  </section>
+
+  <div class="layout">
+    <div>
+      <div class="tabs" role="tablist" aria-label="Pandai Junior">
+        <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
+        <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
+        <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
+        <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
+      </div>
+
+      <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <p class="note">This font is large (14.7 MB), so it can take a moment to load.</p>
+        <div class="panel">
+          <h2>Type tester</h2>
+          <div class="controls">
+            <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
+            <select id="testStyle" aria-label="Style"></select>
+          </div>
+          <div class="size-row">
+            <label for="testSize">Size</label>
+            <input id="testSize" type="range" min="10" max="120" value="40">
+            <span id="testSizeVal">40px</span>
+          </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
+          <div id="testerRows"></div>
+        </div>
+
+        <div class="panel">
+          <h2>In an interface</h2>
+          <div class="ui-sample">
+            <div class="tile"><div class="k">Revenue</div><div class="v">$48,210</div><div class="d">+12.4% this month</div></div>
+            <div class="tile"><div class="k">Active users</div><div class="v">3,982</div><div class="d">+318 since Monday</div></div>
+            <div class="tile"><div class="k">Uptime</div><div class="v">99.98%</div><div class="d">Last 90 days</div></div>
+          </div>
+          <div class="paragraph face" style="margin-top:20px">
+            <h3 style="font-weight:700">Clear type for interfaces and text</h3>
+            <p style="margin:0">Good interface type stays out of the way. It reads clearly at small sizes, keeps numbers lined up in tables and still has enough character to make a headline feel like yours.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
+        <div class="panel">
+          <h2>Characters</h2>
+          <div class="glyph-tools">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
+            <span class="count" id="glyphCount" aria-live="polite"></span>
+          </div>
+          <div class="inspector" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
+            <dl>
+              <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
+              <dt>Code point</dt><dd id="inspCode">U+0041</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
+              <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
+              <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
+            </dl>
+          </div>
+          <p class="muted" style="font-size:0.88rem">The dashed line is the baseline.</p>
+          <div id="glyphBlocks"><p class="muted">Loading characters...</p></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
+        <div class="panel">
+          <h2>Install on your computer</h2>
+          <h3>macOS</h3>
+          <p>Double-click the 10 <code>.ttf</code> files (select them all first) and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/PandaiJunior-*.ttf</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
+          <h3>Windows</h3>
+          <p>Right-click the 10 <code>.ttf</code> files (select them all first) and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <h3>Linux</h3>
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
+cp PandaiJunior-*.ttf ~/.local/share/fonts/
+fc-cache -f</pre></div>
+        </div>
+
+        <div class="panel">
+          <h2>Use it on a website</h2>
+          <h3>With Fontsource (npm)</h3>
+          <div class="code-wrap"><pre class="code">npm install @fontsource/pandai-junior</pre></div>
+          <div class="code-wrap"><pre class="code">import &quot;@fontsource/pandai-junior&quot;;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Pandai Junior&quot;, sans-serif;
+}</pre></div>
+          <h3>Self-hosted</h3>
+          <p>Copy the 10 <code>.ttf</code> files into your site, for example into a <code>/fonts</code> folder, and add:</p>
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-Light.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-Regular.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-Medium.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-SemiBold.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-Bold.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-LightItalic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-Italic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-MediumItalic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-SemiBoldItalic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Pandai Junior&quot;;
+  src: url(&quot;/fonts/PandaiJunior-BoldItalic.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  font-family: &quot;Pandai Junior&quot;, sans-serif;
+}</pre></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+        <div class="panel">
+          <h2>About this font</h2>
+          <table>
+            <tr><th>Family</th><td>Pandai Junior</td></tr>
+            <tr><th>Designer</th><td>Pandai Education</td></tr>
+            <tr><th>Category</th><td>Sans-serif</td></tr>
+            <tr><th>Type</th><td>Static fonts: 10 files</td></tr>
+            <tr><th>Styles</th><td>Light, Regular, Medium, SemiBold, Bold, Light Italic, Italic, Medium Italic, SemiBold Italic, Bold Italic</td></tr>
+            <tr><th>Version</th><td>1.001</td></tr>
+            <tr><th>Characters</th><td><span data-char-count>3,108</span></td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 14.7 MB in all</td></tr>
+            <tr><th>License</th><td><a href="MLFonts/PandaiJunior-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
+            <tr><th>Official page</th><td><a href="https://github.com/p-n-ai/font-pandai-junior" target="_blank" rel="noopener">github.com/p-n-ai/font-pandai-junior</a></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>About this copy</h2>
+          <p style="margin:0">These are the official Pandai Junior files, unchanged, hosted here under the Open Font License.  Hosted here from the official Pandai Junior project files.</p>
+        </div>
+        <div class="panel">
+          <h2>OpenType features</h2>
+          <p>Turn these on in the type tester under <strong>OpenType features</strong>, or in CSS with <code>font-feature-settings</code>.</p>
+          <table>
+            <tr><th><code>frac</code></th><td>Fractions</td></tr>
+            <tr><th><code>sups</code></th><td>Superscript</td></tr>
+            <tr><th><code>subs</code></th><td>Subscript</td></tr>
+            <tr><th><code>dlig</code></th><td>Discretionary ligatures</td></tr>
+            <tr><th><code>smcp</code></th><td>Small capitals</td></tr>
+            <tr><th><code>c2sc</code></th><td>Capitals to small capitals</td></tr>
+            <tr><th><code>salt</code></th><td>Stylistic alternates</td></tr>
+            <tr><th><code>ss01</code></th><td>Double-story a and g</td></tr>
+            <tr><th><code>ss04</code></th><td>Barred-bowl forms</td></tr>
+            <tr><th><code>ss05</code></th><td>Slanted italic specials</td></tr>
+            <tr><th><code>ss06</code></th><td>Alternate form of numeral four with open top</td></tr>
+            <tr><th><code>ss13</code></th><td>Double-story a</td></tr>
+            <tr><th><code>ss14</code></th><td>Double-story g</td></tr>
+            <tr><th><code>cv01</code></th><td>One</td></tr>
+            <tr><th><code>cv04</code></th><td>Four</td></tr>
+            <tr><th><code>cv06</code></th><td>Six</td></tr>
+            <tr><th><code>cv07</code></th><td>Seven</td></tr>
+            <tr><th><code>cv09</code></th><td>Nine</td></tr>
+            <tr><th><code>cv10</code></th><td>Zero</td></tr>
+            <tr><th><code>cv13</code></th><td>Capital B hook</td></tr>
+            <tr><th><code>cv17</code></th><td>Capital D hook</td></tr>
+            <tr><th><code>cv19</code></th><td>Lowercase ezh curl</td></tr>
+            <tr><th><code>cv20</code></th><td>Capital Ezh</td></tr>
+            <tr><th><code>cv25</code></th><td>Lowercase rams horn</td></tr>
+            <tr><th><code>cv28</code></th><td>Capital H stroke</td></tr>
+            <tr><th><code>cv30</code></th><td>Capital I</td></tr>
+            <tr><th><code>cv31</code></th><td>Lowercase i</td></tr>
+            <tr><th><code>cv34</code></th><td>Lowercase j</td></tr>
+            <tr><th><code>cv35</code></th><td>Capital J</td></tr>
+            <tr><th><code>cv37</code></th><td>Lowercase J stroke hook</td></tr>
+            <tr><th><code>cv39</code></th><td>Lowercase l</td></tr>
+            <tr><th><code>cv43</code></th><td>Capital Eng</td></tr>
+            <tr><th><code>cv44</code></th><td>Capital N left hook</td></tr>
+            <tr><th><code>cv46</code></th><td>Open O</td></tr>
+            <tr><th><code>cv47</code></th><td>OU</td></tr>
+            <tr><th><code>cv49</code></th><td>Lowercase p hook</td></tr>
+            <tr><th><code>cv51</code></th><td>Lowercase q</td></tr>
+            <tr><th><code>cv52</code></th><td>Capital Q</td></tr>
+            <tr><th><code>cv55</code></th><td>Capital R tail</td></tr>
+            <tr><th><code>cv56</code></th><td>Lowercase t</td></tr>
+            <tr><th><code>cv57</code></th><td>Capital T hook</td></tr>
+            <tr><th><code>cv62</code></th><td>V hook</td></tr>
+            <tr><th><code>cv67</code></th><td>Lowercase y</td></tr>
+            <tr><th><code>cv68</code></th><td>Capital Y hook</td></tr>
+            <tr><th><code>cv69</code></th><td>Clicks</td></tr>
+            <tr><th><code>cv70</code></th><td>Modifier apostrophe</td></tr>
+            <tr><th><code>cv71</code></th><td>Modifier colon</td></tr>
+            <tr><th><code>cv75</code></th><td>Vietnamese diacritics</td></tr>
+            <tr><th><code>cv76</code></th><td>Ogonek</td></tr>
+            <tr><th><code>cv77</code></th><td>Caron</td></tr>
+            <tr><th><code>cv79</code></th><td>Kayan diacritics</td></tr>
+            <tr><th><code>cv80</code></th><td>Cyrillic E</td></tr>
+            <tr><th><code>cv81</code></th><td>Cyrillic lowercase shha</td></tr>
+            <tr><th><code>cv82</code></th><td>Cyrillic breve</td></tr>
+            <tr><th><code>cv84</code></th><td>Cyr Serbian Macedonian</td></tr>
+            <tr><th><code>cv90</code></th><td>Chinantec tones</td></tr>
+            <tr><th><code>cv91</code></th><td>Tone letters</td></tr>
+            <tr><th><code>cv92</code></th><td>Tone contour staves</td></tr>
+            <tr><th><code>cv98</code></th><td>Empty set</td></tr>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <aside class="side" aria-label="Download">
+      <div class="panel">
+        <a class="btn" href="MLFonts/PandaiJunior.zip" download>Download Pandai Junior (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">10 font files <span>14.7 MB</span></span></li>
+          <li><a href="https://github.com/p-n-ai/font-pandai-junior" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 10 files and the <a href="MLFonts/PandaiJunior-OFL.txt">OFL license</a>. Pandai Junior is by Pandai Education.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+</footer>
+
+<script type="application/json" id="font-config">
+{
+ "glyphs": "MLFonts/PandaiJunior-glyphs.json",
+ "allLabel": "All styles",
+ "styles": [
+  {
+   "name": "Light",
+   "weight": 300,
+   "style": "normal"
+  },
+  {
+   "name": "Regular",
+   "weight": 400,
+   "style": "normal"
+  },
+  {
+   "name": "Medium",
+   "weight": 500,
+   "style": "normal"
+  },
+  {
+   "name": "SemiBold",
+   "weight": 600,
+   "style": "normal"
+  },
+  {
+   "name": "Bold",
+   "weight": 700,
+   "style": "normal"
+  },
+  {
+   "name": "Light Italic",
+   "weight": 300,
+   "style": "italic"
+  },
+  {
+   "name": "Italic",
+   "weight": 400,
+   "style": "italic"
+  },
+  {
+   "name": "Medium Italic",
+   "weight": 500,
+   "style": "italic"
+  },
+  {
+   "name": "SemiBold Italic",
+   "weight": 600,
+   "style": "italic"
+  },
+  {
+   "name": "Bold Italic",
+   "weight": 700,
+   "style": "italic"
+  }
+ ],
+ "axes": [],
+ "features": [
+  [
+   "frac",
+   "Fractions"
+  ],
+  [
+   "sups",
+   "Superscript"
+  ],
+  [
+   "subs",
+   "Subscript"
+  ],
+  [
+   "dlig",
+   "Discretionary ligatures"
+  ],
+  [
+   "smcp",
+   "Small capitals"
+  ],
+  [
+   "c2sc",
+   "Capitals to small capitals"
+  ],
+  [
+   "salt",
+   "Stylistic alternates"
+  ],
+  [
+   "ss01",
+   "Double-story a and g"
+  ],
+  [
+   "ss04",
+   "Barred-bowl forms"
+  ],
+  [
+   "ss05",
+   "Slanted italic specials"
+  ],
+  [
+   "ss06",
+   "Alternate form of numeral four with open top"
+  ],
+  [
+   "ss13",
+   "Double-story a"
+  ],
+  [
+   "ss14",
+   "Double-story g"
+  ],
+  [
+   "cv01",
+   "One"
+  ],
+  [
+   "cv04",
+   "Four"
+  ],
+  [
+   "cv06",
+   "Six"
+  ],
+  [
+   "cv07",
+   "Seven"
+  ],
+  [
+   "cv09",
+   "Nine"
+  ],
+  [
+   "cv10",
+   "Zero"
+  ],
+  [
+   "cv13",
+   "Capital B hook"
+  ],
+  [
+   "cv17",
+   "Capital D hook"
+  ],
+  [
+   "cv19",
+   "Lowercase ezh curl"
+  ],
+  [
+   "cv20",
+   "Capital Ezh"
+  ],
+  [
+   "cv25",
+   "Lowercase rams horn"
+  ],
+  [
+   "cv28",
+   "Capital H stroke"
+  ],
+  [
+   "cv30",
+   "Capital I"
+  ],
+  [
+   "cv31",
+   "Lowercase i"
+  ],
+  [
+   "cv34",
+   "Lowercase j"
+  ],
+  [
+   "cv35",
+   "Capital J"
+  ],
+  [
+   "cv37",
+   "Lowercase J stroke hook"
+  ],
+  [
+   "cv39",
+   "Lowercase l"
+  ],
+  [
+   "cv43",
+   "Capital Eng"
+  ],
+  [
+   "cv44",
+   "Capital N left hook"
+  ],
+  [
+   "cv46",
+   "Open O"
+  ],
+  [
+   "cv47",
+   "OU"
+  ],
+  [
+   "cv49",
+   "Lowercase p hook"
+  ],
+  [
+   "cv51",
+   "Lowercase q"
+  ],
+  [
+   "cv52",
+   "Capital Q"
+  ],
+  [
+   "cv55",
+   "Capital R tail"
+  ],
+  [
+   "cv56",
+   "Lowercase t"
+  ],
+  [
+   "cv57",
+   "Capital T hook"
+  ],
+  [
+   "cv62",
+   "V hook"
+  ],
+  [
+   "cv67",
+   "Lowercase y"
+  ],
+  [
+   "cv68",
+   "Capital Y hook"
+  ],
+  [
+   "cv69",
+   "Clicks"
+  ],
+  [
+   "cv70",
+   "Modifier apostrophe"
+  ],
+  [
+   "cv71",
+   "Modifier colon"
+  ],
+  [
+   "cv75",
+   "Vietnamese diacritics"
+  ],
+  [
+   "cv76",
+   "Ogonek"
+  ],
+  [
+   "cv77",
+   "Caron"
+  ],
+  [
+   "cv79",
+   "Kayan diacritics"
+  ],
+  [
+   "cv80",
+   "Cyrillic E"
+  ],
+  [
+   "cv81",
+   "Cyrillic lowercase shha"
+  ],
+  [
+   "cv82",
+   "Cyrillic breve"
+  ],
+  [
+   "cv84",
+   "Cyr Serbian Macedonian"
+  ],
+  [
+   "cv90",
+   "Chinantec tones"
+  ],
+  [
+   "cv91",
+   "Tone letters"
+  ],
+  [
+   "cv92",
+   "Tone contour staves"
+  ],
+  [
+   "cv98",
+   "Empty set"
+  ]
+ ]
+}
+</script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
+</body>
+</html>
