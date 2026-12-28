@@ -246,15 +246,49 @@
   }
   var timer;
   search.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(renderGlyphs, 120); });
+  // The page lists its characters as code-point ranges; names come from shared Unicode tables, fetched on first use.
+  function hangulName(u) {
+    var L = ["G","GG","N","D","DD","R","M","B","BB","S","SS","","J","JJ","C","K","T","P","H"],
+        V = ["A","AE","YA","YAE","EO","E","YEO","YE","O","WA","WAE","OE","YO","U","WEO","WE","WI","YU","EU","YI","I"],
+        T = ["","G","GG","GS","N","NJ","NH","D","L","LG","LM","LB","LS","LT","LP","LH","M","B","BS","S","SS","NG","J","C","K","T","P","H"];
+    var s = u - 0xAC00;
+    return "HANGUL SYLLABLE " + L[Math.floor(s / 588)] + V[Math.floor((s % 588) / 28)] + T[s % 28];
+  }
+  function algoName(u, block) {
+    var hex = u.toString(16).toUpperCase();
+    if (/^CJK Unified Ideographs/.test(block)) return "CJK UNIFIED IDEOGRAPH-" + hex;
+    if (/^CJK Compatibility Ideographs/.test(block)) return "CJK COMPATIBILITY IDEOGRAPH-" + hex;
+    if (block === "Hangul Syllables") return hangulName(u);
+    if (/^Tangut( Supplement)?$/.test(block)) return "TANGUT IDEOGRAPH-" + hex;
+    if (block === "Khitan Small Script") return "KHITAN SMALL SCRIPT CHARACTER-" + hex;
+    if (block === "Nushu") return "NUSHU CHARACTER-" + hex;
+    return "";
+  }
+  function getJSON(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function loadGlyphs() {
     if (loaded) return;
     loaded = true;
-    fetch(config.glyphs).then(function (r) {
-      if (!r.ok) throw new Error(r.status);
-      return r.json();
-    }).then(function (data) {
-      data.blocks.forEach(function (b) {
-        b.chars.forEach(function (c) { all.push({ u: c[0], name: c[1], block: b.name, mark: c[2] === 1 }); });
+    var cps = [];
+    (config.chars || "").split(",").forEach(function (r) {
+      if (!r) return;
+      var p = r.split("-"), a = parseInt(p[0], 16), b = p[1] ? parseInt(p[1], 16) : a;
+      for (var u = a; u <= b; u++) cps.push(u);
+    });
+    var pagesNeeded = {};
+    cps.forEach(function (u) { pagesNeeded[u >> 12] = true; });
+    var over = config.charNames || {};
+    Promise.all([getJSON("assets/uni/blocks.json")].concat(Object.keys(pagesNeeded).map(function (k) {
+      return getJSON("assets/uni/n" + (+k).toString(16) + ".json").then(function (d) { d.k = +k; return d; }, function () { return { k: +k, n: {}, m: [] }; });
+    }))).then(function (res) {
+      var blocks = res[0], names = {}, marks = {};
+      res.slice(1).forEach(function (d) { for (var h in d.n) names[parseInt(h, 16)] = d.n[h]; d.m.forEach(function (u) { marks[u] = true; }); });
+      var bi = 0;
+      cps.forEach(function (u) {
+        while (bi < blocks.length && blocks[bi][1] < u) bi++;
+        var block = blocks[bi] && blocks[bi][0] <= u ? blocks[bi][2] : "No Block";
+        var o = over[u.toString(16)];
+        if (o) block = o[1];
+        all.push({ u: u, name: o ? o[0] : (names[u] || algoName(u, block)), block: block, mark: !!marks[u] });
       });
       Array.prototype.forEach.call(document.querySelectorAll("[data-char-count]"), function (n) {
         n.textContent = all.length.toLocaleString();

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "DINDOT File"; src: url("MLFonts/DINDOT-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -31,18 +32,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>DINDOT</h1>
-    <p>DINDOT is a display font by Bert Driehuis, Rick Radewagen. 4 weights from Regular to Bold, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>DINDOT</span></nav>
+        <h1>DINDOT</h1>
+        <p class="lede">DINDOT is a display font by Bert Driehuis, Rick Radewagen. 4 weights from Regular to Bold, with italics.</p>
+        <ul class="facts">
       <li>8 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -50,18 +58,33 @@
       <li>Version <strong>1.001</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Bert Driehuis and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/DINDOT.zip" download>Download DINDOT (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">8 font files <span>4.1 MB</span></span></li>
+          <li><a href="https://github.com/Snowboard-Software/dindot" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 8 files and the <a href="MLFonts/DINDOT-OFL.txt">OFL license</a>. DINDOT is by Bert Driehuis, Rick Radewagen.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="DINDOT">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -243,28 +266,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/DINDOT.zip" download>Download DINDOT (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">8 font files <span>4.1 MB</span></span></li>
-          <li><a href="https://github.com/Snowboard-Software/dindot" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 8 files and the <a href="MLFonts/DINDOT-OFL.txt">OFL license</a>. DINDOT is by Bert Driehuis, Rick Radewagen.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/DINDOT-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-137,139-13e,141-148,14a-17e,192,19a,19f-1a1,1af-1b0,1cd-1d4,1e6-1ed,1f0,1f4-1f5,1fe-1ff,218-21b,237,23d,275,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,312,31b,323,326-328,37e,384-38a,38c,38e-3a1,3a3-3ce,3d1,3d5,3f5,400-45f,490-49d,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4bb,4c0,4cf-4df,4e2-4e9,4ec-4f5,e3f,1d62-1d65,1e0c-1e0d,1e24-1e25,1e30-1e31,1e36-1e37,1e3e-1e3f,1e54-1e55,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2010-2015,2018-2022,2025-2027,2030,2032-2036,2039-203a,2044,2070-2071,2074-208e,2090-2093,2095-209c,20a6,20a9,20ab-20ac,20b1,20b9-20ba,20bd,20bf,2105,2116-2117,2120,2122,2126,2150-215e,2160-217f,2190-2199,21a9-21aa,21b0-21b3,21ba-21bb,21c4-21c5,21d0-21d5,2200,2202-2209,220b,220f,2211-2213,2215,2219-221a,221d-221e,2220,2225,2227-222b,2234-2235,2243,2245,2248,2260-2261,2264-2265,2282-2283,2286-2287,22a5,22c5,25a0-25a1,25b2-25b3,25bc-25bd,25c6-25c7,25ca-25cc,25cf,25ef,2610-2612,2713-2716,27e8-27e9,2c7c,2e17,fb01-fb02",
  "allLabel": "All styles",
  "styles": [
   {

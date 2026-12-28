@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Taquoma File"; src: url("MLFonts/Taquoma-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -25,36 +26,59 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Taquoma</h1>
-    <p>Taquoma is a free sans-serif made to be metric-compatible with Tahoma, with the same widths and line height. It is based on Fauxdana and DejaVu Sans. 2 weights from Regular to Bold.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Taquoma</span></nav>
+        <h1>Taquoma</h1>
+        <p class="lede">Taquoma is a free sans-serif made to be metric-compatible with Tahoma, with the same widths and line height. It is based on Fauxdana and DejaVu Sans. 2 weights from Regular to Bold.</p>
+        <ul class="facts">
       <li>2 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li><strong data-char-count>1,663</strong> characters</li>
       <li>Version <strong>1.105</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>The Taquoma Project Authors and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Taquoma.zip" download>Download Taquoma (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Taquoma-Regular.ttf" download>Font file <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Taquoma-Bold.ttf" download>Font file <span>.ttf</span></a></li>
+          <li><a href="https://github.com/ZorinOS/taquoma" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Taquoma-LICENSE.txt">OFL license</a>. Taquoma is by The Taquoma Project Authors, based on DejaVu Sans.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Taquoma">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -176,29 +200,44 @@ body {
           <p style="margin:0">These are the official Taquoma files, unchanged, hosted here under the Open Font License. It is shared under the OFL, and keeps the DejaVu Sans and Bitstream Vera notices, which are included in its license file.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Taquoma.zip" download>Download Taquoma (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Taquoma-Regular.ttf" download>Font file <span>.ttf</span></a></li>
-          <li><a href="MLFonts/Taquoma-Bold.ttf" download>Font file <span>.ttf</span></a></li>
-          <li><a href="https://github.com/ZorinOS/taquoma" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Taquoma-LICENSE.txt">OFL license</a>. Taquoma is by The Taquoma Project Authors, based on DejaVu Sans.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Taquoma-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,18f,192,1a0-1a1,1af-1b0,1b7,1e4-1eb,1ee-1ef,1fa-1ff,218-21b,228-229,259,292,2c6-2c7,2c9,2d8-2dd,300-34e,360-362,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,490-493,496-497,49a-49d,4a2-4a3,4ae-4b3,4b8-4bb,4d8-4d9,4e8-4e9,5b0-5c3,5d0-5ea,5f0-5f4,60c,61b,61f,621-63a,640-655,660-66d,670,674,679-6bf,6c6-6c8,6cb-6cc,6ce,6d0,6d5,6f0-6f9,e3f,1e00-1e9b,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,203e,2044,207f,20a0-20b1,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25a1,25aa-25ab,25ca,25cf,25e6,266f,fb01-fb02,fb20,fb2a-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fb52-fba3,fbaa-fbad,fbd3-fbdc,fbde-fbdf,fbe4-fbe7,fbfc-fbff,fdf2,fe80-fefc,fffc",
  "allLabel": "All styles",
  "styles": [
   {

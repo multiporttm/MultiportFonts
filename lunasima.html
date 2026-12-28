@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Lunasima File"; src: url("MLFonts/Lunasima-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -25,36 +26,59 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Lunasima</h1>
-    <p>Lunasima is a sans-serif by The DocRepair Project, Google. 2 weights from Regular to Bold. It covers Cyrillic, Greek, Hebrew, Latin and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Lunasima</span></nav>
+        <h1>Lunasima</h1>
+        <p class="lede">Lunasima is a sans-serif by The DocRepair Project, Google. 2 weights from Regular to Bold. It covers Cyrillic, Greek, Hebrew, Latin and Vietnamese.</p>
+        <ul class="facts">
       <li>2 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li><strong data-char-count>1,909</strong> characters</li>
       <li>Version <strong>2.009</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>The DocRepair Project and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Lunasima.zip" download>Download Lunasima (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Lunasima-Regular.ttf" download>Font file <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Lunasima-Bold.ttf" download>Font file <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Lunasima" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Lunasima-OFL.txt">OFL license</a>. Lunasima is by The DocRepair Project, Google.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Lunasima">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -194,29 +218,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Lunasima.zip" download>Download Lunasima (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Lunasima-Regular.ttf" download>Font file <span>.ttf</span></a></li>
-          <li><a href="MLFonts/Lunasima-Bold.ttf" download>Font file <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Lunasima" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Lunasima-OFL.txt">OFL license</a>. Lunasima is by The DocRepair Project, Google.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Lunasima-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-237,250,252-260,262-2df,2e1-339,33b-357,35d-36f,374-375,37a,37e,384-38a,38c,38e-3a1,3a3-3bf,3c1-3ce,3d0-3dc,3de-3e1,3f0-3fb,400-486,48a-4ce,4d0-4f5,4f8-4f9,500-50f,591-5a1,5a3-5b9,5bb-5c4,5d0-5ea,5f0-5f4,1d00-1d6b,1e00-1e9b,1ea0-1ef9,1fbd,1fbf-1fc1,1fcd-1fcf,1fdd-1fdf,1fed-1fef,1ffd-1ffe,2012-2027,2030-2054,2057,2070-2071,2074-208e,20a0-20b1,20dd,20e3,2100-2101,2103,2105-2106,2108-210a,2116-2117,211e,2120-2122,2125-2127,2129-212b,2132,2135-2138,213a-213b,2141-2144,214b,2153-2183,2190-2193,2196,2198,21a9-21aa,21b3,21b5,21de-21e5,21e7,21ea,2202,2206-2207,220f-2213,2215-2216,2219-221a,221e-221f,2229,222b,2234,2236,2248,2260-2261,2264-2265,22f2,2303,2305,2318,2324-2327,232b,233d,237d,2387-2388,238b,23cf,2423,25a0-25a1,25aa-25ac,25b2,25b4,25b6,25b8-25ba,25bc,25be-25bf,25c1,25c4,25c6-25c7,25ca-25cb,25cf,25d8-25d9,25e6,2660-2661,2663,2665-2666,270e,2713,2758,29f5,fb00-fb04,fb1f,fb2a-fb2d,fb31-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4b,fffd",
  "allLabel": "All styles",
  "styles": [
   {

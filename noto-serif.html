@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Noto Serif File"; src: url("MLFonts/NotoSerif-Variable.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Noto Serif</h1>
-    <p>Noto Serif is Google's serif built to cover the world's writing systems, here with Latin, Greek and Cyrillic. Variable weight from Thin to Black, adjustable width, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Noto Serif</span></nav>
+        <h1>Noto Serif</h1>
+        <p class="lede">Noto Serif is Google's serif built to cover the world's writing systems, here with Latin, Greek and Cyrillic. Variable weight from Thin to Black, adjustable width, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>100&ndash;900</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>2.015</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Google</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/NotoSerif.zip" download>Download Noto Serif (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/NotoSerif-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/NotoSerif-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Noto+Serif" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/NotoSerif-OFL.txt">OFL license</a>. Noto Serif is by Google.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Noto Serif">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -205,29 +229,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/NotoSerif.zip" download>Download Noto Serif (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/NotoSerif-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/NotoSerif-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Noto+Serif" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/NotoSerif-OFL.txt">OFL license</a>. Noto Serif is by Google.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/NotoSerif-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,10fb,1ab0-1ac0,1ac5,1ac7-1ace,1c80-1c88,1d00-1df9,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010-2027,2030-205e,2070-2071,2074-208e,2090-209c,20a0-20c0,20f0,2100-215f,2183-2184,2189,2212,25cc,2c60-2c7f,2de0-2e5d,a640-a69f,a700-a7ca,a7d0-a7d1,a7d3,a7d5-a7d9,a7f2-a7ff,a92e,ab30-ab6b,fb00-fb06,fe00,fe20-fe2f,fffc-fffd,10780-10785,10787-107b0,107b2-107ba,1df00-1df1e",
  "allLabel": "All styles",
  "styles": [
   {

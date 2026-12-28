@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Adwaita Mono File"; src: url("MLFonts/AdwaitaMono-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -32,18 +33,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Adwaita Mono</h1>
-    <p>Adwaita Mono is a monospaced font by Belleve Invis. 2 weights from Regular to Bold, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Adwaita Mono</span></nav>
+        <h1>Adwaita Mono</h1>
+        <p class="lede">Adwaita Mono is a monospaced font by Belleve Invis. 2 weights from Regular to Bold, with italics.</p>
+        <ul class="facts">
       <li>4 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -52,18 +60,33 @@
       <li>Version <strong>34.8</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Belleve Invis</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/AdwaitaMono.zip" download>Download Adwaita Mono (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>5.8 MB</span></span></li>
+          <li><a href="https://gitlab.gnome.org/GNOME/adwaita-fonts" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 4 files and the <a href="MLFonts/AdwaitaMono-OFL.txt">OFL license</a>. Adwaita Mono is by Belleve Invis.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Adwaita Mono">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <p class="note">This font is large (5.8 MB), so it can take a moment to load.</p>
         <div class="panel">
@@ -221,28 +244,44 @@ code, pre {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/AdwaitaMono.zip" download>Download Adwaita Mono (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>5.8 MB</span></span></li>
-          <li><a href="https://gitlab.gnome.org/GNOME/adwaita-fonts" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 4 files and the <a href="MLFonts/AdwaitaMono-OFL.txt">OFL license</a>. Adwaita Mono is by Belleve Invis.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/AdwaitaMono-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,531-556,559-58a,58d-58f,e3f,10fb,1ab0-1ab5,1ab7-1ab8,1abb-1abd,1abf-1ace,1c80-1c88,1d00-1dbf,1dc3-1dc7,1dca-1dcf,1dd3-1dd5,1dd7-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010-2027,2030-205e,2070-2071,2074-208e,2090-209c,20a1,20a3-20af,20b1-20b5,20b8-20ba,20bc-20c0,20d0-20d3,20d6-20d8,20db-20dd,20e1,20e5-20e6,20e8-20e9,20eb-20f0,2100-2103,2105-2109,210c-210f,2111,2113,2115-211a,211c-211d,2120-2122,2124,2126-212b,212d-212e,2132,2135-2149,214b,214d-218b,2190-232b,232d-237b,237d-238b,238d,2394-2395,239b-23ae,23b0-23b3,23b8-23cc,23ce-23cf,23da-23db,23e2,23e4-23e5,23e8-2426,2440-2445,2460-2600,2605-2607,2609,2610-2613,261c-261f,2621,2626,2628,2630-2637,2639-263c,263f-2642,2660-2667,2669-266f,267e,2680-2691,2699,269b,26a0-26a1,26aa-26af,26b2,26cb,26da,26dd-26de,26ed-26ef,26f6,2705,2713-2718,271a-271d,2720-2727,2731-2734,2736-274c,274e,2756,2758-275a,2761,2764,276c-2771,2776-2794,279c-279e,27a1-27a7,27b0,27bf,27c2,27ca-27cb,27cd,27d2-27dc,27df-27e1,27e6-27eb,27ee-27f4,2800-2926,2933,2940-2941,2947-2948,294a-2965,296e-296f,2980-2984,2987-298a,2999-299a,29a2-29a3,29b0-29bf,29c4-29cb,29cd-29ce,29d1-29db,29df,29e2-29e9,29eb,29f4-29fb,2a00-2a02,2a05-2a06,2a09,2a11-2a16,2a1d-2a26,2a2a-2a32,2a34-2a36,2a38,2a3c-2a43,2a4c-2a4f,2a53-2a54,2a57-2a58,2a5a-2a73,2a7d-2a80,2a85-2a8a,2a8d-2a8e,2a95-2a9a,2a9d-2a9e,2aaa-2aba,2abd-2abe,2acf-2ad2,2ad9-2ae0,2ae2-2af6,2afc-2afd,2b00-2b32,2b34-2b3f,2b45-2b46,2b4d,2b50-2b55,2b58-2b59,2b60-2b73,2b7a-2b87,2b8c-2b95,2ba0-2ba7,2bb8-2bc8,2bca-2bd2,2be8-2bef,2bfa-2bff,2c60-2c7f,2de0-2dff,2e0b-2e0d,2e12-2e13,2e18,2e1a-2e38,2e3d-2e3e,2e40-2e4b,2e52,2e59-2e5c,3248-324f,3251-325f,32b1-32bf,4dc0-4dff,a640-a69f,a700-a727,a72a-a737,a73e-a745,a748-a74b,a74e-a751,a75a-a75b,a760-a767,a779-a795,a798-a7c1,a7c4-a7ca,a7f2-a7ff,a92e,ab30-ab33,ab35-ab47,ab49,ab4b-ab4f,ab52-ab53,ab5b-ab6b,fb00-fb06,fb29,fffc-fffd,10780-10785,10787-107b0,107b2-107ba,1d110-1d112,1d12a-1d133,1d18c-1d191,1d300-1d356,1d360-1d371,1d377-1d378,1d400-1d454,1d456-1d49b,1d504-1d505,1d507-1d50a,1d50d-1d514,1d516-1d51c,1d51e-1d539,1d53b-1d53e,1d540-1d544,1d546,1d54a-1d550,1d552-1d6a5,1d6a8-1d7cb,1d7ce-1d7ff,1df01-1df10,1df12-1df1e,1e030-1e06d,1e08f,1f0a0-1f0ae,1f0b1-1f0bf,1f0c1-1f0cf,1f0d1-1f0f5,1f100-1f1ad,1f311-1f318,1f377,1f514,1f547-1f548,1f550-1f567,1f5a4,1f5c0,1f610,1f636,1f641-1f643,1f780-1f7bf,1f800-1f80b,1f810-1f847,1f850-1f859,1f860-1f887,1f8b0-1f8b1,1f907,1f90d,1fb00-1fb92,1fb94-1fbca,1fbf0-1fbf9",
  "allLabel": "All styles",
  "styles": [
   {

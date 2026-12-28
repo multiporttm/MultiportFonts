@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Pennstander File"; src: url("MLFonts/Pennstander-Thin.otf") format("opentype"); font-weight: 100; font-style: normal; font-display: swap; }
@@ -41,18 +42,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Pennstander</h1>
-    <p>Pennstander is a handwriting font by Ty Fink. 9 weights from Thin to Black, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Pennstander</span></nav>
+        <h1>Pennstander</h1>
+        <p class="lede">Pennstander is a handwriting font by Ty Fink. 9 weights from Thin to Black, with italics.</p>
+        <ul class="facts">
       <li>18 styles</li>
       <li>Weights <strong>100&ndash;900</strong></li>
       <li>With <strong>italic</strong></li>
@@ -60,18 +68,33 @@
       <li>Version <strong>0.100</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Ty Fink</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Pennstander.zip" download>Download Pennstander (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">18 font files <span>2.8 MB</span></span></li>
+          <li><a href="https://github.com/juliusross1/Pennstander" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 18 files and the <a href="MLFonts/Pennstander-OFL.txt">OFL license</a>. Pennstander is by Ty Fink.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Pennstander">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -325,28 +348,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Pennstander.zip" download>Download Pennstander (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">18 font files <span>2.8 MB</span></span></li>
-          <li><a href="https://github.com/juliusross1/Pennstander" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 18 files and the <a href="MLFonts/Pennstander-OFL.txt">OFL license</a>. Pennstander is by Ty Fink.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Pennstander-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-183,186-18c,18e-194,196-19e,1a0-1a1,1a4,1a9,1ab-1ac,1ae-1b9,1c4-1f5,1f8-21b,21e-220,222-223,226-233,237,23a-23e,241,243-249,24b-24f,251,253-254,256-257,259,25b,260,263,266,268-269,26f,272,27d,289-28c,292,294-295,2b7,2b9,2bb-2bc,2c6-2c7,2c9,2d7-2dd,2ee,300-304,306-30d,30f,311-313,31b,320,323-329,32e-331,335-338,35f,398,39b,3b8,3bb,3c7,418-419,439,e3f,1d02,1d08-1d09,1d11,1d13-1d14,1d16-1d17,1d1d-1d1f,1d5b,1e00,1e02-1e99,1e9e,1ea0-1ef9,2013-2014,2018-2022,2026,2030-2031,2039-203a,203c-203d,2044,2047-2049,2070,2074-2079,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,215b-215e,2205,220e,2212,2215,2219,2248,2260,2264-2265,25ca,25ef,2605,2660-2667,2669-266f,2c60-2c6b,2c6d,a78b-a78d,a7aa,ab53,fb01-fb02,1d12b,1f0a0-1f0ae,1f0b1-1f0bf,1f0c1-1f0cf,1f0d1-1f0df,1f600,1f603-1f604,1f606,1f609,1f60d-1f60e,1f610-1f611,1f615,1f617-1f619,1f61b-1f61d,1f634,1f636,1f641-1f643,1f911,1f913,1f929-1f92a,1f92c,1f970,1f972,1f975,1fae4",
  "allLabel": "All styles",
  "styles": [
   {

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Source Serif 4 File"; src: url("MLFonts/SourceSerif4-Variable.ttf") format("truetype"); font-weight: 200 900; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Source Serif 4</h1>
-    <p>Source Serif 4 is Adobe's open-source text serif, with optical sizes for small and large text. Variable weight from ExtraLight to Black, adjustable optical size, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Source Serif 4</span></nav>
+        <h1>Source Serif 4</h1>
+        <p class="lede">Source Serif 4 is Adobe's open-source text serif, with optical sizes for small and large text. Variable weight from ExtraLight to Black, adjustable optical size, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>200&ndash;900</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>4.004</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Frank Grießhammer</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/SourceSerif4.zip" download>Download Source Serif 4 (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/SourceSerif4-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/SourceSerif4-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Source+Serif+4" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/SourceSerif4-OFL.txt">OFL license</a>. Source Serif 4 is by Frank Grießhammer.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Source Serif 4">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -204,29 +228,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/SourceSerif4.zip" download>Download Source Serif 4 (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/SourceSerif4-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/SourceSerif4-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Source+Serif+4" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/SourceSerif4-OFL.txt">OFL license</a>. Source Serif 4 is by Frank Grießhammer.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/SourceSerif4-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-12b,12e-131,134-165,168-17f,18f,192,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1f8-1f9,218-21b,237,251,259,261,2b0,2b2-2b3,2b7-2b8,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,2e1-2e3,300-304,306-30c,31b,323-324,326-329,32e,331,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,3d7,3d9,3db,3dd,3e1,400-45f,462-463,472-475,490-493,496-49b,4a0-4a3,4aa-4ab,4ae-4b3,4b6-4b7,4ba-4bb,4c0-4c2,4cf-4d1,4d4-4d9,4e2-4e3,4e6-4e9,4ee-4ef,4f2-4f3,1d43,1d47-1d49,1d4d,1d4f-1d50,1d52,1d56-1d58,1d5b,1d9c,1da0,1dbb,1e0c-1e0f,1e20-1e21,1e24-1e25,1e2a-1e2b,1e36-1e3b,1e3e-1e3f,1e42-1e49,1e5a-1e63,1e6c-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2012-2015,2018-201a,201c-201e,2020-2022,2025-2026,2030,2032-2033,2039-203a,203c,2044,2047-2049,2070-2071,2074-2079,207d-2089,208d-208e,20a1,20a4,20a6-20a7,20a9,20ab-20ac,20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bd,20bf,2113,2116-2117,2120,2122,2126,212e,2153-2154,215b-215e,2190-2193,2196-2199,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25a0,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6,25c9-25ca,2610-2611,266a,2713,2752,2e3a-2e3b,fb00-fb04,1f12f,1f16a-1f16b",
  "allLabel": "All styles",
  "styles": [
   {

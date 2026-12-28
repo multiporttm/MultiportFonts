@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Allo File"; src: url("MLFonts/Allo-Variable.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Allo</h1>
-    <p>Allo is a sans-serif by Josh Puckett. Variable weight from Thin to Black, adjustable optical size and roundness.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Allo</span></nav>
+        <h1>Allo</h1>
+        <p class="lede">Allo is a sans-serif by Josh Puckett. Variable weight from Thin to Black, adjustable optical size and roundness.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>100&ndash;900</strong></li>
       <li><strong data-char-count>691</strong> characters</li>
       <li>Version <strong>1.205</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Josh Puckett</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Allo-Variable.ttf" download>Download Allo (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Allo-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://github.com/joshpuckett/allo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Allo is by Josh Puckett, shared under the <a href="MLFonts/Allo-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Allo">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -196,28 +219,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Allo-Variable.ttf" download>Download Allo (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Allo-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://github.com/joshpuckett/allo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Allo is by Josh Puckett, shared under the <a href="MLFonts/Allo-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Allo-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-148,14a-17f,192,1a0-1a1,1af-1b0,218-21b,237,251,254,259,26a,283,28a,292,2bc,2c4-2c5,2c8,2cc,2d0,2dd,2e2,2ee,300-304,306-30a,30c,31b,323,327-328,3b8,3c0,400-45f,490-491,58f,60b,9f3,e3f,17db,1d43,1d49,1d52,1d58,1e24-1e25,1e36-1e37,1e80-1e85,1e9e,1ea0-1ef9,2010-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a6,20a9-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20c0,2103,2109,2116,2122,2153-2154,215b-215e,2190-2199,21a9,21b5,21ba-21bb,21d0,21d2,21d4,21e5,21e7,2212,221e,2248,2260,2264-2265,22ef,2303-2304,2315,2318,2325-2326,232b,238b,23ce,2423,25a0-25a1,25b2,25b4,25b6,25b8,25bc,25be,25c0,25c2,25c6,25cb,25cf,2605,2665,26a0,2713,2715,2717,276e-276f",
  "allLabel": "All weights",
  "styles": [
   {

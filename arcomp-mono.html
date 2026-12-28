@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Arcomp_mono File"; src: url("MLFonts/Arcompmono-Arcompmono11.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -30,18 +31,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Arcomp_mono</h1>
-    <p>Arcomp_mono is a monospaced font by Caleb Voisine-Addis. It comes in one style.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Arcomp_mono</span></nav>
+        <h1>Arcomp_mono</h1>
+        <p class="lede">Arcomp_mono is a monospaced font by Caleb Voisine-Addis. It comes in one style.</p>
+        <ul class="facts">
       <li>2 styles</li>
       <li>Weight <strong>400</strong></li>
       <li><strong>Monospaced</strong></li>
@@ -49,18 +57,34 @@
       <li>Version <strong>1.1</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Caleb Voisine-Addis</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Arcompmono.zip" download>Download Arcomp_mono (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Arcompmono-Arcompmono11.otf" download>Font file <span>.otf</span></a></li>
+          <li><a href="MLFonts/Arcompmono-Arcompmono12.otf" download>Font file <span>.otf</span></a></li>
+          <li><a href="https://github.com/GraphiXS6/Arcomp_mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Arcompmono-OFL.txt">OFL license</a>. Arcomp_mono is by Caleb Voisine-Addis.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Arcomp_mono">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -193,29 +217,44 @@ code, pre {
           <p style="margin:0">These are the official Arcomp_mono files, unchanged, hosted here under the Open Font License.  Hosted here from the official Arcomp_mono project files.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Arcompmono.zip" download>Download Arcomp_mono (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Arcompmono-Arcompmono11.otf" download>Font file <span>.otf</span></a></li>
-          <li><a href="MLFonts/Arcompmono-Arcompmono12.otf" download>Font file <span>.otf</span></a></li>
-          <li><a href="https://github.com/GraphiXS6/Arcomp_mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Arcompmono-OFL.txt">OFL license</a>. Arcomp_mono is by Caleb Voisine-Addis.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Arcompmono-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-131,134-149,14c-17e,189,192,196,1a0-1a1,1c3,1c8-1c9,1cd-1e3,1e6-1ed,1f4-1f5,1f8-21b,21e-21f,226-233,237,24d,259,261,275,298,2b9-2bf,2c2-2cd,2d8-2dd,2ee,300-304,306-30d,30f-315,31b,323-324,326-328,32e,331,335-336,376,37a,37e-37f,384,386,388-38a,38c,38e-3a1,3a3-3cf,3d7,3da-3db,e3f,1e00-1e9a,1e9e-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010,2012-2015,2018-2022,2026,2030,2032-2034,2039-203e,2044,2070,2074-207b,207f-2089,20ac,20f0,2116,2122,2126,2150-215f,2190-2195,2205-2207,220f,2211-2213,2215,2219-221a,221e,222b,2248,2260,2264-2265,2310,2500,264d,2651,2660-2667,300c-300d,3041-3096,3099-309c,30a1-30fc",
  "allLabel": "All styles",
  "styles": [
   {

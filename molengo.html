@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Molengo File"; src: url("MLFonts/Molengo-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Molengo</h1>
-    <p>Molengo is a sans-serif by Denis Jacquerye. It comes in one style.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Molengo</span></nav>
+        <h1>Molengo</h1>
+        <p class="lede">Molengo is a sans-serif by Denis Jacquerye. It comes in one style.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>365</strong> characters</li>
       <li>Version <strong>0.11</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Denis Jacquerye</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Molengo-Regular.ttf" download>Download Molengo (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Molengo-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Molengo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Molengo is by Denis Jacquerye, shared under the <a href="MLFonts/Molengo-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Molengo">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -179,28 +202,44 @@ body {
           <p style="margin:0">These are the official Molengo files, unchanged, hosted here under the Open Font License. Its license reserves the font's name, so a changed version would need a new name; these files are unchanged.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Molengo-Regular.ttf" download>Download Molengo (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Molengo-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Molengo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Molengo is by Denis Jacquerye, shared under the <a href="MLFonts/Molengo-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Molengo-glyphs.json",
+ "chars": "21-7e,a1,a3-a4,a6,a8,ab,b6,bb,bf-103,106-107,10c-10d,111-113,116-117,11a-11d,128-129,130-131,14a-14f,152-153,160-161,168-16b,170-171,174-175,17f,181,186,18a,18e-192,194,196-199,19d,19f,1a9,1b2-1b6,1cd-1d4,1dd,228-22a,22f,237,244-245,251,253-254,256-257,259,25b,261,263,268-269,272,283,289,28b-28c,2bb-2bd,2de,300-304,306-30e,310-315,323-329,32c-32d,331,1e04-1e05,1e0c-1e0f,1e12-1e13,1e18-1e19,1e24-1e25,1e36-1e37,1e3c-1e3d,1e44-1e47,1e4a-1e4b,1e54-1e55,1e62-1e63,1e6c-1e71,1e76-1e77,1e84-1e85,1e92-1e93,1ea0-1ea1,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef8-1ef9,2010-2011,2013-2014,2018-201f,2022,2039-203a,20a6,20ac,20b5,2c6d",
  "allLabel": "All styles",
  "styles": [
   {

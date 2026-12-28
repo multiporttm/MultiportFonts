@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Gentium Book File"; src: url("MLFonts/GentiumBook-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -31,18 +32,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Gentium Book</h1>
-    <p>Gentium Book is a serif font by SIL Global. 4 weights from Regular to Bold, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Gentium Book</span></nav>
+        <h1>Gentium Book</h1>
+        <p class="lede">Gentium Book is a serif font by SIL Global. 4 weights from Regular to Bold, with italics.</p>
+        <ul class="facts">
       <li>8 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -50,18 +58,33 @@
       <li>Version <strong>7.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>SIL Global</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/GentiumBook.zip" download>Download Gentium Book (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">8 font files <span>8.1 MB</span></span></li>
+          <li><a href="https://github.com/silnrsi/font-gentium" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 8 files and the <a href="MLFonts/GentiumBook-OFL.txt">OFL license</a>. Gentium Book is by SIL Global.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Gentium Book">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <p class="note">This font is large (8.1 MB), so it can take a moment to load.</p>
         <div class="panel">
@@ -281,28 +304,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/GentiumBook.zip" download>Download Gentium Book (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">8 font files <span>8.1 MB</span></span></li>
-          <li><a href="https://github.com/silnrsi/font-gentium" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 8 files and the <a href="MLFonts/GentiumBook-OFL.txt">OFL license</a>. Gentium Book is by SIL Global.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/GentiumBook-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-148,14a-33f,342-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-45f,462-463,472-475,48a-52f,1ab0-1aba,1abf-1ac0,1ac6-1ace,1d00-1dc2,1dc4-1dcd,1dda,1ddc,1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010-2027,2030-2042,2044,204a,2053,2057,2070-2071,2074-208e,2090-209c,20a0-20c0,20e5,20ec-20ef,210c,2113,2116-2117,211f,2122-2123,2126,212d,2135,214f-218b,2190-219b,21a8,21ae,21b6-21b7,21ba-21bb,21d0-21d5,2202-2206,220f,2211-2213,2215,2219-221a,221e,2221,2225-2228,222b,2234-2235,223c,2248,225f-2262,2264-2265,226e-226f,2282-2287,22bb-22bd,2308-230b,2318,231c-231f,2329-232a,239b-23ad,23d1-23d6,2423,24b6,24d0,25c9-25cc,2610-2612,2639-263a,2640,2642,266d,266f,2713,2717,274d,27c2,27e6-27eb,2980,2afd,2c60-2c7f,2c88-2c89,2e00-2e0d,2e13-2e15,2e17,2e22-2e25,2e28-2e29,2e3a-2e3b,2e3d-2e3e,a69c-a69d,a700-a799,a7a0-a7bf,a7c4-a7ca,a7f2-a7f4,a7f7-a7ff,a92e,ab30,ab53,ab5c,ab5e,ab64-ab6b,fb00-fb04,fe00-fe0f,fe20-fe23,fffc-fffd,10780-10785,10787-107b0,107b2-107ba,1d40c,1d504-1d505,1d50a,1d50e-1d510,1d513-1d514,1d516-1d517,1d519,1df00-1df1e,1df25-1df2a,1e030-1e049,1e04b-1e06b,1e06d,1e08f,1f12f,1f610",
  "allLabel": "All styles",
  "styles": [
   {

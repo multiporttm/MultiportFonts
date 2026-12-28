@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Najma 212 File"; src: url("MLFonts/Najma212-Variable.ttf") format("truetype"); font-weight: 300 700; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Najma 212</h1>
-    <p>Najma 212 is a display font by Salah Eddine Lachkar. Variable weight from Light to Bold.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Najma 212</span></nav>
+        <h1>Najma 212</h1>
+        <p class="lede">Najma 212 is a display font by Salah Eddine Lachkar. Variable weight from Light to Bold.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>300&ndash;700</strong></li>
       <li><strong data-char-count>800</strong> characters</li>
       <li>Version <strong>1.202</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Salah Eddine Lachkar</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Najma212-Variable.ttf" download>Download Najma 212 (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Najma212-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://github.com/artpumpkin/najma-212" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Najma 212 is by Salah Eddine Lachkar, shared under the <a href="MLFonts/Najma212-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Najma 212">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -177,28 +200,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Najma212-Variable.ttf" download>Download Najma 212 (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Najma212-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://github.com/artpumpkin/najma-212" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Najma 212 is by Salah Eddine Lachkar, shared under the <a href="MLFonts/Najma212-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Najma212-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,181,186,18a,190,194,198-199,19d,1a0-1a1,1af-1b0,1b3-1b4,1cd-1d4,1e6-1e7,1f8-1f9,218-21b,237,253-254,257,25b,263,272,2b7,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,31b,323,326-329,331,3a9,3c0,609,60c-60d,615,61b,61f,621-63a,640-658,660-671,674,679,67e,686,688,691,698,6a0-6a1,6a4,6a8-6a9,6ad,6af,6ba,6bd-6be,6c1-6c3,6cc,6cf,6d2-6d4,6db,6de,6f0-6f9,762-763,1e02-1e07,1e0a-1e11,1e1e-1e29,1e30-1e37,1e3a-1e3b,1e3e-1e49,1e54-1e5b,1e5e-1e63,1e6a-1e6f,1e7c-1e99,1e9e,1ea0-1ef9,2010-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,20a6,20ab-20ac,20b5,20b9-20ba,20bd,20bf,2116-2117,2122,2190-2199,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25a0-25a1,25b2,25b6,25bc,25c0,25c6-25c7,25ca-25cc,25cf,2605-2606,2665,2713,2715,2726,2d30-2d31,2d33,2d37,2d39,2d3b-2d3d,2d40,2d43-2d45,2d47,2d49-2d4a,2d4d-2d4f,2d53-2d56,2d59-2d5c,2d5f,2d61-2d63,2d65,2d6f-2d70,fd3e-fd3f",
  "allLabel": "All weights",
  "styles": [
   {

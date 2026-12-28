@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Durance File"; src: url("MLFonts/Durance-Variable-Italic.ttf") format("truetype"); font-weight: 400 900; font-style: italic; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Durance</h1>
-    <p>Durance is a serif font by Ivan Tsanko. Variable weight from Regular to Black, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Durance</span></nav>
+        <h1>Durance</h1>
+        <p class="lede">Durance is a serif font by Ivan Tsanko. Variable weight from Regular to Black, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>400&ndash;900</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>1.001</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Ivan Tsanko</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Durance.zip" download>Download Durance (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Durance-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Durance-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="https://github.com/tsankotype/Durance" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Durance-OFL.txt">OFL license</a>. Durance is by Ivan Tsanko.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Durance">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -190,29 +214,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Durance.zip" download>Download Durance (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Durance-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="MLFonts/Durance-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="https://github.com/tsankotype/Durance" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Durance-OFL.txt">OFL license</a>. Durance is by Ivan Tsanko.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Durance-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-13e,141-148,14a-181,183,186-18a,18e-194,196-199,19d,1a0-1a1,1a4-1a5,1a9,1ac-1b7,1c0-1f5,1f8-21b,21e-21f,226-233,237,239-23a,23c-23e,241-249,24b-276,278-27b,27d-27e,280-284,288-292,294-295,298-299,29b-2ad,2b0,2b2,2b7,2b9,2bb-2bf,2c1,2c6-2c8,2cc,2d0-2d1,2d8-2de,2e0-2e1,2e5-2e9,2ec-2ed,2f3,300-30c,30f-313,318-320,323-32a,32c-32e,330-332,334-335,339-33d,346-34e,35c,35f,361-362,3a9,3b2,3b8,3c0,401,404,406-407,40e,410-44f,451,454,456-457,45e,490-491,1d6c-1d76,1dc4-1dc9,1e00-1e99,1e9b,1e9e,1ea0-1ef9,2013-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,203f,2044,207f,208d-208e,20ac,20b4,2122,2202,2204,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,2c64,2c6d,2c6f-2c70,2c72-2c73,a71b-a71c,a78b-a78d,a7aa,ab53,fb00-fb04,fb06,1f451,1f5dd,1f5e1,1f6e1",
  "allLabel": "All styles",
  "styles": [
   {

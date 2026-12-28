@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Lete Sans Math File"; src: url("MLFonts/LeteSansMath-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -25,36 +26,59 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Lete Sans Math</h1>
-    <p>Lete Sans Math is a display font by Chenjing Bu. 2 weights from Regular to Bold.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Lete Sans Math</span></nav>
+        <h1>Lete Sans Math</h1>
+        <p class="lede">Lete Sans Math is a display font by Chenjing Bu. 2 weights from Regular to Bold.</p>
+        <ul class="facts">
       <li>2 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li><strong data-char-count>2,536</strong> characters</li>
       <li>Version <strong>0.63</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Chenjing Bu</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/LeteSansMath.zip" download>Download Lete Sans Math (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/LeteSansMath-Bold.otf" download>Font file <span>.otf</span></a></li>
+          <li><a href="MLFonts/LeteSansMath-Regular.otf" download>Font file <span>.otf</span></a></li>
+          <li><a href="https://github.com/abccsss/LeteSansMath" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/LeteSansMath-OFL.txt">OFL license</a>. Lete Sans Math is by Chenjing Bu.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Lete Sans Math">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -203,29 +227,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/LeteSansMath.zip" download>Download Lete Sans Math (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/LeteSansMath-Bold.otf" download>Font file <span>.otf</span></a></li>
-          <li><a href="MLFonts/LeteSansMath-Regular.otf" download>Font file <span>.otf</span></a></li>
-          <li><a href="https://github.com/abccsss/LeteSansMath" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/LeteSansMath-OFL.txt">OFL license</a>. Lete Sans Math is by Chenjing Bu.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/LeteSansMath-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-bf,d0,d7,f0,f7,131,1b5,237,300-310,312,315,31a,330,332,338,34d,391-3a1,3a3-3a9,3b1-3c9,3d1,3d5-3d6,3dc-3dd,3f0-3f1,3f4-3f6,402,404-405,409-40b,40f-418,41a-438,43a-44f,452,454-455,459-45b,45f,2010-201a,201c-201e,2020-2022,2025-2026,2030-203a,203c,2040,2043-2044,2047,2050,2057,207f,20ac,20d0-20d2,20d6-20d7,20db-20df,20e1,20e4,20e7-20e9,20ec-20f0,2102,2107,210a-2113,2115,2118-211d,2124,2126-2129,212b-212d,212f-2138,213e-2144,214a-214b,2153-215e,2190-21ea,21f4-2300,2302,2305-2306,2308-230b,2310-2313,2317,2319,231c-2323,2329-232a,233d,2394,239b-23b9,23ce,23dc-23e5,2423,24c7-24c8,25a0-25ff,2605-2606,2609,2621,2660-2667,2669-266b,266d-266f,26aa-26ac,2713,2720,2772-2773,279b,27c0-27c9,27cb-27cd,27d0-27ff,2900-2982,2987-2a0f,2a11,2a16,2a1d-2aff,2b12-2b4c,2b50-2b54,fe00-fe01,1d400-1d454,1d456-1d49c,1d49e-1d49f,1d4a2,1d4a5-1d4a6,1d4a9-1d4ac,1d4ae-1d4b6,1d4c1,1d4c7,1d4d0-1d4ea,1d4f5,1d4fb,1d504-1d505,1d507-1d50a,1d50d-1d514,1d516-1d51c,1d51e-1d539,1d53b-1d53e,1d540-1d544,1d546,1d54a-1d550,1d552-1d6a5,1d6a8-1d7cb,1d7ce-1d7ff",
  "allLabel": "All styles",
  "styles": [
   {

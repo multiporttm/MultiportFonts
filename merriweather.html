@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Merriweather File"; src: url("MLFonts/Merriweather-Variable.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Merriweather</h1>
-    <p>Merriweather is a sturdy serif made for reading on screens, with width and optical-size sliders. Variable weight from Light to Black, adjustable optical size and width, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Merriweather</span></nav>
+        <h1>Merriweather</h1>
+        <p class="lede">Merriweather is a sturdy serif made for reading on screens, with width and optical-size sliders. Variable weight from Light to Black, adjustable optical size and width, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>300&ndash;900</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>2.100</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Sorkin Type</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Merriweather.zip" download>Download Merriweather (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Merriweather-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Merriweather-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Merriweather" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Merriweather-OFL.txt">OFL license</a>. Merriweather is by Sorkin Type.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Merriweather">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <p class="note">This font is large (9.2 MB), so it can take a moment to load.</p>
         <div class="panel">
@@ -208,29 +232,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Merriweather.zip" download>Download Merriweather (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Merriweather-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/Merriweather-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Merriweather" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Merriweather-OFL.txt">OFL license</a>. Merriweather is by Sorkin Type.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Merriweather-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-148,14a-183,186-18c,18e-194,196-1a1,1a4-1a6,1a9,1ac-1b9,1c0-1f5,1f8-220,222-223,226-233,237,23a-23e,241-251,253-254,256-259,25b-25c,260,263-266,268-26c,26f,271-272,274-275,27d-27e,280,283,287-28c,28e,292,294-295,298,29d,2b0,2b7-2c1,2c6-2cc,2d7-2dd,2ec,2ee,2fb-2fc,300-304,306-30d,30f-313,315,31b,320,323-329,32d-332,334-338,358,35c-35d,35f,361-362,394,39b-39c,3a7,3a9,3bb-3bc,3c0,3c7,400-467,46a-46b,46e-46f,472-479,480-482,488-513,51a-51d,524-529,52e-52f,58f,e3f,1d05,1d3a,1d43,1d49,1d4b,1d4d,1d52-1d53,1d58,1d5b,1d7b,1d7d-1d7e,1d91,1da4,1db6,1dbb,1dbf,1dc4-1dca,1e00-1e9b,1e9e,1ea0-1ef9,2010-2016,2018-201e,2020-2023,2026-2027,2030,2032-2034,2039-203a,203c,2042,2044,204a,2052,2070-2071,2074-2079,207f-2089,20a1-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bf,2100-2101,2105-2106,2113,2116-2117,2122,2126,212e,2144,2150-2156,2158-215e,2183-2184,2190-2199,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2236,2248,2260,2264-2267,2317,24b6,24d0,25a0-25a1,25aa-25ab,25b2-25b9,25bc-25c3,25c6-25c7,25c9-25cc,25cf,25e6,25fc,2611-2612,2661,2665,27a1,27e8-27e9,2b05-2b0b,2b1b-2b1c,2b98-2b9f,2c60-2c66,2c6d-2c6f,2c72-2c73,2e17,2e38,3003,a69c-a69e,a717-a71a,a726-a727,a740-a741,a789-a78d,a792-a793,a7a8-a7ab,a7ad-a7ae,a7b2-a7b9,a7c7-a7c8,ab53,fb01-fb02",
  "allLabel": "All styles",
  "styles": [
   {

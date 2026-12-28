@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Tiro Tamil File"; src: url("MLFonts/TiroTamil-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Tiro Tamil</h1>
-    <p>Tiro Tamil is a serif font by Tiro Typeworks, Fernando Mello, Fiona Ross, Kaja Słojewska. It comes in one style, with an italic. It covers Latin and Tamil.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Tiro Tamil</span></nav>
+        <h1>Tiro Tamil</h1>
+        <p class="lede">Tiro Tamil is a serif font by Tiro Typeworks, Fernando Mello, Fiona Ross, Kaja Słojewska. It comes in one style, with an italic. It covers Latin and Tamil.</p>
+        <ul class="facts">
       <li>2 styles</li>
       <li>Weight <strong>400</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>1.52</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Tiro Typeworks and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/TiroTamil.zip" download>Download Tiro Tamil (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/TiroTamil-Regular.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/TiroTamil-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Tiro+Tamil" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/TiroTamil-OFL.txt">OFL license</a>. Tiro Tamil is by Tiro Typeworks, Fernando Mello, Fiona Ross, Kaja Słojewska.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Tiro Tamil">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -199,29 +223,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/TiroTamil.zip" download>Download Tiro Tamil (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/TiroTamil-Regular.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/TiroTamil-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Tiro+Tamil" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/TiroTamil-OFL.txt">OFL license</a>. Tiro Tamil is by Tiro Typeworks, Fernando Mello, Fiona Ross, Kaja Słojewska.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/TiroTamil-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-103,108-109,10c-10d,112-115,120-121,128-12d,131,139-13a,145-146,14c-14f,152-155,15a-15b,160-161,168-16d,178-17a,17d-17e,192,1e2-1e3,237,2be-2bf,2c6,2da,2dc,300-304,306-308,30a,30c,310,323-327,32e,331,35f,951-952,964-965,b82-b83,b85-b8a,b8e-b90,b92-b95,b99-b9a,b9c,b9e-b9f,ba3-ba4,ba8-baa,bae-bb9,bbe-bc2,bc6-bc8,bca-bcd,bd0,bd7,be6-bfa,1e0c-1e0f,1e16-1e17,1e24-1e25,1e32-1e37,1e3a-1e3b,1e40-1e49,1e4c-1e4d,1e58-1e5f,1e62-1e63,1e6c-1e6f,1e78-1e79,1e8e-1e8f,1e92-1e96,1e9e,1ebc-1ebd,2013-2014,2018-2022,2026,2030,2032-2033,2039-203a,2044,2055,2070,2074-2079,20a8,20ac,20b9,2122,2212,2215,25cc,1133b",
  "allLabel": "All styles",
  "styles": [
   {

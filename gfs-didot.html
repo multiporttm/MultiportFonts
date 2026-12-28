@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "GFS Didot File"; src: url("MLFonts/GFSDidot-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>GFS Didot</h1>
-    <p>GFS Didot is a serif font by Greek Font Society. It comes in one style. It covers Greek, Latin and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>GFS Didot</span></nav>
+        <h1>GFS Didot</h1>
+        <p class="lede">GFS Didot is a serif font by Greek Font Society. It comes in one style. It covers Greek, Latin and Vietnamese.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>881</strong> characters</li>
       <li>Version <strong>1.0</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Greek Font Society</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/GFSDidot-Regular.ttf" download>Download GFS Didot (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/GFSDidot-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/GFS+Didot" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">GFS Didot is by Greek Font Society, shared under the <a href="MLFonts/GFSDidot-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="GFS Didot">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -188,28 +211,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/GFSDidot-Regular.ttf" download>Download GFS Didot (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/GFSDidot-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/GFS+Didot" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">GFS Didot is by Greek Font Society, shared under the <a href="MLFonts/GFSDidot-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/GFSDidot-glyphs.json",
+ "chars": "21-7e,a1-ac,ae,b0-137,139-17f,192,1a0-1a1,1af-1b0,1b7,1f4-1f5,1fa-1ff,218-219,292,2c6-2c7,2c9,2d8-2dd,300-301,303,308-309,312-314,323,326-328,342-343,345,374-375,37a,37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-3d1,3d5-3d6,3d8-3dc,3de-3e1,4d2-4d3,4e6-4e7,1e80-1e85,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010,2012-2014,2016-201e,2020-2022,2025-2026,2030,2032-2033,2039-203a,203c-203e,2044,2070,2074-208e,20a1-20a4,20a7,20ac,2122,2126,212e,2153-215f,2202,2206,220f,2211-2212,221a,221e,2227-222b,2245,2248,2260-2261,2264-2265,2310,25ca,25e6,fb00-fb04,fffc",
  "allLabel": "All styles",
  "styles": [
   {

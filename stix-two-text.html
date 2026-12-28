@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "STIX Two Text File"; src: url("MLFonts/STIXTwoText-Variable.ttf") format("truetype"); font-weight: 400 700; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>STIX Two Text</h1>
-    <p>STIX Two Text is a serif font by Tiro Typeworks, Ross Mills, John Hudson, Paul Hanslow. Variable weight from Regular to Bold, with italics. It covers Cyrillic, Greek, Latin and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>STIX Two Text</span></nav>
+        <h1>STIX Two Text</h1>
+        <p class="lede">STIX Two Text is a serif font by Tiro Typeworks, Ross Mills, John Hudson, Paul Hanslow. Variable weight from Regular to Bold, with italics. It covers Cyrillic, Greek, Latin and Vietnamese.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>2.13</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Tiro Typeworks and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/STIXTwoText.zip" download>Download STIX Two Text (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/STIXTwoText-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/STIXTwoText-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/STIX+Two+Text" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/STIXTwoText-OFL.txt">OFL license</a>. STIX Two Text is by Tiro Typeworks, Ross Mills, John Hudson, Paul Hanslow.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="STIX Two Text">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -201,29 +225,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/STIXTwoText.zip" download>Download STIX Two Text (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/STIXTwoText-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/STIXTwoText-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/STIX+Two+Text" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/STIXTwoText-OFL.txt">OFL license</a>. STIX Two Text is by Tiro Typeworks, Ross Mills, John Hudson, Paul Hanslow.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/STIXTwoText-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-180,188,190,192,195,199-19b,19e,1a0-1a1,1a5,1aa-1ab,1ad,1af-1b0,1b5,1ba-1bb,1be,1c0-1c3,1de-1df,1f0,1fa-1ff,218-21b,221,228-229,234-237,250-2e9,2ec-2ed,2f7,300-33f,346-347,34c,359,35c,360-362,37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-3d2,3d5-3d6,3d8-3e1,3f0-3f1,3f4-3f6,400-45f,462-463,46a-46b,472-475,490-491,1d00,1d07,1d1c,1d81,1d84-1d85,1d8a,1d8d-1d8e,1d98,1da3,1e00-1ef9,2010-2022,2025-2026,2030-203c,203e,2040,2043-2044,2047,204b-2052,2057,2070-2071,2074-208e,20a3-20a4,20a7,20ab-20ac,20b9-20ba,20bd,20d0-20d2,20d6-20d7,20db-20df,20e1,20e4-20f0,2100-214f,2153-215e,2212,2215,2423,25cc,a727,a792,fb00-fb04",
  "allLabel": "All styles",
  "styles": [
   {

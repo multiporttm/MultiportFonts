@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Istok Web File"; src: url("MLFonts/IstokWeb-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -27,18 +28,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Istok Web</h1>
-    <p>Istok Web is a sans-serif by Andrey V. Panov. 2 weights from Regular to Bold, with italics. It covers Cyrillic and Latin.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Istok Web</span></nav>
+        <h1>Istok Web</h1>
+        <p class="lede">Istok Web is a sans-serif by Andrey V. Panov. 2 weights from Regular to Bold, with italics. It covers Cyrillic and Latin.</p>
+        <ul class="facts">
       <li>4 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -46,18 +54,33 @@
       <li>Version <strong>1.0</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Andrey V. Panov</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/IstokWeb.zip" download>Download Istok Web (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>976 KB</span></span></li>
+          <li><a href="https://fonts.google.com/specimen/Istok+Web" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 4 files and the <a href="MLFonts/IstokWeb-OFL.txt">OFL license</a>. Istok Web is by Andrey V. Panov.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Istok Web">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -215,28 +238,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/IstokWeb.zip" download>Download Istok Web (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>976 KB</span></span></li>
-          <li><a href="https://fonts.google.com/specimen/Istok+Web" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 4 files and the <a href="MLFonts/IstokWeb-OFL.txt">OFL license</a>. Istok Web is by Andrey V. Panov.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/IstokWeb-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-121,124-125,127-12d,130-131,134-135,139-13a,13d-13e,141-144,147-148,14a-155,158-15d,160-161,164-165,168-171,174-180,186,189,18e-192,194-197,19d-19f,1a7-1a9,1b2,1b7,1cd-1d4,1dd,1e2-1e3,1e6-1e9,1ee-1f0,1f4-1f5,1f8-1f9,1fc-217,21e-220,226-227,22e-22f,232-233,237-239,241,243-245,248-249,250-2ba,2be-2bf,2c6-2c8,2ca-2cc,2ce-2e9,2ee,300-308,30a-30c,30f,311,315-31a,31c-320,323-325,327-32a,32c-332,334,338-33b,33d,346,35c-35d,361,394,3a3,3a9,3b2,3b8,3bb,3c0,3c7,400-45f,462-463,46a-46b,472-475,490-49b,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4b7,4ba-4bb,4c0-4c4,4c7-4c8,4cb-4cc,4cf-4f5,4f8-4f9,512-513,1d43-1d4b,1d4d,1d4f-1d53,1d56-1d58,1d5a-1d5b,1d5d,1d61,1d78,1d9b-1da6,1da8-1da9,1dab-1db4,1db6-1db7,1db9-1dbf,1e00-1e1b,1e1e-1e27,1e2a-1e2d,1e30-1e63,1e68-1e77,1e7c-1e99,1e9b,1e9e,1ea0-1ea1,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2010-2014,2018-2023,2026,2030-2034,2039-203a,2044,2070,2074-2079,207f-2089,20ac,20bd,2113,2116,2122,2126,212e,2150-215f,2202,2206-2207,220f-2213,2215,2219,222b,2248,2260,2264-2265,262d,2a7d-2a7e,2c6e,2c71,a788-a78a,a78d,fb01-fb02",
  "allLabel": "All styles",
  "styles": [
   {

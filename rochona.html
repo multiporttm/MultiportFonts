@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Rochona File"; src: url("MLFonts/Rochona-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -25,36 +26,59 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Rochona</h1>
-    <p>Rochona is a sans-serif by Inan. 2 weights from Regular to Bold.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Rochona</span></nav>
+        <h1>Rochona</h1>
+        <p class="lede">Rochona is a sans-serif by Inan. 2 weights from Regular to Bold.</p>
+        <ul class="facts">
       <li>2 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li><strong data-char-count>435</strong> characters</li>
       <li>Version <strong>1.0</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Inan</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Rochona.zip" download>Download Rochona (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Rochona-Bold.ttf" download>Font file <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Rochona-Regular.ttf" download>Font file <span>.ttf</span></a></li>
+          <li><a href="https://github.com/InanXR/Rochona" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Rochona-OFL.txt">OFL license</a>. Rochona is by Inan.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Rochona">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -182,29 +206,44 @@ body {
           <p style="margin:0">These are the official Rochona files, unchanged, hosted here under the Open Font License.  Hosted here from the official Rochona project files.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Rochona.zip" download>Download Rochona (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Rochona-Bold.ttf" download>Font file <span>.ttf</span></a></li>
-          <li><a href="MLFonts/Rochona-Regular.ttf" download>Font file <span>.ttf</span></a></li>
-          <li><a href="https://github.com/InanXR/Rochona" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Rochona-OFL.txt">OFL license</a>. Rochona is by Inan.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Rochona-glyphs.json",
+ "chars": "21-7e,a2,a8,b4,b7-b8,bf,d7,f7,180-24b,253-254,256-257,259,25b,260,263,268-269,26f,272,275,280,283,288-28c,292,2c6-2c7,2da,964-965,981-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fa,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,2c65-2c66",
  "allLabel": "All styles",
  "styles": [
   {

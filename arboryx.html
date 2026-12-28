@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Arboryx File"; src: url("MLFonts/Arboryx-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -27,18 +28,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Arboryx</h1>
-    <p>Arboryx is a serif font by Mark Lloyd. 2 weights from Regular to Bold, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Arboryx</span></nav>
+        <h1>Arboryx</h1>
+        <p class="lede">Arboryx is a serif font by Mark Lloyd. 2 weights from Regular to Bold, with italics.</p>
+        <ul class="facts">
       <li>4 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -46,18 +54,33 @@
       <li>Version <strong>3.300</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Mark Lloyd</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Arboryx.zip" download>Download Arboryx (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>5.1 MB</span></span></li>
+          <li><a href="https://github.com/wmarklloyd/arboryx" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 4 files and the <a href="MLFonts/Arboryx-OFL.txt">OFL license</a>. Arboryx is by Mark Lloyd.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Arboryx">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <p class="note">This font is large (5.1 MB), so it can take a moment to load.</p>
         <div class="panel">
@@ -207,28 +230,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Arboryx.zip" download>Download Arboryx (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>5.1 MB</span></span></li>
-          <li><a href="https://github.com/wmarklloyd/arboryx" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 4 files and the <a href="MLFonts/Arboryx-OFL.txt">OFL license</a>. Arboryx is by Mark Lloyd.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Arboryx-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-183,186-18a,18e-194,196-199,19c-19d,19f-1a1,1a4-1a6,1a9,1ac-1b4,1b7-1b9,1c0-1c3,1cd-1f0,1f4-1f5,1f8-21b,21e-21f,226-233,237,241-245,248-249,24c-24d,250-254,256-259,25b-25c,25f-266,268-26b,26f,272,274-275,278-279,27d-27e,280-281,283,288-28f,292,294-295,298-299,29c-29d,29f,2b0,2b2,2b7-2bc,2c0-2c1,2c6-2c9,2cc,2d0-2d1,2d7-2dd,2e0-2e4,2ee,300-30d,30f,311-314,31b,31d-320,323-32a,32d-332,342,345,35f,37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-3d1,3d5-3d6,3f1,3f5-3f6,400-45f,462-463,46a-46b,490-49d,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4bb,4c0,4cf-4d1,4d4-4d9,4dc-4df,4e2-4e9,4ee-4f5,1d00,1d07,1d0b,1d0d,1d1b-1d1c,1d43,1d49,1d4b,1d52-1d53,1d57-1d58,1d5b,1d62-1d65,1d7d,1da4,1db6,1dc4-1dc7,1e00-1e99,1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fbc,1fc2-1fc4,1fc6-1fcc,1fd0-1fd3,1fd6-1fdb,1fe0-1fec,1ff2-1ff4,1ff6-1ffc,2010-2016,2018-2023,2026,2030,2032-2035,2039-203a,203c,203e,2043-2044,2047,204e,2052,2070-2071,2074-208e,2090-2093,2095-209c,20a6,20a9-20ac,20b1,20b4,20b8-20ba,20bd,20bf,2102-2103,2109,210d,210f,2113,2115-211a,211d,2122,2124,2126,212a-212b,2135,2150-2151,2153-215e,2160-2162,2164,2169,216c-2170,2174,2179,217c-217f,2189,2190-2199,21a6,21a9-21aa,21b5,21c4,21c6,21d0-21d5,2200,2202-220c,220e-2213,2215-221e,2220-2221,2223-222e,2234-2237,223c-223d,2241,2243-2245,2247-2249,2250,2254,225c,2260-2262,2264-2267,226a-226b,226e-2271,227a-227b,2282-228b,2293-2299,229b,22a2-22a5,22a8-22a9,22c0-22c6,22ee-22f1,2300,2308-230b,2329-232a,24b6,24d0,2500-25a1,25aa-25ac,25b2-25b4,25b6-25b8,25ba,25bc-25be,25c0-25c2,25c4,25c6-25c7,25c9,25cb-25cc,25ce-25d1,25e6,25ef,2605-2606,2713,2717,27c2,27e6-27e9,27f5-27fa,27fc,2c63-2c64,2c6d,2c6f,2c72-2c73,2c7c,3008-3009,a789-a78d,a7aa,a7ae,a7b2,a7b4-a7b7,a7c7-a7c8",
  "allLabel": "All styles",
  "styles": [
   {

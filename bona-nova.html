@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Bona Nova File"; src: url("MLFonts/BonaNova-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -26,18 +27,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Bona Nova</h1>
-    <p>Bona Nova is a serif font by Capitalics, Mateusz Machalski, Andrzej Heidrich. 2 weights from Regular to Bold, with italics. It covers Cyrillic, Greek, Hebrew, Latin and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Bona Nova</span></nav>
+        <h1>Bona Nova</h1>
+        <p class="lede">Bona Nova is a serif font by Capitalics, Mateusz Machalski, Andrzej Heidrich. 2 weights from Regular to Bold, with italics. It covers Cyrillic, Greek, Hebrew, Latin and Vietnamese.</p>
+        <ul class="facts">
       <li>3 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -45,18 +53,33 @@
       <li>Version <strong>4.001</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Capitalics and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/BonaNova.zip" download>Download Bona Nova (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">3 font files <span>1.2 MB</span></span></li>
+          <li><a href="https://fonts.google.com/specimen/Bona+Nova" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 3 files and the <a href="MLFonts/BonaNova-OFL.txt">OFL license</a>. Bona Nova is by Capitalics, Mateusz Machalski, Andrzej Heidrich.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Bona Nova">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -214,28 +237,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/BonaNova.zip" download>Download Bona Nova (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">3 font files <span>1.2 MB</span></span></li>
-          <li><a href="https://fonts.google.com/specimen/Bona+Nova" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 3 files and the <a href="MLFonts/BonaNova-OFL.txt">OFL license</a>. Bona Nova is by Capitalics, Mateusz Machalski, Andrzej Heidrich.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/BonaNova-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-148,14a-17e,180,188,18f,192,199,1a0-1a1,1a5,1ad,1af-1b0,1c0-1dc,1e6-1e7,1ea-1eb,1fa-21b,228-22e,230-233,237,243,250-268,26a-276,278-27b,27d-27e,280-284,288-292,294-295,298-299,29b-2ad,2b0,2b2,2b7,2b9-2bc,2be-2bf,2c1,2c6-2cc,2d0-2d1,2d5,2d7-2de,2e0-2e1,2e5-2ed,2f3,2fa,2fc-2fe,300-30c,30f,311,31b,323-328,32c,32e,330-331,335-336,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,462-463,46a-46b,490-491,5b0-5bc,5be,5c1-5c2,5c7,5d0-5ea,5f3-5f4,60c,61b,61f,621-63a,640-656,660-669,66b-671,6a1,6a4,6ba,1d6c-1d76,1e08-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e3e-1e3f,1e42-1e49,1e4c-1e53,1e58-1e5b,1e5e-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2012-2016,2018-201a,201c-201e,2020-2022,2026,2030,2032-2034,2039-203b,203e-203f,2042,2044,204e,2051-2052,2056-2057,2070,2074-2079,207f-2089,208d-208e,20a1,20a3-20a4,20a6-20a7,20a9-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2105,2113,2116,211f,2122-2123,2126,212e,2150-215e,2189,2190-2199,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,2329-232a,239b-23ad,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25ca,2610,261a-261f,263a-263b,2669-266f,270a-270c,27e8-27e9,2a7d-2a7e,a720-a721,a78a,ab53,fb01-fb02,fb2a-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4b,fb51,fb6b-fb6d,fb9f,fbb2-fbb9,fd3e-fd3f,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc,1d11e,1f44d-1f44e,1f590,1f595-1f596,1f650-1f658,1f679,1f918,1f91e",
  "allLabel": "All styles",
  "styles": [
   {

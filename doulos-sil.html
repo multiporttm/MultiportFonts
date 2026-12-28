@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Doulos SIL File"; src: url("MLFonts/DoulosSIL-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Doulos SIL</h1>
-    <p>Doulos SIL is a serif font by Walt Agee, Victor Gaultney, Peter Martin, Debbi Hosken, Becca Hirsbrunner. It comes in one style.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Doulos SIL</span></nav>
+        <h1>Doulos SIL</h1>
+        <p class="lede">Doulos SIL is a serif font by Walt Agee, Victor Gaultney, Peter Martin, Debbi Hosken, Becca Hirsbrunner. It comes in one style.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>2,103</strong> characters</li>
       <li>Version <strong>5.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Walt Agee and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/DoulosSIL-Regular.ttf" download>Download Doulos SIL (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/DoulosSIL-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://github.com/silnrsi/font-doulos" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Doulos SIL is by Walt Agee, Victor Gaultney, Peter Martin, Debbi Hosken, Becca Hirsbrunner, shared under the <a href="MLFonts/DoulosSIL-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Doulos SIL">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -209,28 +232,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/DoulosSIL-Regular.ttf" download>Download Doulos SIL (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/DoulosSIL-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://github.com/silnrsi/font-doulos" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Doulos SIL is by Walt Agee, Victor Gaultney, Peter Martin, Debbi Hosken, Becca Hirsbrunner, shared under the <a href="MLFonts/DoulosSIL-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/DoulosSIL-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-148,14a-320,323-33f,346-36f,387,393-394,398,39e,3a0,3a8-3a9,3b1-3b4,3b8,3bb-3bc,3c0-3c1,3c3,3c6-3c7,3c9,400-45f,462-463,472-475,48a-52f,1d00-1dbf,1dc2,1dc4-1dcd,1dfd-1eff,2010-2027,2030,2032-203a,203c,203f-2041,2044,2053,2057,2070-2071,2074-208e,2090-209c,20a0-20bd,20e5,20ec-20ef,210c,2113,2116-2117,211f,2122-2123,2126,212d,2135,214f-2189,2190-219b,21a8,21d0-21d5,2202-2206,220f,2211-2213,2219-221a,221e,2225-2226,222b,2234-2235,223c,2248,225f-2262,2264-2265,2282-2287,2308-230b,231c-231f,2329-232a,239b-23ad,2423,25ca,25cc,2640,2642,266d,266f,2713,274d,27e6-27e9,2c60-2c7f,2c88,2e00-2e0d,2e3a-2e3b,a700-a78e,a790-a799,a7a0-a7ad,a7b0-a7b2,a7f7-a7ff,a92e,ab64-ab65,fb00-fb04,fe00-fe0f,fe20-fe23,fffc-fffd,1d40c,1d504-1d505,1d50a,1d50e-1d510,1d513-1d514,1d516-1d517,1d519",
  "allLabel": "All styles",
  "styles": [
   {

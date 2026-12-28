@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Nini Mono File"; src: url("MLFonts/NiniMono-Thin.ttf") format("truetype"); font-weight: 100; font-style: normal; font-display: swap; }
@@ -38,18 +39,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Nini Mono</h1>
-    <p>Nini Mono is a monospaced font by Sayantan Roy. 5 weights from Thin to Bold, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Nini Mono</span></nav>
+        <h1>Nini Mono</h1>
+        <p class="lede">Nini Mono is a monospaced font by Sayantan Roy. 5 weights from Thin to Bold, with italics.</p>
+        <ul class="facts">
       <li>10 styles</li>
       <li>Weights <strong>100&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -58,18 +66,33 @@
       <li>Version <strong>1.101</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Sayantan Roy</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/NiniMono.zip" download>Download Nini Mono (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">10 font files <span>2.0 MB</span></span></li>
+          <li><a href="https://github.com/niniglyphs/nini-mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 10 files and the <a href="MLFonts/NiniMono-OFL.txt">OFL license</a>. Nini Mono is by Sayantan Roy.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Nini Mono">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -258,28 +281,44 @@ code, pre {
           <p style="margin:0">These are the official Nini Mono files, unchanged, hosted here under the Open Font License.  Hosted here from the official Nini Mono project files.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/NiniMono.zip" download>Download Nini Mono (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">10 font files <span>2.0 MB</span></span></li>
-          <li><a href="https://github.com/niniglyphs/nini-mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 10 files and the <a href="MLFonts/NiniMono-OFL.txt">OFL license</a>. Nini Mono is by Sayantan Roy.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/NiniMono-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,1a0-1a1,1af-1b0,1b7,1cd-1ce,1d3-1d4,1e4-1e9,1ee-1ef,1fe-1ff,218-21b,21e-21f,237,292,2b9,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,313-314,31b,323,326-328,331,342,345,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4c0,4cf,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,1e80-1e85,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,20ab-20ac,2116,2122,2190-2193,2212,2248,2260,2264-2265,2500-259f,25cc",
  "allLabel": "All styles",
  "styles": [
   {

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "CoCart Mono Masked File"; src: url("MLFonts/CoCartMonoMasked-Variable-Italic.ttf") format("truetype"); font-weight: 100 900; font-style: italic; font-display: swap; }
@@ -30,18 +31,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>CoCart Mono Masked</h1>
-    <p>CoCart Mono Masked is a monospaced font by CoCart Headless. Variable weight from Thin to Black, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>CoCart Mono Masked</span></nav>
+        <h1>CoCart Mono Masked</h1>
+        <p class="lede">CoCart Mono Masked is a monospaced font by CoCart Headless. Variable weight from Thin to Black, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>100&ndash;900</strong></li>
       <li>With <strong>italic</strong></li>
@@ -50,18 +58,34 @@
       <li>Version <strong>1.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>CoCart Headless</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/CoCartMonoMasked.zip" download>Download CoCart Mono Masked (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/CoCartMonoMasked-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="MLFonts/CoCartMonoMasked-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="https://github.com/cocart-headless/cocart-mono-font" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/CoCartMonoMasked-OFL.txt">OFL license</a>. CoCart Mono Masked is by CoCart Headless.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="CoCart Mono Masked">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -202,29 +226,44 @@ code, pre {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/CoCartMonoMasked.zip" download>Download CoCart Mono Masked (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/CoCartMonoMasked-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="MLFonts/CoCartMonoMasked-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="https://github.com/cocart-headless/cocart-mono-font" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/CoCartMonoMasked-OFL.txt">OFL license</a>. CoCart Mono Masked is by CoCart Headless.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/CoCartMonoMasked-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,18f,192,1a0-1a1,1af-1b0,218-21b,237,259,2bb-2bc,300-304,306-30c,31b,323,326-328,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,490-493,49a-49b,4a2-4a3,4ae-4b1,4ba-4bb,4d8-4d9,4e8-4e9,531-556,559-58a,58f,e01-e3a,e3f-e5b,10d0-10ff,1c90-1cba,1cbd-1cbf,1e80-1e85,1e9e,1ea0-1ef9,2010-2027,2030,2032-2035,2039-203a,203c,2042-2044,2070-2071,2074-208e,2090-209c,20a0-20bf,2103,2109,2113,2116,2122,2126,212a-212b,212e,2153-2154,215b-215e,2190-2199,21a9-21aa,21d0-21d4,21e5,21e7,2200,2202-2203,2205-2209,220f,2211-2213,2215,2219-221a,221e,2227-222b,2248,2260-2261,2264-2265,2282-2283,2295,2297,22c5,2303,2318,2325-2326,232b,238b,23a1-23a6,23af,23bf,23ce,23f3,23f5,23f8-23fa,2500-25a1,25aa,25b2-25b3,25b6-25b8,25bc-25bd,25c0-25c1,25c6-25c7,25cb-25cc,25cf-25d3,25ef,25fb-25fc,2605-2606,2661,2665,26a0-26a1,2713-2715,2717-2718,2722,2726-2727,2733,2736,273b,273d,276e-276f,27a1,2800-28ff,2b05-2b07,fffd",
  "allLabel": "All styles",
  "styles": [
   {

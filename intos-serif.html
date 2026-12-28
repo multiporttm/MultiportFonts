@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Intos Serif File"; src: url("MLFonts/IntosSerif-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -27,18 +28,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Intos Serif</h1>
-    <p>Intos Serif is the serif member of Intos, made to be metric-compatible with Aptos Serif. It is based on Gelasio. 2 weights from Regular to Bold, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Intos Serif</span></nav>
+        <h1>Intos Serif</h1>
+        <p class="lede">Intos Serif is the serif member of Intos, made to be metric-compatible with Aptos Serif. It is based on Gelasio. 2 weights from Regular to Bold, with italics.</p>
+        <ul class="facts">
       <li>4 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -46,18 +54,33 @@
       <li>Version <strong>1.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>The Intos Project Authors and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/IntosSerif.zip" download>Download Intos Serif (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>2.3 MB</span></span></li>
+          <li><a href="https://github.com/muglug/intos" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 4 files and the <a href="MLFonts/IntosSerif-LICENSE.txt">OFL license</a>. Intos Serif is by The Intos Project Authors, based on Gelasio by Eben Sorkin.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Intos Serif">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -207,28 +230,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/IntosSerif.zip" download>Download Intos Serif (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>2.3 MB</span></span></li>
-          <li><a href="https://github.com/muglug/intos" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 4 files and the <a href="MLFonts/IntosSerif-LICENSE.txt">OFL license</a>. Intos Serif is by The Intos Project Authors, based on Gelasio by Eben Sorkin.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/IntosSerif-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,181,183,186,189-18a,18e-190,192,197-19a,19c-19d,1a0-1a1,1a9,1af-1b1,1b3-1b4,1b7-1b9,1c0-1f5,1f8-21b,21e-21f,226-233,237,23a-23e,241-242,244-247,24d,250-251,253-254,256-257,259,25b,265,268-26a,26f,272,275,283,289-28a,28c,292,294-295,298,2b7-2c0,2c6-2cc,2d7-2dd,2ee,300-304,306-30d,30f,311-313,315,31b,323-329,32d-332,335,35f,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,3d7,401-40c,40e-44f,451-45c,45e-45f,470-471,490-491,e3f,1d43,1d49,1d4b,1d52-1d53,1d58,1d7d,1da4,1db6,1dbb,1dbf,1dc4-1dc7,1e00-1e97,1e9e,1ea0-1ef9,1fef,2010-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,203e,2044,2052,2070-2071,2074-2079,207f-2089,20a1,20a3-20a4,20a6-20ae,20b1-20b2,20b4-20b5,20b8-20be,2105-2106,2113,2116-2117,2120,2122,2126,212e,2144,2153-2154,215b-215e,2190-2199,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,24b6,24d0,2500,2502,250c,2510,2514,2518,25a1,25aa-25ab,25ca,25cc,25cf,25e6,266a-266b,27e8-27e9,2c65-2c66,a789-a78c,a7b5,a7c8,fb01-fb02",
  "allLabel": "All styles",
  "styles": [
   {

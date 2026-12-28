@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Google Sans File"; src: url("MLFonts/GoogleSans-Variable.ttf") format("truetype"); font-weight: 400 700; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Google Sans</h1>
-    <p>Google's own brand typeface, used across its apps and devices, now released under the Open Font License. Covers a huge range of scripts, with an italic.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Google Sans</span></nav>
+        <h1>Google Sans</h1>
+        <p class="lede">Google's own brand typeface, used across its apps and devices, now released under the Open Font License. Covers a huge range of scripts, with an italic.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>14.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Google</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/GoogleSans.zip" download>Download Google Sans (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/GoogleSans-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/GoogleSans-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Google+Sans" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/GoogleSans-OFL.txt">OFL license</a>. Google Sans is by Google.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Google Sans">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <p class="note">This font is large (10.1 MB), so it can take a moment to load.</p>
         <div class="panel">
@@ -217,29 +241,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/GoogleSans.zip" download>Download Google Sans (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/GoogleSans-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/GoogleSans-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Google+Sans" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/GoogleSans-OFL.txt">OFL license</a>. Google Sans is by Google.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/GoogleSans-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-148,14a-17e,181,186,18a,18f-190,192,198-199,1a0-1a1,1af-1b0,1b3-1b4,1cd-1ce,1fa-1ff,218-21b,237,253-254,257,259,25b,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,312,31b,323-324,326-328,32e,331,34f,374-375,37a,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,48a-4a5,4a8-4ff,510-513,51a-51d,524-529,52e-52f,531-556,559-55e,561-587,589-58a,58d-58f,591-5c7,5d0-5ea,5f0-5f4,606-61b,61d-6dc,6de-6ff,750-77f,870-88e,898-8e1,8e3-97f,981-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9f3,9fd,a01-a03,a05-a0a,a0f-a10,a13-a28,a2a-a30,a32-a33,a35-a36,a38-a39,a3c,a3e-a42,a47-a48,a4b-a4d,a51,a59-a5c,a5e,a66-a76,a81-a83,a85-a8d,a8f-a91,a93-aa8,aaa-ab0,ab2-ab3,ab5-ab9,abc-ac5,ac7-ac9,acb-acd,ad0,ae0-ae3,ae6-af1,af9,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,b82-b83,b85-b8a,b8e-b90,b92-b95,b99-b9a,b9c,b9e-b9f,ba3-ba4,ba8-baa,bae-bb9,bbe-bc2,bc6-bc8,bca-bcd,bd0,bd7,be6-bfa,c01-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c8c,c8e-c90,c92-ca8,caa-cb3,cb5-cb9,cbc-cc4,cc6-cc8,cca-ccd,cd5-cd6,cde,ce0-ce3,ce6-cef,cf1-cf2,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,d82-d83,d85-d96,d9a-db1,db3-dbb,dbd,dc0-dc6,dca,dcf-dd4,dd6,dd8-ddf,de6-def,df2-df4,e01-e3a,e3f-e5b,e81-e82,e84,e86-e8a,e8c-ea3,ea5,ea7-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,10d0-10ff,1200-1248,124a-124d,1250-1256,1258,125a-125d,1260-1288,128a-128d,1290-12b0,12b2-12b5,12b8-12be,12c0,12c2-12c5,12c8-12d6,12d8-1310,1312-1315,1318-135a,135d-137c,1380-1399,1780-17a2,17a5-17b3,17b6-17dd,17e0-17e9,17f0-17f9,19e0-19ff,1c90-1cba,1cbd-1cbf,1e44-1e45,1e62-1e63,1e80-1e85,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010-2011,2013-2015,2018-201a,201c-201e,2020-2022,2026,2030-2033,2039-203a,203c,2042-2044,2047-2049,204e-204f,2051,2055,2070,2074-2079,2080-2089,20a3-20a4,20a9-20ae,20b1,20b4,20b8-20ba,20bd-20be,2103,2109,2113-2114,2116-2117,211e,2120,2122,2126,212e,2153-2154,215b-215e,2160-216f,2180-2182,2190-2193,2196-2199,21c4,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,22c5,22ef,2393,24bc,25a0-25a1,25b2-25b3,25ca-25cc,25cf,2713,2715,275b-275e,2780-2788,278a-2792,2d80-2d96,2da0-2da6,2da8-2dae,2db0-2db6,2db8-2dbe,2dc0-2dc6,2dc8-2dce,2dd0-2dd6,2dd8-2dde,2e41,ab01-ab06,ab09-ab0e,ab11-ab16,ab20-ab26,ab28-ab2e,fb13-fb17,fb1e-fb1f,fb21-fb28,fb2a-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fbb2-fbc2,fd3e-fd3f,fdf2,fdf4,fdfa-fdfd,fe73,fffd",
  "allLabel": "All styles",
  "styles": [
   {

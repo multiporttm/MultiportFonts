@@ -4,7 +4,7 @@ Fonts in `MLFonts/`:
 
 - **LandUIPro** (`LandUIPro.ttf`), variable font derived from Inter.
 - **LandUIHr** (`LandUIHr.otf`).
-- 2,964 open-source fonts by other designers (Inter, Roboto, JetBrains Mono, Noto and many more), hosted unchanged. Each has its own license file (`<Name>-OFL.txt` for most; others are `-LICENSE.txt` or `-UFL.txt`), a character list (`<Name>-glyphs.json`), a page (`<name>.html`) and, for families with more than one file, a zip. Most come from the Google Fonts repository. The rest come from their own projects (for example Monaspace, Commit Mono, OpenDyslexic, Pretendard, DejaVu and the Material Icons and Material Symbols variants), under the OFL, Apache 2.0, MIT, CC0, the Unlicense or the Bitstream Vera license. About 950 of them are fonts listed on Fontsource that aren't on Google Fonts; each was taken from the project repository Fontsource names as its source, and its page's preview card loads Fontsource's copy.
+- 2,964 open-source fonts by other designers (Inter, Roboto, JetBrains Mono, Noto and many more), hosted unchanged. Each has its own license file (`<Name>-OFL.txt` for most; others are `-LICENSE.txt` or `-UFL.txt`) a page (`<name>.html`) and, for families with more than one file, a zip. Most come from the Google Fonts repository. The rest come from their own projects (for example Monaspace, Commit Mono, OpenDyslexic, Pretendard, DejaVu and the Material Icons and Material Symbols variants), under the OFL, Apache 2.0, MIT, CC0, the Unlicense or the Bitstream Vera license. About 950 of them are fonts listed on Fontsource that aren't on Google Fonts; each was taken from the project repository Fontsource names as its source, and its page's preview card loads Fontsource's copy.
 - The site is served by Cloudflare Pages, which takes files of at most 25 MiB and at most 20,000 files in all. Chiron GoRound TC, Chiron Hei HK, Chiron Sung HK and Cactus Classical Serif have font files over that limit, so the site keeps only compressed web copies (`.woff2`) for their previews, and their pages send downloads to Google Fonts. Shippori Mincho B1's files are listed one by one, because their zip would be over the limit.
 - **LandUI Mono Terminal** (`LandUIMonoTerminal-*.ttf`, all four styles in `LandUIMonoTerminal.zip`), a monospaced build of LandUI Pro for terminals and code editors.
 
@@ -12,14 +12,10 @@ Fonts in `MLFonts/`:
 
 `index.html` lists the fonts. Each card opens that font's own page: `landui-pro.html`, `landui-hr.html`, `landui-mono-terminal.html` and one page for each open-source font. The pages share `assets/font-page.css` and `assets/font-page.js`, and each one describes its font (styles, sliders, OpenType features) in a `font-config` block near the end.
 
-The character tab on each page reads `MLFonts/<font>-glyphs.json`. After changing a font, regenerate its list:
+The character tab on each page reads the `chars` ranges in that page's `font-config` block and looks up names and Unicode blocks in `assets/uni/`. After changing a font, print its new ranges and paste them in as `chars`:
 
 ```bash
-python3 tools/glyph_list.py MLFonts/LandUIPro.ttf MLFonts/LandUIPro-glyphs.json
-```
-
-```bash
-python3 tools/glyph_list.py MLFonts/LandUIHr.otf MLFonts/LandUIHr-glyphs.json
+python3 tools/char_ranges.py MLFonts/LandUIPro.ttf
 ```
 
 (`tools/build_mono.py` writes the LandUI Mono Terminal list itself.)

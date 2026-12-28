@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Voskresensky File"; src: url("MLFonts/Voskresensky-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Voskresensky</h1>
-    <p>Voskresensky is a serif font by Slavonic Computing Initiative. It comes in one style.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Voskresensky</span></nav>
+        <h1>Voskresensky</h1>
+        <p class="lede">Voskresensky is a serif font by Slavonic Computing Initiative. It comes in one style.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>505</strong> characters</li>
       <li>Version <strong>1.001</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Slavonic Computing Initiative</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Voskresensky-Regular.ttf" download>Download Voskresensky (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Voskresensky-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://github.com/slavonic/Voskresensky" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Voskresensky is by Slavonic Computing Initiative, shared under the <a href="MLFonts/Voskresensky-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Voskresensky">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -177,28 +200,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Voskresensky-Regular.ttf" download>Download Voskresensky (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Voskresensky-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://github.com/slavonic/Voskresensky" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Voskresensky is by Slavonic Computing Initiative, shared under the <a href="MLFonts/Voskresensky-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Voskresensky-glyphs.json",
+ "chars": "21-7e,a4,a6-a7,ac,af-b0,b6-b7,300-301,303,306-308,30b,30f,311,33e,34f,360-361,400-407,409-457,459-487,490-491,4a4-4a5,10fb,1c82-1c83,1c88,2013-2014,2018-201a,201c-201e,2026,203b,2056,2058-2059,205d,20ac,2116,2208,220b,2213-2214,223b-223d,2282-2283,25cc,261e,2626-2627,2713,2795,2de0-2dff,2e0f,2e2a-2e2d,2e2f,2e43,2e49,a640-a65f,a66f,a673,a67c-a67f,1cf30-1cf46,1cf50-1cfc3",
  "allLabel": "All styles",
  "styles": [
   {

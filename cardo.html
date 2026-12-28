@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Cardo File"; src: url("MLFonts/Cardo-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -26,18 +27,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Cardo</h1>
-    <p>Cardo is a serif font by David Perry. 2 weights from Regular to Bold, with italics. It covers Gothic, Greek, Hebrew, Latin, Old Italic and Runic.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Cardo</span></nav>
+        <h1>Cardo</h1>
+        <p class="lede">Cardo is a serif font by David Perry. 2 weights from Regular to Bold, with italics. It covers Gothic, Greek, Hebrew, Latin, Old Italic and Runic.</p>
+        <ul class="facts">
       <li>3 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -45,18 +53,33 @@
       <li>Version <strong>1.0451</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>David Perry</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Cardo.zip" download>Download Cardo (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">3 font files <span>1.0 MB</span></span></li>
+          <li><a href="https://fonts.google.com/specimen/Cardo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 3 files and the <a href="MLFonts/Cardo-OFL.txt">OFL license</a>. Cardo is by David Perry.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Cardo">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -219,28 +242,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Cardo.zip" download>Download Cardo (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">3 font files <span>1.0 MB</span></span></li>
-          <li><a href="https://fonts.google.com/specimen/Cardo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 3 files and the <a href="MLFonts/Cardo-OFL.txt">OFL license</a>. Cardo is by David Perry.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Cardo-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-180,186,189,192,195,197,199-19a,19e,1a6,1b5-1b7,1bf-1c3,1d1-1d6,1dd,1e2-1e7,1ea-1ed,1f0,1f4-1f7,1fa-21d,222-22b,22e-22f,232-233,237,248-249,250-377,37a-37f,384-38a,38c,38e-3a1,3a3-3ce,3d0-3ff,485-486,591-5c7,5d0-5ea,5f0-5f4,660-669,10fb,16a0-16f0,1d00-1d01,1d04-1d07,1d0a-1d0d,1d0f,1d18,1d1b-1d1c,1d20-1d23,1d35,1d6b,1d79,1dc0-1dc1,1dcd-1de6,1e02-1e05,1e0a-1e0f,1e16-1e17,1e1e-1e1f,1e22-1e25,1e2a-1e2b,1e2e-1e33,1e36-1e39,1e3e-1e47,1e52-1e5d,1e60-1e63,1e6a-1e6f,1e7c-1e89,1e8e-1e8f,1e92-1e93,1e9c-1ea3,1eae-1eaf,1eb8-1eb9,1ebc-1ebd,1ec8-1ecf,1ee4-1ee7,1ef2-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010-2016,2018-2027,2030,2032-2033,2035,2038-203b,203e-2042,2044-2046,204a-204b,2058-205e,2070,2074-208e,20a3-20a4,20a7,20aa,20ac,20af-20b0,2108,210c,2112,2114,2116,211e-211f,2122-2123,2125-2127,212d,2132,2135,2180-2184,2186-2188,2190-2199,21b6-21b7,21ba-21bb,2202,2206,220f,2211-2212,2219-221a,221e,2227,222b,2234-2235,2237,223b,223d,2248,224c,2260,2264-2265,2295,2297,22a5,22c5,22d7,22ee,2300,2308-230b,2310,2318,231c-231f,2325,2329-232a,239b-23a0,23a7-23ad,23d1-23d9,2510,25a0-25a1,25aa-25ab,25ad,25b6-25b7,25b9,25c1,25c3,25ca-25cc,25cf,25e1,25ef,2605,2609-260d,2627,2629,263d-2653,271b,271d,2731,2733-2734,2736,2766-2767,27c0-27c2,27e6-27ed,27f2-27f3,2938-293b,293e-293f,2985-2986,2afd,2c75-2c76,2e00-2e17,2e19,2e1c-2e1d,2e20-2e2e,2e31,3008-300f,3016-3017,301a-301b,a730-a787,a7fb-a7ff,fb00-fb06,fb13-fb17,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fffd,10110-10112,10140-1018a,10190-1019b,10300-1031e,10320-10323,10330-1034a,1d200-1d245,1d459,1d504-1d505,1d50a,1d50e-1d510,1d513-1d514,1d516-1d517,1d519,1d52d",
  "allLabel": "All styles",
  "styles": [
   {

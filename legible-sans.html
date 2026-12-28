@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Legible Sans File"; src: url("MLFonts/LegibleSans-Thin.ttf") format("truetype"); font-weight: 100; font-style: normal; font-display: swap; }
@@ -30,36 +31,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Legible Sans</h1>
-    <p>Legible Sans is a sans-serif by its-coughfee, from Roboto by Christian Robertson and Roboto Mono by Google. 7 weights from Thin to Bold.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Legible Sans</span></nav>
+        <h1>Legible Sans</h1>
+        <p class="lede">Legible Sans is a sans-serif by its-coughfee, from Roboto by Christian Robertson and Roboto Mono by Google. 7 weights from Thin to Bold.</p>
+        <ul class="facts">
       <li>7 styles</li>
       <li>Weights <strong>100&ndash;700</strong></li>
       <li><strong data-char-count>946</strong> characters</li>
       <li>Version <strong>1.100</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>its-coughfee and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/LegibleSans.zip" download>Download Legible Sans (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">7 font files <span>981 KB</span></span></li>
+          <li><a href="https://github.com/its-coughfee/legible-sans" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 7 files and the <a href="MLFonts/LegibleSans-OFL.txt">OFL license</a>. Legible Sans is by its-coughfee, from Roboto by Christian Robertson and Roboto Mono by Google.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Legible Sans">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -243,28 +266,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/LegibleSans.zip" download>Download Legible Sans (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">7 font files <span>981 KB</span></span></li>
-          <li><a href="https://github.com/its-coughfee/legible-sans" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 7 files and the <a href="MLFonts/LegibleSans-OFL.txt">OFL license</a>. Legible Sans is by its-coughfee, from Roboto by Christian Robertson and Roboto Mono by Google.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/LegibleSans-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,186,18f,192,197,1a0-1a1,1af-1b0,1b7,1f0,1fa-1ff,218-21b,237,241-242,254,259,268,292,294,2bc,2c6-2c7,2c9,2d8-2dd,2ee,2f3,300-304,306-30c,30f,312,31b,323,326-328,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,51c-51d,524-525,528-529,52e-52f,1e00-1e01,1e3e-1e3f,1e80-1e85,1e9e,1ea0-1ef9,1f45,1f4d,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2070,2074-208e,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25a0,25ca-25cb,25cf,a640-a643,a64a-a64d,a656-a657,fb01-fb04,fffc-fffd",
  "allLabel": "All styles",
  "styles": [
   {

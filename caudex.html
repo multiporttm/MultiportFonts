@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Caudex File"; src: url("MLFonts/Caudex-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -27,18 +28,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Caudex</h1>
-    <p>Caudex is a serif font by Nidud. 2 weights from Regular to Bold, with italics. It covers Greek, Latin, Runic and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Caudex</span></nav>
+        <h1>Caudex</h1>
+        <p class="lede">Caudex is a serif font by Nidud. 2 weights from Regular to Bold, with italics. It covers Greek, Latin, Runic and Vietnamese.</p>
+        <ul class="facts">
       <li>4 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -46,18 +54,33 @@
       <li>Version <strong>1.01</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Nidud</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Caudex.zip" download>Download Caudex (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>2.1 MB</span></span></li>
+          <li><a href="https://fonts.google.com/specimen/Caudex" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 4 files and the <a href="MLFonts/Caudex-OFL.txt">OFL license</a>. Caudex is by Nidud.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Caudex">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -200,28 +223,44 @@ body {
           <p style="margin:0">These are the official Caudex files, unchanged, hosted here under the Open Font License. Its license reserves the font's name, so a changed version would need a new name; these files are unchanged.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Caudex.zip" download>Download Caudex (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">4 font files <span>2.1 MB</span></span></li>
-          <li><a href="https://fonts.google.com/specimen/Caudex" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 4 files and the <a href="MLFonts/Caudex-OFL.txt">OFL license</a>. Caudex is by Nidud.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Caudex-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-18c,18e-1a3,1a6,1af-1b0,1b5-1b7,1bf,1c4-1cc,1d1-1d6,1e2-1ed,1f1-1f7,1fa-1ff,218-21d,226-227,22a-22b,22e-22f,232-233,237,248-249,254,256-257,259,25f,261-262,266,268,26a,271-274,276,27c,280,289,28f,292,299,29c,29f,2bc,2c6-2c8,2d8-2dd,2e3,300-377,37a-37e,384-38a,38c,38e-3a1,3a3-3d1,3d5-3d6,3d8-3dd,3e4-3e7,3ee-3ef,3f2-3f4,3f7-3f9,3fc-3ff,10fb,16a0-16f0,1d00-1d01,1d04-1d07,1d0a-1d0b,1d0d,1d0f,1d18,1d1b-1d1c,1d20-1d22,1d35,1d79,1dcd-1de6,1e02-1e05,1e0a-1e0d,1e16-1e17,1e1e-1e1f,1e22-1e25,1e30-1e33,1e36-1e37,1e3e-1e47,1e52-1e5b,1e60-1e63,1e6a-1e6d,1e7e-1e89,1e8e-1e8f,1e92-1e93,1e98-1e99,1e9b-1ed9,1ee4-1ee7,1ef2-1f05,1f10-1f15,1f20-1f25,1f28-1f29,1f30-1f39,1f40-1f45,1f50-1f57,1f60-1f65,1f70-1f7d,1fb2-1fb4,1fb6-1fb7,1fc2-1fc4,1fc6-1fc7,1fd6,1fe4-1fe6,1ff2-1ff4,1ff6-1ff7,2010-2027,2030-2040,2042-204b,2057-2058,205c,2070-2071,2074-208e,20a4,20ac,20b0,2108,210a,2114,2116,211e-211f,2123,2125,2132,214e,2150-2189,2190-2195,21a8,21b5,21d0-21d5,2200,2202-2207,220f,2211-2213,2215-2217,2219-221a,221d-2220,2225,2227-222a,2234-2235,2237-2238,223b-223d,2240-2241,2248,2260-2261,2264-2265,226a-226b,22d7,2302,23d1-23d4,25aa-25ab,25b9,25c3,25cc,271d,2766-2767,27e6-27e9,2afd,2c75-2c76,2e00,2e0c-2e0d,2e17,2e19,2e1c-2e1d,2e20-2e2e,a730-a787,a7fb-a7ff,fb00-fb06",
  "allLabel": "All styles",
  "styles": [
   {

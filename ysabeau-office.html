@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Ysabeau Office File"; src: url("MLFonts/YsabeauOffice-Variable.ttf") format("truetype"); font-weight: 1 1000; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Ysabeau Office</h1>
-    <p>Ysabeau Office is a sans-serif by Christian Thalmann. Variable weight from 1 to ExtraBlack, with italics. It covers Cyrillic, Greek, Latin, math symbols, symbols and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Ysabeau Office</span></nav>
+        <h1>Ysabeau Office</h1>
+        <p class="lede">Ysabeau Office is a sans-serif by Christian Thalmann. Variable weight from 1 to ExtraBlack, with italics. It covers Cyrillic, Greek, Latin, math symbols, symbols and Vietnamese.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>1&ndash;1000</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>2.002</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Christian Thalmann</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/YsabeauOffice.zip" download>Download Ysabeau Office (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/YsabeauOffice-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/YsabeauOffice-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Ysabeau+Office" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/YsabeauOffice-OFL.txt">OFL license</a>. Ysabeau Office is by Christian Thalmann.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Ysabeau Office">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -209,29 +233,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/YsabeauOffice.zip" download>Download Ysabeau Office (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/YsabeauOffice-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/YsabeauOffice-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Ysabeau+Office" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/YsabeauOffice-OFL.txt">OFL license</a>. Ysabeau Office is by Christian Thalmann.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/YsabeauOffice-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,18f,192,1a0-1a1,1af-1b0,1b7,1cd-1dc,1e2-1eb,1ee-1ef,1fa-1ff,218-21b,232-233,237,251,259,261,292,2bb-2bc,2be-2bf,2c6-2c8,2ca-2cc,2d8-2dd,300-304,306-30c,312,31b,323-324,326-328,32d-32e,331,335,337-338,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,48a-4ff,510-513,51a-51d,524-529,52e-52f,e3f,1e0c-1e0f,1e20-1e21,1e24-1e25,1e2a-1e2b,1e30-1e31,1e36-1e3b,1e40-1e4b,1e5a-1e63,1e6c-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2042,2044,2070,2074-2079,207d-2089,208d-208e,20a1,20a4,20a6-20a7,20aa-20ac,20b1-20b2,20b4-20b5,20b9-20ba,20bd,2113,2116-2117,2120,2122,212e,215b-215e,2190-2199,2202,2205,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25a0-25a1,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6-25c7,25ca-25cb,25cf,25e6,25fb-25fc,261c,261e,263a,2665,2766,27e8-27e9,2b1b-2b1c,3008-3009,a729,a78b-a78c,fb01-fb02",
  "allLabel": "All styles",
  "styles": [
   {

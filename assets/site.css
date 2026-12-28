@@ -1,0 +1,75 @@
+/* Shared by every page: colours, type, the top bar, buttons and the footer. */
+:root {
+  --bg: #f8f7f3;
+  --surface: #ffffff;
+  --sunk: #f0eee8;
+  --ink: #101412;
+  --muted: #5e6862;
+  --line: #e3e0d8;
+  --line-strong: #cdc9bf;
+  --accent: #0f6b52;
+  --accent-ink: #ffffff;
+  --accent-soft: #e2f0e9;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(16, 20, 18, 0.04), 0 8px 24px rgba(16, 20, 18, 0.06);
+  --bar-h: 64px;
+  /* old names, still used inside some panels */
+  --card: var(--surface);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0f0e;
+    --surface: #141917;
+    --sunk: #101412;
+    --ink: #eef2f0;
+    --muted: #96a39c;
+    --line: #232b27;
+    --line-strong: #34403a;
+    --accent: #3ddc9f;
+    --accent-ink: #04120c;
+    --accent-soft: #12271f;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar-h) + 16px); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; font-family: "Inter", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+@media (max-width: 600px) { .wrap { padding: 0 18px; } }
+.muted { color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* top bar */
+.top { position: sticky; top: 0; z-index: 50; height: var(--bar-h); background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--line); }
+.top .bar { height: 100%; display: flex; align-items: center; gap: 28px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; font-size: 1.05rem; white-space: nowrap; }
+.brand .mark { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--ink); color: var(--bg); font-size: 0.8rem; letter-spacing: -0.04em; }
+.nav { display: flex; gap: 4px; margin-left: auto; }
+.nav a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 0.95rem; padding: 7px 12px; border-radius: 8px; }
+.nav a:hover { color: var(--ink); background: var(--sunk); }
+.nav .count { color: var(--ink); background: var(--surface); border: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .nav .hide-sm { display: none; } .top .bar { gap: 12px; } }
+
+/* buttons */
+.btn { display: inline-flex; justify-content: center; align-items: center; gap: 8px; text-decoration: none; background: var(--accent); color: var(--accent-ink); font: inherit; font-weight: 600; padding: 12px 20px; border-radius: 10px; border: none; cursor: pointer; }
+.btn:hover { filter: brightness(1.08); }
+.btn.ghost { background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); }
+.btn.ghost:hover { border-color: var(--ink); filter: none; }
+
+/* footer */
+.foot { border-top: 1px solid var(--line); margin-top: 72px; padding: 48px 0 36px; color: var(--muted); font-size: 0.92rem; }
+.foot .cols { display: grid; grid-template-columns: 2fr repeat(2, 1fr); gap: 32px; }
+@media (max-width: 720px) { .foot .cols { grid-template-columns: 1fr 1fr; } .foot .about { grid-column: 1 / -1; } }
+.foot h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink); margin: 0 0 12px; }
+.foot ul { list-style: none; padding: 0; margin: 0; }
+.foot li { margin: 0 0 6px; }
+.foot a { color: var(--muted); text-decoration: none; }
+.foot a:hover { color: var(--ink); }
+.foot .about p { margin: 10px 0 0; max-width: 42ch; }
+.foot .legal { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.foot .legal a { text-decoration: underline; }
+.foot .brand { color: var(--ink); }

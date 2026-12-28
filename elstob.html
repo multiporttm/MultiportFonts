@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Elstob File"; src: url("MLFonts/Elstob-Variable-Italic.ttf") format("truetype"); font-weight: 200 800; font-style: italic; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Elstob</h1>
-    <p>Elstob is a serif font by Peter S. Baker. Variable weight from ExtraLight to ExtraBold, adjustable optical size and grade, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Elstob</span></nav>
+        <h1>Elstob</h1>
+        <p class="lede">Elstob is a serif font by Peter S. Baker. Variable weight from ExtraLight to ExtraBold, adjustable optical size and grade, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>200&ndash;800</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>2.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Peter S. Baker</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Elstob.zip" download>Download Elstob (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Elstob-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Elstob-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="https://github.com/psb1558/Elstob-font" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Elstob-OFL.txt">OFL license</a>. Elstob is by Peter S. Baker.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Elstob">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -223,29 +247,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Elstob.zip" download>Download Elstob (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Elstob-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="MLFonts/Elstob-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="https://github.com/psb1558/Elstob-font" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Elstob-OFL.txt">OFL license</a>. Elstob is by Peter S. Baker.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Elstob-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-107,10a-11b,120-123,126-127,12a-133,136-137,139-13e,141-148,14a-15b,15e-180,195,19a,1b5-1b6,1bf-1c2,1e2-1e3,1ea-1eb,1f6-1f7,1fa-1ff,21c-21d,232-233,237,23d,250-268,26a-276,278-27b,27d-299,29b-29d,29f-2b2,2b7,2bc-2bd,2c1,2c6-2c8,2cc,2d0-2d1,2d8-2dc,2de,2e0-2e1,2e5-2e9,2f7,300-308,30a-30c,312,315,318-31a,31c-320,323-32a,32c,32f-330,334-335,337-33d,35b-35c,361,363-36f,37c,3b2,3b8,3c0,3c7,16a0-16f0,1acb-1ace,1d79,1dce-1dcf,1dd1-1dda,1ddc-1ddd,1de0,1de3-1de6,1e80-1e85,1e8e-1e8f,1e9c,1e9e,1ef2-1ef3,2010-2022,2026,2032-2033,2039-203a,2044,204a,2070,2074-207a,207f-2089,20ac,211f,2122-2123,2126,2190,2192,2202,2205-2206,220f,2211-2212,2215,221a,221e,222b,2234,2248,2260,2264-2265,2329-232a,25ca,25cc,27e8-27e9,2c62,2c71,2e4a,2e4c-2e4e,a732-a73d,a741,a748-a74b,a74e-a74f,a751,a753,a757-a759,a75b,a75d,a760-a761,a765,a76b,a76d,a76f-a770,a779-a77d,a782-a787,a7c0-a7c1,a7d0-a7d1,a7d3,a7d5,fb00-fb02,fb04-fb06",
  "allLabel": "All styles",
  "styles": [
   {

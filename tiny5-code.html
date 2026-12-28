@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Tiny5 Code File"; src: url("MLFonts/Tiny5Code-Variable-Italic.ttf") format("truetype"); font-weight: 100 900; font-style: italic; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Tiny5 Code</h1>
-    <p>Tiny5 Code is a display font by Stefan Schmidt. Variable weight from Thin to Black, adjustable width and roundness and bled and jitt, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Tiny5 Code</span></nav>
+        <h1>Tiny5 Code</h1>
+        <p class="lede">Tiny5 Code is a display font by Stefan Schmidt. Variable weight from Thin to Black, adjustable width and roundness and bled and jitt, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>100&ndash;900</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>3.003</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Stefan Schmidt</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Tiny5Code.zip" download>Download Tiny5 Code (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Tiny5Code-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="MLFonts/Tiny5Code-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="https://github.com/Gissio/font_Tiny5Mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/Tiny5Code-OFL.txt">OFL license</a>. Tiny5 Code is by Stefan Schmidt.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Tiny5 Code">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -185,29 +209,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/Tiny5Code.zip" download>Download Tiny5 Code (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/Tiny5Code-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="MLFonts/Tiny5Code-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="https://github.com/Gissio/font_Tiny5Mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/Tiny5Code-OFL.txt">OFL license</a>. Tiny5 Code is by Stefan Schmidt.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/Tiny5Code-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-183,186-18a,18e-194,196-1a1,1a4-1a6,1a9,1ac-1b9,1c0-1f5,1f8-21b,21e-220,222-223,226-233,237,23a-23e,241-251,253-254,256-257,259,25b,260,262-266,268-26c,26f,272,274-276,278,27d-27e,280,283,288-28c,28f,292,294-295,298-299,29b-29d,29f,2b0,2b2-2b3,2b7-2b9,2bb-2c1,2c6-2cc,2d0,2d7-2dd,2e1-2e4,2ed-2ee,2f5,300-304,306-30d,30f-315,31b,320,323-329,32d-332,334-338,340-345,358-359,35c,35f,361,374-375,37a,37e-37f,384-38a,38c,38e-3a1,3a3-3cf,3d5,3d7,3da-3e1,3f3,400-45f,462-463,46a-46b,472-475,48a-501,510-513,51a-51d,524-529,52e-52f,531-556,559-58a,58d-58f,5b0-5b9,5bb-5c4,5c6,5d0-5ea,5ef-5f4,e3f,1d00-1d01,1d04-1d07,1d0a-1d0d,1d0f,1d15,1d18,1d1b-1d1c,1d20-1d23,1d43,1d49,1d4b,1d52-1d53,1d58,1d5b,1d7b,1d7d-1d7e,1da4,1db6,1dbb,1dbf,1dc4-1dc7,1dca,1e00-1e96,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010-2026,2030-203f,2042-2044,2047,2056,2058-205e,2070-2071,2074-207c,207f-208c,20a1,20a6-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bf,2113,2116,211e,2122,2126,212b,212e,2135-2136,2139,2144,2150-218b,2190-2319,231c-2335,237b-2394,2396-239a,23af,23b8-23db,23e2-23e8,23ed-23ef,23f1-23f2,23f4-2426,2440-244a,2460-2613,2616-262c,262e-2647,2654-267e,2680-2692,2694-26bc,26bf-26c3,26c6-26cd,26cf-26d3,26d5-26e9,26eb-26f1,26f4,26f6-26f9,26fb-26fc,26fe-2704,2706-2709,270c-2727,2729-274b,274d,274f-2752,2756,2758-2794,2798-27af,27b1-27be,27e8-27e9,27f6,2800-28ff,2921-2922,2981,29bf,29c9,29d6-29d7,29eb,2a2f,2afd,2b00-2b0d,2b12-2b2f,2b4d-2b4f,2b51-2b54,2b56-2b73,2b76-2b95,2b97-2bfd,2bff,2c60-2c66,2c6d,2c6f,2c72-2c73,2c7b,2e00-2e17,3008-300d,301a-301b,a726-a727,a730-a731,a740-a741,a789-a78d,a792-a793,a7a8-a7aa,a7ad-a7af,a7b2-a7b9,a7c7-a7c8,ab53,fb00-fb02,fb05,fe0e-fe0f,fffd,1d459,1d510,1d513,1d516,1d52d,1df04,1f100-1f10c,1f110-1f12c,1f12f-1f149,1f150-1f169,1f170-1f189,1f780-1f796,1fb00-1fb92,1fb94-1fbca,1fbf0-1fbf9",
  "allLabel": "All styles",
  "styles": [
   {

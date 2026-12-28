@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Flow Block File"; src: url("MLFonts/FlowBlock-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Flow Block</h1>
-    <p>Flow Block is a display font by Dan Ross. It comes in one style. It covers Cyrillic, Latin and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Flow Block</span></nav>
+        <h1>Flow Block</h1>
+        <p class="lede">Flow Block is a display font by Dan Ross. It comes in one style. It covers Cyrillic, Latin and Vietnamese.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>761</strong> characters</li>
       <li>Version <strong>1.101</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Dan Ross</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/FlowBlock-Regular.ttf" download>Download Flow Block (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/FlowBlock-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Flow+Block" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Flow Block is by Dan Ross, shared under the <a href="MLFonts/FlowBlock-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Flow Block">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -181,28 +204,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/FlowBlock-Regular.ttf" download>Download Flow Block (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/FlowBlock-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Flow+Block" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Flow Block is by Dan Ross, shared under the <a href="MLFonts/FlowBlock-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/FlowBlock-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-107,10a-113,116-11b,11e-123,126-12b,12e-133,136-137,139-148,14a-14d,150-15b,15e-16b,16e-17e,181,186-18a,18e-193,197-199,19d,1a0-1a1,1a4-1a5,1a9,1ac-1b4,1b7,1c0-1c3,1cd-1df,1e6-1e7,1fe-1ff,218-21b,228-22b,241,243-244,24b-24c,250,253-260,262-268,26a-276,279-27b,27d-27e,280-284,288-289,28b-292,294-295,298-299,29b-29d,29f,2a1-2a2,2a4,2a7,2bc,2c6-2c7,2d8-2dd,3b2,3b8,3c7,401-40c,40e-44f,451-45c,45e-45f,462-463,472-475,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4c0,4cf,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,1e04-1e05,1e0c-1e0f,1e12-1e13,1e24-1e25,1e2e-1e2f,1e36-1e37,1e3c-1e3f,1e44-1e47,1e4a-1e4d,1e50-1e53,1e62-1e63,1e6c-1e71,1e80-1e85,1e92-1e93,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,210a,2122,215b-215e,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,2c64,2c6d,2c72-2c73",
  "allLabel": "All styles",
  "styles": [
   {

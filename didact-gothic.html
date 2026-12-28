@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Didact Gothic File"; src: url("MLFonts/DidactGothic-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Didact Gothic</h1>
-    <p>Didact Gothic is a sans-serif by Daniel Johnson, Cyreal. It comes in one style. It covers Cyrillic, Greek and Latin.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Didact Gothic</span></nav>
+        <h1>Didact Gothic</h1>
+        <p class="lede">Didact Gothic is a sans-serif by Daniel Johnson, Cyreal. It comes in one style. It covers Cyrillic, Greek and Latin.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>1,189</strong> characters</li>
       <li>Version <strong>2.101</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Daniel Johnson, Cyreal</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/DidactGothic-Regular.ttf" download>Download Didact Gothic (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/DidactGothic-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Didact+Gothic" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Didact Gothic is by Daniel Johnson, Cyreal, shared under the <a href="MLFonts/DidactGothic-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Didact Gothic">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -194,28 +217,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/DidactGothic-Regular.ttf" download>Download Didact Gothic (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/DidactGothic-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Didact+Gothic" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Didact Gothic is by Daniel Johnson, Cyreal, shared under the <a href="MLFonts/DidactGothic-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/DidactGothic-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-131,134-148,14a-17e,180-181,186-18a,18e-194,196-199,19b,19d-19f,1a4-1a5,1a9,1ac-1ae,1b1-1b4,1b7,1c2,1cd-1d4,1dd-1df,1e6-1e7,1ea-1eb,1f0,1f8-220,222-223,226-233,237,23b-23c,241-245,248-24c,251,253-254,256-257,259,25b,260,263,265-266,268-26a,26c,272,275,279,27d-27e,283,288-28c,292,294-295,2b0,2b2,2b7-2b8,2bb-2bc,2be-2c0,2c6-2c7,2c9-2cb,2d8-2dd,300-304,306-308,30a-30d,30f,311-314,323-329,32d-32e,330-332,335-338,342-345,35e-35f,374-375,37a,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,490-49d,4a0-4a5,4aa-4ab,4ae-4b1,4b6-4bb,4c0-4c2,4cb-4cc,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f9,51a-51d,524-525,1d52,1dbf,1dc4-1dc7,1e00-1e17,1e1a-1e1b,1e22-1e27,1e2c-1e2f,1e34-1e37,1e3a-1e3f,1e42-1e4d,1e50-1e53,1e56-1e57,1e5a-1e5b,1e5e-1e63,1e6a-1e71,1e74-1e75,1e80-1e85,1e92-1e96,1e9e,1ea0-1ea1,1eac-1ead,1eb8-1eb9,1ebc-1ebd,1ec6-1ec7,1eca-1ecd,1ed8-1ed9,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2013-2014,2018-201a,201c-201e,2020-2023,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,2c64,2c6d,2c72-2c73,a78b-a78d,fb01-fb02",
  "allLabel": "All styles",
  "styles": [
   {

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Tac One File"; src: url("MLFonts/TacOne-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Tac One</h1>
-    <p>Tac One is a sans-serif by Afrotype, Seyi Olusanya, Eyiyemi Adegbite, David Udoh, Mirko Velimirović. It comes in one style. It covers Latin, math symbols, symbols and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Tac One</span></nav>
+        <h1>Tac One</h1>
+        <p class="lede">Tac One is a sans-serif by Afrotype, Seyi Olusanya, Eyiyemi Adegbite, David Udoh, Mirko Velimirović. It comes in one style. It covers Latin, math symbols, symbols and Vietnamese.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>964</strong> characters</li>
       <li>Version <strong>1.003</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Afrotype and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/TacOne-Regular.ttf" download>Download Tac One (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/TacOne-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Tac+One" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Tac One is by Afrotype, Seyi Olusanya, Eyiyemi Adegbite, David Udoh, Mirko Velimirović, shared under the <a href="MLFonts/TacOne-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Tac One">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -198,28 +221,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/TacOne-Regular.ttf" download>Download Tac One (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/TacOne-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Tac+One" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Tac One is by Afrotype, Seyi Olusanya, Eyiyemi Adegbite, David Udoh, Mirko Velimirović, shared under the <a href="MLFonts/TacOne-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/TacOne-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-113,116-12b,12e-13e,141-148,14a-14d,150-17e,180-181,186-18a,18e-194,196-1a1,1a4-1a5,1a9,1ac-1b9,1c0-1c3,1cd-1f0,1f4-1f5,1f8-1f9,1fe-21b,21e-220,222-223,226-233,237,23a-23e,241-24f,251,253-254,256-257,259,25b,25f-260,263,265-266,268-26c,26f,272,275,27d-27e,283,288-28c,292,294-295,298,29d,2b0,2b7-2b9,2bb-2bc,2be-2c0,2c6-2c8,2ca-2cb,2d7-2dd,2ee,300-304,306-30d,30f-313,315,31b,323-329,32d-332,334-335,337,358,3a9,3bb,3c0,3c7,e3f,1d58,1d5b,1d7b,1d7d,1da4,1dbb,1dbf,1dc4-1dc7,1dca,1e00-1e95,1e9e,1ea0-1ef9,2013-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2071,2074-2079,207f,2081-2089,20a1,20a6,20a8-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bf,2113,2116,2122,2126,212e,2144,2153-2154,2190-2199,2202,2205-2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25a0-25a1,25aa-25ab,25b2-25b9,25bc-25c3,25c6-25c7,25ca-25cc,25cf,25e6,27e8-27e9,2c60-2c66,2c6d,2c72-2c73,a726-a727,a740-a741,a789-a78d,a7a8-a7aa,a7ad-a7ae,a7b2-a7b9,ab53,fb01-fb02",
  "allLabel": "All styles",
  "styles": [
   {

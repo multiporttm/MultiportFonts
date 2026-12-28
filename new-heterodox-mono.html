@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "New Heterodox Mono File"; src: url("MLFonts/NewHeterodoxMono-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -30,18 +31,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>New Heterodox Mono</h1>
-    <p>New Heterodox Mono is a monospaced font by Hao Chi Kiang, Alexey Kryukov. 2 weights from Regular to Bold.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>New Heterodox Mono</span></nav>
+        <h1>New Heterodox Mono</h1>
+        <p class="lede">New Heterodox Mono is a monospaced font by Hao Chi Kiang, Alexey Kryukov. 2 weights from Regular to Bold.</p>
+        <ul class="facts">
       <li>2 styles</li>
       <li>Weights <strong>400&ndash;700</strong></li>
       <li><strong>Monospaced</strong></li>
@@ -49,18 +57,34 @@
       <li>Version <strong>0.0</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Hao Chi Kiang and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/NewHeterodoxMono.zip" download>Download New Heterodox Mono (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/NewHeterodoxMono-Bold.otf" download>Font file <span>.otf</span></a></li>
+          <li><a href="MLFonts/NewHeterodoxMono-Regular.otf" download>Font file <span>.otf</span></a></li>
+          <li><a href="https://github.com/hckiang/font-new-heterodox-mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/NewHeterodoxMono-OFL.txt">OFL license</a>. New Heterodox Mono is by Hao Chi Kiang, Alexey Kryukov.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="New Heterodox Mono">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -193,29 +217,44 @@ code, pre {
           <p style="margin:0">These are the official New Heterodox Mono files, unchanged, hosted here under the Open Font License.  Hosted here from the official New Heterodox Mono project files.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/NewHeterodoxMono.zip" download>Download New Heterodox Mono (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/NewHeterodoxMono-Bold.otf" download>Font file <span>.otf</span></a></li>
-          <li><a href="MLFonts/NewHeterodoxMono-Regular.otf" download>Font file <span>.otf</span></a></li>
-          <li><a href="https://github.com/hckiang/font-new-heterodox-mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/NewHeterodoxMono-OFL.txt">OFL license</a>. New Heterodox Mono is by Hao Chi Kiang, Alexey Kryukov.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/NewHeterodoxMono-glyphs.json",
+ "chars": "21-7e,a1-a3,a5-a9,ab-ac,af-b1,b4,b6-b8,bb,bf-c5,c7-cf,d1-dd,e0-e5,e7-ef,f1-f6,f8-fd,ff-10e,112-125,128-131,136-137,139-13c,143-148,14c-151,154-164,168-17e,2bb-2bf,2c6-2c7,2cb,2d8-2dd,300-308,30a-30c,30f,311-314,323-328,32c-333,343,37e,2580,2584",
  "allLabel": "All styles",
  "styles": [
   {

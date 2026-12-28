@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Libertinus Serif Display File"; src: url("MLFonts/LibertinusSerifDisplay-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Libertinus Serif Display</h1>
-    <p>Libertinus Serif Display is a display font by Philipp H. Poll. It comes in one style. It covers Cyrillic, Greek, Latin and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Libertinus Serif Display</span></nav>
+        <h1>Libertinus Serif Display</h1>
+        <p class="lede">Libertinus Serif Display is a display font by Philipp H. Poll. It comes in one style. It covers Cyrillic, Greek, Latin and Vietnamese.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>2,064</strong> characters</li>
       <li>Version <strong>7.051</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Philipp H. Poll</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/LibertinusSerifDisplay-Regular.ttf" download>Download Libertinus Serif Display (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/LibertinusSerifDisplay-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Libertinus+Serif+Display" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Libertinus Serif Display is by Philipp H. Poll, shared under the <a href="MLFonts/LibertinusSerifDisplay-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Libertinus Serif Display">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -172,28 +195,44 @@ body {
           <p style="margin:0">These are the official Libertinus Serif Display files, unchanged, hosted here under the Open Font License. </p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/LibertinusSerifDisplay-Regular.ttf" download>Download Libertinus Serif Display (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/LibertinusSerifDisplay-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Libertinus+Serif+Display" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Libertinus Serif Display is by Philipp H. Poll, shared under the <a href="MLFonts/LibertinusSerifDisplay-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/LibertinusSerifDisplay-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,1a0-1a1,1c0-1ed,1f0-1f5,1f8-21b,21e-21f,226-233,237,250,254,263,266,268,26a,26f,279,27b,280-281,294-295,2b0-2e4,2ea-34e,350-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-3e1,3f0-3f6,3f8-3f9,3fb,3fd-477,47c-47f,483,48c-4c4,4c7-4cc,4d0-4df,4e1-4f9,5b0-5c3,5c6,5d0-5ea,5f0-5f4,1d43-1d44,1d47-1d4a,1d4d-1d50,1d52-1d53,1d56-1d58,1d5a-1d5b,1d9c,1da0,1dbb,1e00-1ee7,1ef2-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2010-2027,2030-2037,2039-203e,2042,2044,2047-204b,204f,2070-2071,2074-208e,2090-2094,20a2-20a4,20a7-20a8,20ab-20ac,20af,20b1,20b9,20bf,2100-2103,2105-2106,2109,210c-210f,2111,2113,2115-2116,2119-211a,211c-211d,2120,2122,2124,2126-2127,212e,2135-2139,214f,2153-2184,2190-219b,21a6,21a8,21ae,21bc-21bd,21c0-21c1,21cb-21d9,2200-220d,220f-222e,2236,223c,2241,2245,2248-2249,2259,2260-2262,2264-2265,226a-226b,226e-2271,2282-2285,2295-2298,22a2-22a6,22b6-22b7,22c5,22ee-22ef,2300,2302-2303,2310,2320-2321,2326-2327,2329-232b,237d,2380,23d3,2423,2460-2487,24b6-24ff,25a0-25a1,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6-25c7,25c9-25cb,25ce-25d7,25e6,2605,2609,2619,261b,261e,2627,262f,2639-2653,2660,2663,2665-2666,2669-266f,2695,2698,26a2-26a5,26ac-26af,2714,2718,271d,2767,2776-277f,27c2,27e6-27e7,2c60-2c6c,2c74-2c77,2e02-2e05,2e08-2e0a,2e17-2e18,a71d,a720-a721,a765,a789,fb29,fffd,1d106-1d107,1f12f",
  "allLabel": "All styles",
  "styles": [
   {

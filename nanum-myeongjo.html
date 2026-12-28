@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Nanum Myeongjo File"; src: url("MLFonts/NanumMyeongjo-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -26,36 +27,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Nanum Myeongjo</h1>
-    <p>Nanum Myeongjo is a serif font by Sandoll Communication. 3 weights from Regular to ExtraBold. It covers Korean and Latin.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Nanum Myeongjo</span></nav>
+        <h1>Nanum Myeongjo</h1>
+        <p class="lede">Nanum Myeongjo is a serif font by Sandoll Communication. 3 weights from Regular to ExtraBold. It covers Korean and Latin.</p>
+        <ul class="facts">
       <li>3 styles</li>
       <li>Weights <strong>400&ndash;800</strong></li>
       <li><strong data-char-count>11,879</strong> characters</li>
       <li>Version <strong>2.032</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Sandoll Communication</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/NanumMyeongjo.zip" download>Download Nanum Myeongjo (.zip)</a>
+        <ul class="files">
+          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">3 font files <span>9.3 MB</span></span></li>
+          <li><a href="https://fonts.google.com/specimen/Nanum+Myeongjo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has all 3 files and the <a href="MLFonts/NanumMyeongjo-OFL.txt">OFL license</a>. Nanum Myeongjo is by Sandoll Communication.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Nanum Myeongjo">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <p class="note">This font is large (9.3 MB), so it can take a moment to load.</p>
         <div class="panel">
@@ -192,28 +215,44 @@ body {
           <p style="margin:0">These are the official Nanum Myeongjo files, unchanged, hosted here under the Open Font License. Its license reserves the font's name, so a changed version would need a new name; these files are unchanged.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/NanumMyeongjo.zip" download>Download Nanum Myeongjo (.zip)</a>
-        <ul class="files">
-          <li><span style="display:flex;justify-content:space-between;padding:10px 2px">3 font files <span>9.3 MB</span></span></li>
-          <li><a href="https://fonts.google.com/specimen/Nanum+Myeongjo" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has all 3 files and the <a href="MLFonts/NanumMyeongjo-OFL.txt">OFL license</a>. Nanum Myeongjo is by Sandoll Communication.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/NanumMyeongjo-glyphs.json",
+ "chars": "21-7e,a1-a7,a9-ac,ae,b0-b3,b5-b7,b9-bf,c6,d0,d7-d8,de-df,e6,f0,f7-f8,fe,111,126-127,132-133,138,13f-142,14a-14b,152-153,166-167,2013-2014,2016,2018-2022,2025-2026,2030,2032-2036,2039-203c,2042,207a-207e,20a9,20ac,2113,2122,2126,2190-2199,21b0-21b4,21bc,21c0,21c4-21c5,21cd,21cf-21d4,21e0-21e3,21e6-21e9,2200,2202-2203,2206-2209,220b-220c,220f,2211,2213,221a,221d-2220,2222,2225-222c,222e,2234-2235,2237,223d,2243,2245,2248,2250-2253,225a,2260-2262,2264-2267,226e-2273,2276-2277,2279-227b,2280-2287,228a-228b,2295-2297,22a3-22a5,22bb-22bc,22ce-22cf,22da-22db,22ee,2306,2312,2314,2500-2503,250c-254b,2592,25a0-25a1,25a3-25a9,25b1-25b3,25b5-25b7,25b9,25bc-25bd,25bf-25c1,25c3,25c6-25cc,25ce-25d1,25e6,25ef,2605-2606,260e-260f,261c-261f,262f,2640,2642,2660-2661,2663-2665,2667-266a,266c-266d,266f,2716,271a,273d,2756,3001-3003,3008-3019,301e-3020,3036,3131-3163,3165-318e,3200-321c,3260-327b,327f,ac00-d7a3,ff01-ff5e,ffe0-ffe2,ffe5-ffe6",
  "allLabel": "All styles",
  "styles": [
   {

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Cascadia Mono File"; src: url("MLFonts/CascadiaMono-Variable.ttf") format("truetype"); font-weight: 200 700; font-style: normal; font-display: swap; }
@@ -25,18 +26,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Cascadia Mono</h1>
-    <p>Cascadia Mono is a sans-serif by Aaron Bell, Mohamad Dakak, Viktoriya Grabowska, Liron Lavi Turkenich. Variable weight from ExtraLight to Bold, with italics. It covers Arabic, Braille, Cyrillic, Greek, Hebrew, Latin, symbols and Vietnamese.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Cascadia Mono</span></nav>
+        <h1>Cascadia Mono</h1>
+        <p class="lede">Cascadia Mono is a sans-serif by Aaron Bell, Mohamad Dakak, Viktoriya Grabowska, Liron Lavi Turkenich. Variable weight from ExtraLight to Bold, with italics. It covers Arabic, Braille, Cyrillic, Greek, Hebrew, Latin, symbols and Vietnamese.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>200&ndash;700</strong></li>
       <li>With <strong>italic</strong></li>
@@ -44,18 +52,34 @@
       <li>Version <strong>2407.024</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Aaron Bell and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/CascadiaMono.zip" download>Download Cascadia Mono (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/CascadiaMono-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="MLFonts/CascadiaMono-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="https://fonts.google.com/specimen/Cascadia+Mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/CascadiaMono-OFL.txt">OFL license</a>. Cascadia Mono is by Aaron Bell, Mohamad Dakak, Viktoriya Grabowska, Liron Lavi Turkenich.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Cascadia Mono">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -203,29 +227,44 @@ body {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/CascadiaMono.zip" download>Download Cascadia Mono (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/CascadiaMono-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="MLFonts/CascadiaMono-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="https://fonts.google.com/specimen/Cascadia+Mono" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/CascadiaMono-OFL.txt">OFL license</a>. Cascadia Mono is by Aaron Bell, Mohamad Dakak, Viktoriya Grabowska, Liron Lavi Turkenich.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/CascadiaMono-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,186,189,18e-192,194,196,19a-19b,19d,1a0-1a1,1a9,1af-1b2,1b7,1cd-1ce,1dd,1e4-1e7,1ea-1eb,1f0,1fa-1ff,218-21b,21e-21f,232-233,237,23a-23b,23d-23e,245,251,254,256,259,25b,262-263,269-26c,272,283,28a-28c,292,294-295,29f,2a7,2b7-2b8,2bb-2bc,2c0,2c6-2c7,2c9,2d0,2d8-2dd,300-304,306-30c,312-313,315,31b,323,325-328,331-332,340-342,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4c0,4cf,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,5b7-5ba,5bc,5be,5c0-5c2,5c7,5d0-5ea,5f3-5f4,606-609,60b-60f,61b,61e-656,658,65a-65b,65f-6d5,6de,6e2,6e8,6ee-6ff,750-77f,8a0-8ac,8ae-8b4,8b6-8b8,8ba,8bc-8bd,e3f,1d00,1dbb,1dbf,1e24-1e25,1e30,1e32-1e37,1e3a-1e3b,1e48-1e49,1e50-1e53,1e5a-1e5b,1e62-1e63,1e6e,1e80-1e85,1e9e,1ea0-1ef9,2010-2011,2013-2015,2017-201e,2020-2022,2024,2026,2030,2032-2033,2039-203a,203c,203e,2044,2070,2074-2079,207f-2089,20a0-20a1,20a3-20a4,20a6-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bf,2105,2113,2116-2117,211e,2122,2126,212e,215b-215e,2190-2195,21a8,21b2,21e1,21e3,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2236,2248,2260-2265,2302,2310,2320-2321,23af,23ce,2400-2426,2500-25ff,2619,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,2713,2767,276c-2771,2800-28ff,2a2f,2b12-2b2f,2bc5-2bc8,2bca-2bcb,2c62,2c6d,fb01-fb02,fb2a-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4b,fbbc,fbc0,fc5b-fc5d,fc90,fcd9,fd3c-fd3f,fdf2,fffd,1fb00-1fb80,1fb82-1fb8b,1fb95-1fb97,1fb9a-1fb9b,1fbf0-1fbf9",
  "allLabel": "All styles",
  "styles": [
   {

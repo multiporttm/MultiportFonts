@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Couple OA Todo File"; src: url("MLFonts/CoupleOATodo-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -24,36 +25,58 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Couple OA Todo</h1>
-    <p>Couple OA Todo is a handwriting font by georgehuang000; AI-assisted glyph creation and font engineering. It comes in one style.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Couple OA Todo</span></nav>
+        <h1>Couple OA Todo</h1>
+        <p class="lede">Couple OA Todo is a handwriting font by georgehuang000; AI-assisted glyph creation and font engineering. It comes in one style.</p>
+        <ul class="facts">
       <li>1 style</li>
       <li>Weight <strong>400</strong></li>
       <li><strong data-char-count>740</strong> characters</li>
       <li>Version <strong>0.100</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>georgehuang000 and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/CoupleOATodo-Regular.ttf" download>Download Couple OA Todo (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/CoupleOATodo-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://github.com/georgehuang000/couple-oa-todo-font" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Couple OA Todo is by georgehuang000; AI-assisted glyph creation and font engineering, shared under the <a href="MLFonts/CoupleOATodo-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Couple OA Todo">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -167,28 +190,44 @@ body {
           <p style="margin:0">These are the official Couple OA Todo files, unchanged, hosted here under the Open Font License.  Hosted here from the official Couple OA Todo project files.</p>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/CoupleOATodo-Regular.ttf" download>Download Couple OA Todo (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/CoupleOATodo-OFL.txt">License <span>.txt</span></a></li>
-          <li><a href="https://github.com/georgehuang000/couple-oa-todo-font" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Couple OA Todo is by georgehuang000; AI-assisted glyph creation and font engineering, shared under the <a href="MLFonts/CoupleOATodo-OFL.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/CoupleOATodo-glyphs.json",
+ "chars": "21-7e,a5,b0,b7,d7,f7,2013-2014,2018-2019,201c-201d,2026,2212,2661,2665,3001-3002,3008-3011,3014-3015,4e00,4e07,4e09-4e0b,4e0d-4e0e,4e1a,4e1c,4e24,4e2a,4e2d,4e34,4e3a-4e3b,4e45,4e48-4e49,4e4b,4e50,4e5f-4e60,4e70,4e86,4e8b-4e8c,4e8e,4e91,4e94,4e9b,4ea4,4eba,4ec0,4eca,4ecd-4ece,4ed6,4ee4-4ee5,4eec,4ef6,4efd,4f18-4f1a,4f20,4f34,4f3d,4f46,4f4d,4f4f,4f53,4f5c,4f60,4f7f,4f8b,4f9d,4fa3,4fbf,4fdd,4fe1,4fee,5019,503c,505a,505c,5065,5077,50cf,5143,5145,5148-5149,5165,5168,516c-516d,5171,5173,5176-5177,517b,5185,518c-518d,5199,51ac,51b0,51b3,51c6,51cc,51e1,51fa,51fd,5206-5207,5212,521b,521d,5220,522b,5230,5236,523b,524d,529b,529e,52a0-52a1,52a8-52a9,5316-5317,5347-5348,534a,534f,5355,5361,5373,5385-5386,539f,53bb,53c2,53c8,53cb-53cc,53d1,53d6-53d8,53e0,53e3,53e5-53e6,53ea,53ef-53f0,53f2-53f3,53f7,5403,5408,540c-540e,5417,5427,542c,542f,5439,5440,544a,5468,547c,548c,54ea,5531,5546,5566,559c,56db,56de,56e0,56ed,56fe,5728,5730,573a,578b,57ce,586b,5883,5904,5907,590d,5916,591a,591c,591f,5927,5929-592a,5931,5934,597d,5982,59cb,5a31,5b50,5b57-5b58,5b66,5b87,5b89,5b8c,5b9a,5b9e,5ba0-5ba1,5bb6,5bb9,5bc4,5bf9,5bfc,5c01,5c04,5c06,5c0f,5c11,5c1a,5c31,5c55,5c5e,5c9b,5dde,5de5-5de6,5dee,5df1-5df2,5e02-5e03,5e0c,5e26,5e2e,5e38,5e73-5e74,5e76,5e78,5e94,5ea6-5ea7,5eb7,5efa,5f00,5f02,5f0f,5f20,5f2f,5f52-5f53,5f55,5f71,5f7c,5f80,5f85,5f88,5f8b,5f97,5fae,5fc3,5fc5-5fc6,5feb,5ff5,6062,606f,6084,60c5,60ca,60f3,610f,611f,613f,6162,6210-6211,6216,622a,6237,6240,624d,6253,6279,627e-627f,628a,6298,62a5,62cd,62d2,62e9,6301,6309,6362,636e,6392,63a5,63cf-63d0,641c,64a4,64cd,652f,6536,6539,653e,6545,6548,6563,6570,6574,6587,6599,65b0,65b9,65c5,65e0,65e5,65e7,65e9,65f6,660e,661f-6620,6625,6628,662f,6635,663e,6652,665a,6668,666e-666f,6674,6682,6696,66f4,6700,6708-6709,670b,670d,671b,671f,672a-672c,673a,6743,6750,675f,6761,6765,676d,6781,679a,67d4,67dc,67e5,6807,6837-6838,683c,6846,6848,6863,68c0,6a21,6a31,6b21-6b22,6b4c,6b62-6b65,6bb5,6bcf,6bd4,6c14,6c99,6c9f,6ca1,6cd5,6ce8,6d3b,6d41,6d6a,6d77,6d88,6dfb,6e05,6e29,6e38,6e56,6e7e,6ed1,6ee1,6f14,6f2b,706b,70b9,7167,7231,7247-7248,724c,7269,7279,72ec,732b,73af-73b0,73ed,7406,7410,745c,751f,7528,7531,7533,7535,753b,7554,7559,767b,767d,7684,76ee,76f4,76f8,770b,771f,77e5,77ed,7801,786e,788e,78b0,793a,793c,798f,79cd,79d2,79f0,79fb,7a0b,7a0d,7a3f,7a7a,7a97,7a9d,7acb,7ad9,7aef,7b2c,7b49,7b97,7ba1,7c7b,7cfb,7d20,7d22,7ea6-7ea7,7eaa,7ecf,7ed1,7ed3,7ed9,7edc-7edd,7edf,7ee7,7eed,7f16,7f51,7f6e,7f8e,7ffb,800c,804a,805a,80fd,81ea,81f3-81f4,8282,82b1,82e6,8349,83dc,85cf,884c,8865,88c5,897f,8981,89c1,89c8,89e3,8ba1-8ba2,8ba4,8ba8-8ba9,8bae,8bb0,8bba,8bbe,8bc1,8bc6,8bc9,8bd5,8bdd,8bf4,8bf7,8bfb,8bfe,8c03,8c22,8c46,8c61,8d25-8d26,8d28,8d2d,8d34,8d44,8d56,8d70,8d74,8d77,8d85,8ddf,8def,8df3,8eab,8f6c,8f6f,8f7d,8f91,8f93,8f9b,8fbe,8fc7,8fd0-8fd1,8fd4,8fd8-8fd9,8fdb-8fdc,8fde,8ff0,9001,9009,9014,901a,9020,9053,905b,9080,90a3,90e8,90fd,9192,91c7,91cc-91cd,91cf,949f,94b1,94fe,9500,9505,957f,95ea,95ed,95f0,95f4,9605,9633,9645,9650,9664,966a,968f,96c6,96ea,96f6,9700,975e,9760,9762,9875,9879-987a,987e-987f,9884,9898,989d,98ce,98df,9910,996d,9a8c,9ed8,ff01,ff08-ff09,ff0c,ff1a-ff1b,ff1f,ff3b,ff3d,ff5b,ff5d-ff5e,ffe5",
  "allLabel": "All styles",
  "styles": [
   {

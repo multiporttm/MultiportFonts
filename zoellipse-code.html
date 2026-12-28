@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Zoellipse Code File"; src: url("MLFonts/ZoellipseCode-Variable-Italic.ttf") format("truetype"); font-weight: 100 800; font-style: italic; font-display: swap; }
@@ -30,18 +31,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Zoellipse Code</h1>
-    <p>Zoellipse Code is a monospaced font by Charlie Champanhet; JetBrains Mono: Philipp Nurullin, Konstantin Bulenkov. Variable weight from Thin to ExtraBold, with italics.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Zoellipse Code</span></nav>
+        <h1>Zoellipse Code</h1>
+        <p class="lede">Zoellipse Code is a monospaced font by Charlie Champanhet; JetBrains Mono: Philipp Nurullin, Konstantin Bulenkov. Variable weight from Thin to ExtraBold, with italics.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>100&ndash;800</strong></li>
       <li>With <strong>italic</strong></li>
@@ -50,18 +58,34 @@
       <li>Version <strong>1.000</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>Charlie Champanhet and others</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/ZoellipseCode.zip" download>Download Zoellipse Code (.zip)</a>
+        <ul class="files">
+          <li><a href="MLFonts/ZoellipseCode-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
+          <li><a href="MLFonts/ZoellipseCode-Variable.ttf" download>Upright <span>.ttf</span></a></li>
+          <li><a href="https://github.com/chx2974/ZoellipseCode" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">The zip has both files and the <a href="MLFonts/ZoellipseCode-OFL.txt">OFL license</a>. Zoellipse Code is by Charlie Champanhet; JetBrains Mono: Philipp Nurullin, Konstantin Bulenkov.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Zoellipse Code">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -230,29 +254,44 @@ code, pre {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/ZoellipseCode.zip" download>Download Zoellipse Code (.zip)</a>
-        <ul class="files">
-          <li><a href="MLFonts/ZoellipseCode-Variable-Italic.ttf" download><i>Italic</i> <span>.ttf</span></a></li>
-          <li><a href="MLFonts/ZoellipseCode-Variable.ttf" download>Upright <span>.ttf</span></a></li>
-          <li><a href="https://github.com/chx2974/ZoellipseCode" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">The zip has both files and the <a href="MLFonts/ZoellipseCode-OFL.txt">OFL license</a>. Zoellipse Code is by Charlie Champanhet; JetBrains Mono: Philipp Nurullin, Konstantin Bulenkov.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/ZoellipseCode-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-17f,18f-190,192,19b,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1f4-1f5,1fc-1ff,218-21b,232-233,237,259,25b,2b9-2ba,2bc,2c6-2c7,2c9,2d8-2dd,2f3,2f7,300-304,306-30c,30f,312,31b,323,325-328,336-338,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d5-3d7,401-40c,40e-44f,451-45c,45e-45f,490-493,49a-49b,4a2-4a3,4ae-4b1,4b6-4b7,4ba-4bb,4d8-4d9,4dc-4df,4e4-4e9,4f4-4f5,aea,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2014,2016,2018-2022,2024,2026,2030,2032-2034,2039-203a,203c-203f,2044-2046,2070,2074-207a,207c,2080-2089,20ab-20ac,20ae,20b4,20bd,20bf,2102,210d,2113,2115-2116,2119-211a,211d,2122,2124,212e,2140,218a-218b,2190-2199,219d-219e,21a0,21a2-21a3,21a5-21a7,21a9-21aa,21ad,21be,21c9,21d0-21d4,21db,21de-21df,21e5,21e7-21e8,21ea,2200-220c,220e-2213,2215,2218-221a,221e,2223-2225,2227-222b,2234-2239,223c,223e,2243,2245,2247-2249,224b,224d,2254,2257,225f-2265,226a-2273,227a-227c,2282-2289,228e-2299,229b-22a5,22b4,22b8,22bb-22bd,22c2-22c4,22c6,22c8-22ca,22ce,22d0,22e2,22ee-22f1,2302-2305,2308-230b,2318,231c-231f,2324-2326,2328,232b,2336-237a,2389-238b,2395,239b-23ad,23ce,23fb-23fe,2400-2421,2423-2424,2500-25a1,25aa-25ab,25b2-25cc,25ce-25cf,25d4-25d5,25e6-25eb,25ef,25f6,266d,266f,2687,26a0-26a1,2713,2715,2717,2736,276e-2771,2794,279c-279e,27c5-27c6,27dc,27e6-27eb,27f5-27f7,2916,294a,2987-2988,2a00,2a05-2a06,2b58,fe62,ff5b,ff5d,fffd,1d538-1d539,1d53b-1d53e,1d540-1d544,1d546,1d54a-1d550,1d552-1d56b",
  "allLabel": "All styles",
  "styles": [
   {

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/font-page.css">
 <style>
   @font-face { font-family: "Monaspace Krypton File"; src: url("MLFonts/MonaspaceKrypton-Variable.ttf") format("truetype"); font-weight: 200 800; font-style: normal; font-display: swap; }
@@ -29,18 +30,25 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="index.html">Multiport Fonts</a>
-    <a class="back" href="index.html#fonts">&larr; All fonts</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>Monaspace Krypton</h1>
-    <p>Monaspace Krypton is the mechanical member of GitHub&#x27;s Monaspace superfamily of coding fonts. Variable weight from ExtraLight to ExtraBold, adjustable width and slant.</p>
-    <ul class="facts">
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Monaspace Krypton</span></nav>
+        <h1>Monaspace Krypton</h1>
+        <p class="lede">Monaspace Krypton is the mechanical member of GitHub&#x27;s Monaspace superfamily of coding fonts. Variable weight from ExtraLight to ExtraBold, adjustable width and slant.</p>
+        <ul class="facts">
       <li>Variable</li>
       <li>Weights <strong>200&ndash;800</strong></li>
       <li><strong>Monospaced</strong></li>
@@ -48,18 +56,33 @@
       <li>Version <strong>1.400</strong></li>
       <li>License <strong>OFL 1.1</strong></li>
       <li>By <strong>GitHub Next and Lettermatic</strong></li>
-    </ul>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/MonaspaceKrypton-Variable.ttf" download>Download Monaspace Krypton (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/MonaspaceKrypton-LICENSE.txt">License <span>.txt</span></a></li>
+          <li><a href="https://monaspace.githubnext.com" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Monaspace Krypton is by GitHub Next and Lettermatic, shared under the <a href="MLFonts/MonaspaceKrypton-LICENSE.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
   </section>
 
-  <div class="layout">
-    <div>
+  <div class="tabbar">
+    <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Monaspace Krypton">
         <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
         <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
         <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
         <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
       </div>
+    </div>
+  </div>
 
+  <div class="wrap content">
       <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
         <div class="panel">
           <h2>Type tester</h2>
@@ -217,28 +240,44 @@ code, pre {
           </table>
         </div>
       </section>
-    </div>
-
-    <aside class="side" aria-label="Download">
-      <div class="panel">
-        <a class="btn" href="MLFonts/MonaspaceKrypton-Variable.ttf" download>Download Monaspace Krypton (.ttf)</a>
-        <ul class="files">
-          <li><a href="MLFonts/MonaspaceKrypton-LICENSE.txt">License <span>.txt</span></a></li>
-          <li><a href="https://monaspace.githubnext.com" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
-        </ul>
-        <p class="small">Monaspace Krypton is by GitHub Next and Lettermatic, shared under the <a href="MLFonts/MonaspaceKrypton-LICENSE.txt">SIL Open Font License 1.1</a>.</p>
-      </div>
-    </aside>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">&copy; 2026 Multiport Group of Companies, US &middot; <a href="#" data-mp-open-consent>Cookie preferences</a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Mf</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
 </footer>
 
 <script type="application/json" id="font-config">
 {
- "glyphs": "MLFonts/MonaspaceKrypton-glyphs.json",
+ "chars": "21-7e,a1-ac,ae-148,14a-17e,188,18f,192,199,19b,19d,1a0-1a1,1a5,1ad,1af-1b0,1c0-1c3,1e6-1e7,1ea-1eb,1fc-1ff,218-21b,232-233,237,250-268,26a-276,278-27b,27d-27e,280-284,288-292,294-295,298-299,29b-2ad,2b0,2b2-2b3,2b7-2b8,2bc,2c6-2c8,2cc,2d0-2d1,2d8-2dd,2e1-2e3,300-304,306-30c,30f,31b-31c,323-328,32c,330,334,339,34a-34c,374-375,37e,384-38a,38c,38e-3a1,3a3-3d0,3d5,3d7,3f4-3f5,400-45f,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,e3f,1d2c,1d2e,1d30-1d31,1d33-1d3a,1d3c,1d3e-1d43,1d47-1d49,1d4d,1d4f-1d50,1d52,1d56-1d58,1d5b,1d62-1d65,1d6c-1d76,1d9c,1da0,1dbb,1e20-1e21,1e80-1e85,1e9e,1ea0-1ef9,2010,2012-2024,2026,2030,2032-2035,2039-203a,203c-2040,2044-204a,2070-2071,2074-208e,2090-209c,20a1,20a3-20a4,20a6-20a7,20a9-20ac,20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bd,20bf-20c0,2100-2106,2109,210d,2113,2115-2117,2119-211a,211d,2120-2122,2124,2126-2127,2129-212a,212e,2139,213b,2140-2144,214b,214d,2150-215f,2189,2190-2199,219c-21a7,21a9-21aa,21b0-21b5,21ba-21db,21e6-21e9,21f3,21f5,2200-2214,2217-221c,221e-2220,2223,2225,2227-222b,2234-223d,2241-224b,2250-2257,225f-226c,226e-2278,227a-227d,2280-228b,228d-22af,22b2-22b5,22b8,22bb-22ca,22cd-22d4,22d6-22e7,22ea-22ff,2308-230b,2310-2313,2317,2319,2322-2323,2329-232a,2332,2336-237a,237e,2384-2385,2389-238a,238d-2392,2394-2395,23ba-23bd,23cd,23e8-23ef,23f4-23fa,23fe,2407,244a,2460-247c,24ea-24f4,24ff-25ff,2605-2606,2609,2610-2612,2622,262e-2637,2639-2647,2669,266d-266f,2672,267b-267d,2680-2691,26a0-26a1,26aa-26ac,26b2-26b5,26b7,26b9-26bc,26cb,26d4,26db,26dd,26e2,26e4,26e7,26ec,2713-2718,2726-2727,2729-273a,2742,274f-2752,2756,275b-275e,276e-2771,2776-277f,27a4-27a7,27c0-27c4,27ce-27d4,27d8-27db,27e0-27eb,27f2-27f3,27f5-27f7,290a-290b,2934-2939,293b,293e-2941,294a-2951,2962-2970,2981-2984,2987-298a,2991-2992,2999,299c-299d,299f,29a2-29a5,29b0-29cb,29cd-29ce,29d1-29d7,29e0,29e2,29e6,29e8-29f3,2a00-2a09,2a1d-2a27,2a29-2a2e,2a30-2a31,2a33-2a35,2a38,2a3a,2a3c,2a3e-2a40,2a4c-2a56,2a59-2a67,2a6a-2a6c,2a6e,2a71-2a72,2a75-2a84,2a87-2a88,2a95-2a9e,2aa1-2aa3,2aaa-2aad,2aaf-2ab0,2abb-2abe,2ac5-2ac6,2acd-2ad6,2ad9-2adb,2ade-2ae0,2ae2-2aed,2af6,2af9-2afa,2afd,2aff-2b2f,2b50-2b58,2b60-2b65,2b82-2b83,2b95,2b9c-2b9f,2ba8-2baf,2bbd-2bc4,2bc6,2bc8,2bca-2bcf,2c7c-2c7d,2e18,a7f2-a7f4,ab53,fe61-fe62,fe64-fe66,ff5b,ff5d,107b2,1d538-1d539,1d53b-1d53e,1d540-1d544,1d546,1d54a-1d550,1d55c,1d7d9,1f10d,1f130-1f149,1f170-1f189,1f1ad,1f315,1f323,1f41b,1f512-1f513,1f550-1f567,1f610,1f676-1f678,1f6ad,1f6c6-1f6c8,1f784-1f787,1f789-1f78a,1f78c-1f78e,1f790-1f791,1f793-1f795,1f797-1f79b,1f79d-1f7a0,1f7c0-1f7cf,1f7d1-1f7d8,1f860-1f86f,1fbf0-1fbf9",
  "allLabel": "All weights",
  "styles": [
   {
