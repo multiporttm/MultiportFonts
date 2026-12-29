@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a Font · Multiport Fonts</title>
+<meta name="description" content="Start from any open-source font on Multiport Fonts, change its width, size, x-height, spacing and slant, and download your own version.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .mk-hero { padding: 48px 0 28px; }
+  .mk-hero h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); letter-spacing: -0.035em; line-height: 1.02; margin: 0 0 12px; }
+  .mk-hero p { margin: 0; color: var(--muted); font-size: 1.08rem; max-width: 62ch; }
+  .mk { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 24px; align-items: start; }
+  @media (max-width: 900px) { .mk { grid-template-columns: 1fr; } }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .controls { position: sticky; top: calc(var(--bar-h) + 16px); display: grid; gap: 18px; }
+  @media (max-width: 900px) { .controls { position: static; } }
+  .controls h2, .stage h2 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 10px; }
+  .field { display: grid; gap: 6px; }
+  .field label { font-size: 0.88rem; font-weight: 600; }
+  .field input[type="text"], .field input[type="search"] { width: 100%; font: inherit; padding: 10px 13px; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--bg); color: var(--ink); }
+  .slider { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; }
+  .slider label { font-size: 0.88rem; font-weight: 600; }
+  .slider output { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .slider input { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
+  .row-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .status { font-size: 0.86rem; color: var(--muted); min-height: 1.4em; margin: 0; }
+  .status.err { color: #c0392b; }
+  .stage { display: grid; gap: 18px; }
+  .stage textarea { width: 100%; font: inherit; padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--bg); color: var(--ink); resize: vertical; min-height: 48px; }
+  .stage .size { display: flex; gap: 10px; align-items: center; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .stage .size input { flex: 1; accent-color: var(--accent); }
+  .specimen { border-top: 1px solid var(--line); padding-top: 14px; }
+  .specimen .tag { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .specimen .out { margin: 6px 0 0; line-height: 1.15; overflow-wrap: anywhere; white-space: pre-wrap; min-height: 1.2em; }
+  .yours .tag { color: var(--accent); }
+  .note { font-size: 0.86rem; color: var(--muted); margin: 0; }
+  .hint { font-size: 0.8rem; color: var(--muted); margin: 0; }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+      <a href="make.html">Make a Font</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="mk-hero">
+    <h1>Make a Font</h1>
+    <p>Start from any open-source font on this site, reshape it with the sliders, and download your own version. Everything happens in your browser.</p>
+  </section>
+
+  <div class="mk">
+    <form class="panel controls" id="mkForm" onsubmit="return false">
+      <div class="field">
+        <h2>1. Start from</h2>
+        <label for="mkFont">Font</label>
+        <input id="mkFont" type="search" list="mkFonts" autocomplete="off" placeholder="Type a font name, e.g. Inter" value="">
+        <datalist id="mkFonts"></datalist>
+        <p class="status" id="mkStatus" aria-live="polite">Loading the font list&hellip;</p>
+      </div>
+      <div>
+        <h2>2. Reshape it</h2>
+        <div style="display:grid;gap:14px">
+          <div class="slider"><label for="sWidth">Width</label><output id="oWidth">100%</output><input id="sWidth" type="range" min="60" max="150" value="100"></div>
+          <div class="slider"><label for="sScale">Size in the em</label><output id="oScale">100%</output><input id="sScale" type="range" min="70" max="130" value="100"></div>
+          <div class="slider"><label for="sXh">x-height</label><output id="oXh">+0%</output><input id="sXh" type="range" min="-20" max="25" value="0"></div>
+          <div class="slider"><label for="sSpace">Letter spacing</label><output id="oSpace">0</output><input id="sSpace" type="range" min="-80" max="200" value="0"></div>
+          <div class="slider"><label for="sSlant">Slant</label><output id="oSlant">0&deg;</output><input id="sSlant" type="range" min="-15" max="20" value="0"></div>
+          <div class="slider"><label for="sBase">Baseline shift</label><output id="oBase">0</output><input id="sBase" type="range" min="-150" max="150" value="0"></div>
+        </div>
+        <div class="row-btns" style="margin-top:14px"><button class="btn ghost" type="button" id="mkReset">Reset sliders</button></div>
+      </div>
+      <div class="field">
+        <h2>3. Name it and download</h2>
+        <label for="mkName">Your font's name</label>
+        <input id="mkName" type="text" autocomplete="off" placeholder="e.g. My Sans">
+        <p class="hint">It needs a new name: most open-font licenses don't let a changed font keep the original's name.</p>
+        <button class="btn" type="button" id="mkDownload" disabled>Download .otf</button>
+      </div>
+      <p class="note">Your font keeps the original's copyright notice and license, which still apply to it. It's built from one style of the font, without kerning or other OpenType features.</p>
+    </form>
+
+    <section class="panel stage" aria-label="Preview">
+      <div>
+        <h2>Preview</h2>
+        <textarea id="mkText" rows="2" aria-label="Preview text">The quick brown fox jumps over the lazy dog</textarea>
+      </div>
+      <div class="size"><label for="mkSize">Size</label><input id="mkSize" type="range" min="16" max="160" value="72"><span id="mkSizeVal">72px</span></div>
+      <div class="specimen yours"><span class="tag">Yours</span><p class="out" id="outNew"></p></div>
+      <div class="specimen"><span class="tag" id="origTag">Original</span><p class="out" id="outOld"></p></div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="nimbra-sans.html">Nimbra Sans</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+          <li><a href="make.html">Make a Font</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="assets/opentype.min.js"></script>
+<script data-cfasync="false">
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var fonts = [], byName = {}, src = null, srcMeta = null, gen = 0, oldFace = null, newFace = null, timer;
+  var S = { Width: $("sWidth"), Scale: $("sScale"), Xh: $("sXh"), Space: $("sSpace"), Slant: $("sSlant"), Base: $("sBase") };
+  function status(msg, err) { $("mkStatus").textContent = msg; $("mkStatus").className = "status" + (err ? " err" : ""); }
+
+  fetch("assets/fonts.json").then(function (r) { return r.json(); }).then(function (list) {
+    fonts = list;
+    var dl = $("mkFonts"), frag = document.createDocumentFragment();
+    list.forEach(function (f) { byName[f.n.toLowerCase()] = f; var o = document.createElement("option"); o.value = f.n; frag.appendChild(o); });
+    dl.appendChild(frag);
+    var want = new URLSearchParams(location.search).get("font");
+    var start = (want && list.filter(function (f) { return f.s === want; })[0]) || byName["inter"] || list[0];
+    $("mkFont").value = start.n; pick(start);
+  }, function () { status("The font list couldn\u2019t be loaded. Try reloading the page.", true); });
+
+  $("mkFont").addEventListener("change", function () {
+    var f = byName[$("mkFont").value.trim().toLowerCase()];
+    if (f) pick(f); else status("Pick a font from the list.", true);
+  });
+
+  function pick(f) {
+    srcMeta = f; src = null; $("mkDownload").disabled = true;
+    status("Loading " + f.n + "\u2026");
+    var my = ++gen;
+    fetch(f.f).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (buf) {
+      if (my !== gen) return;
+      try { src = opentype.parse(buf); } catch (e) { status("This font\u2019s file can\u2019t be edited here (" + e.message + "). Try another font.", true); return; }
+      if (oldFace) document.fonts.delete(oldFace);
+      oldFace = new FontFace("MkOriginal", buf); oldFace.load().then(function (ff) { document.fonts.add(ff); $("outOld").style.fontFamily = "MkOriginal, sans-serif"; });
+      $("origTag").textContent = "Original: " + f.n;
+      if (!$("mkName").value || $("mkName").dataset.auto) { $("mkName").value = "My " + f.n; $("mkName").dataset.auto = "1"; }
+      status(f.n + ": " + src.glyphs.length.toLocaleString() + " glyphs. " + (f.v ? "Variable font: you\u2019ll edit its default style." : ""));
+      $("mkDownload").disabled = false;
+      schedule();
+    }).catch(function (e) { if (my === gen) status("Couldn\u2019t load " + f.n + ". Try another font.", true); });
+  }
+  $("mkName").addEventListener("input", function () { delete $("mkName").dataset.auto; });
+
+  function values() {
+    return { w: S.Width.value / 100, s: S.Scale.value / 100, xh: S.Xh.value / 100, sp: +S.Space.value, sl: Math.tan(S.Slant.value * Math.PI / 180), b: +S.Base.value };
+  }
+  function labels() {
+    $("oWidth").textContent = S.Width.value + "%"; $("oScale").textContent = S.Scale.value + "%";
+    $("oXh").textContent = (S.Xh.value > 0 ? "+" : "") + S.Xh.value + "%"; $("oSpace").textContent = S.Space.value;
+    $("oSlant").textContent = S.Slant.value + "\u00b0"; $("oBase").textContent = S.Base.value;
+  }
+
+  // Reshape one glyph's outline. x-height changes move lowercase letters' upper halves up or down smoothly.
+  function xHeightOf(f) {
+    var os2 = f.tables.os2; if (os2 && os2.sxHeight) return os2.sxHeight;
+    var x = f.charToGlyph("x"); var bb = x && x.getBoundingBox(); return bb && bb.y2 > 0 ? bb.y2 : f.unitsPerEm * 0.5;
+  }
+  function build(f, onlyChars, name) {
+    var v = values(), upem = f.unitsPerEm, xh = xHeightOf(f), half = xh * 0.5, dxh = xh * v.xh;
+    function ymap(y, lower) {
+      if (lower && dxh) y = y >= half ? y + dxh : (y > 0 ? y + dxh * y / half : y);
+      return y * v.s + v.b;
+    }
+    function pt(x, y, lower) { var ny = ymap(y, lower); return [x * v.w * v.s + ny * v.sl, ny]; }
+    var keep = null;
+    if (onlyChars) { keep = {}; Array.from(onlyChars).forEach(function (c) { keep[c.codePointAt(0)] = true; }); }
+    var glyphs = [];
+    for (var i = 0; i < f.glyphs.length; i++) {
+      var g = f.glyphs.get(i);
+      if (keep && i !== 0 && !(g.unicodes || []).some(function (u) { return keep[u]; })) continue;
+      var lower = (g.unicodes || []).some(function (u) { return /\p{Ll}/u.test(String.fromCodePoint(u)); });
+      var p = new opentype.Path();
+      (g.path.commands || []).forEach(function (c) {
+        var o = { type: c.type }, a;
+        if (c.x !== undefined) { a = pt(c.x, c.y, lower); o.x = a[0]; o.y = a[1]; }
+        if (c.x1 !== undefined) { a = pt(c.x1, c.y1, lower); o.x1 = a[0]; o.y1 = a[1]; }
+        if (c.x2 !== undefined) { a = pt(c.x2, c.y2, lower); o.x2 = a[0]; o.y2 = a[1]; }
+        p.commands.push(o);
+      });
+      var adv = Math.max(0, Math.round((g.advanceWidth || 0) * v.w * v.s + (g.advanceWidth ? v.sp : 0)));
+      glyphs.push(new opentype.Glyph({ name: g.name || ("glyph" + i), unicode: g.unicode, unicodes: g.unicodes, advanceWidth: adv, path: p }));
+    }
+    var n = f.names || {}, en = function (k) { return n[k] && (n[k].en || Object.values(n[k])[0]) || ""; };
+    var family = (name || "My Font").trim() || "My Font";
+    var nf = new opentype.Font({
+      familyName: family, styleName: "Regular", unitsPerEm: upem,
+      ascender: Math.round(f.ascender * v.s + v.b), descender: Math.round(f.descender * v.s + v.b), glyphs: glyphs,
+      designer: "Made with Make a Font on Multiport Fonts, from " + (en("fontFamily") || srcMeta.n),
+      copyright: (en("copyright") + " Modified with Make a Font (Multiport Fonts).").trim(),
+      license: en("license") || srcMeta.l || "", licenseURL: en("licenseURL") || "",
+      version: "1.000", description: "A modified version of " + (en("fontFamily") || srcMeta.n) + "."
+    });
+    return nf;
+  }
+
+  function render() {
+    labels();
+    var t = $("mkText").value || "Type something";
+    $("outNew").textContent = t; $("outOld").textContent = t;
+    if (!src) return;
+    var chars = t + "Hamburgefonstiv";
+    try {
+      var buf = build(src, chars, "MkPreview").toArrayBuffer();
+      var face = new FontFace("MkYours" + (++render.n), buf);
+      face.load().then(function (ff) {
+        document.fonts.add(ff); $("outNew").style.fontFamily = ff.family + ", sans-serif";
+        if (newFace) document.fonts.delete(newFace); newFace = ff;
+      }, function () { status("The preview couldn\u2019t be drawn with these settings.", true); });
+    } catch (e) { status("The preview couldn\u2019t be built: " + e.message, true); }
+  }
+  render.n = 0;
+  function schedule() { clearTimeout(timer); timer = setTimeout(render, 90); }
+  Object.keys(S).forEach(function (k) { S[k].addEventListener("input", schedule); });
+  $("mkText").addEventListener("input", schedule);
+  $("mkSize").addEventListener("input", function () {
+    $("mkSizeVal").textContent = $("mkSize").value + "px";
+    $("outNew").style.fontSize = $("outOld").style.fontSize = $("mkSize").value + "px";
+  });
+  $("outNew").style.fontSize = $("outOld").style.fontSize = "72px";
+  $("mkReset").addEventListener("click", function () {
+    S.Width.value = 100; S.Scale.value = 100; S.Xh.value = 0; S.Space.value = 0; S.Slant.value = 0; S.Base.value = 0; schedule();
+  });
+
+  $("mkDownload").addEventListener("click", function () {
+    if (!src) return;
+    var name = $("mkName").value.trim();
+    if (!name) { status("Give your font a name first.", true); $("mkName").focus(); return; }
+    if (srcMeta && name.toLowerCase() === srcMeta.n.toLowerCase()) { status("Pick a name that\u2019s different from the original\u2019s.", true); $("mkName").focus(); return; }
+    status("Building " + name + "\u2026");
+    setTimeout(function () {
+      try {
+        var buf = build(src, null, name).toArrayBuffer();
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([buf], { type: "font/otf" }));
+        a.download = name.replace(/[^A-Za-z0-9]+/g, "") + "-Regular.otf";
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+        status("Downloaded " + a.download + ".");
+      } catch (e) { status("Couldn\u2019t build the font: " + e.message, true); }
+    }, 30);
+  });
+  labels();
+})();
+</script>
+</body>
+</html>

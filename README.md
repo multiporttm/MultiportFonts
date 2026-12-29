@@ -45,3 +45,7 @@ cd MLFonts && zip -X LandUIMonoTerminal.zip LandUIMonoTerminal-*.ttf OFL.txt
 ## License
 
 LandUIPro and LandUI Mono Terminal are under the SIL Open Font License 1.1; see `MLFonts/OFL.txt`. The open-source fonts are under the same license, each with its own notice in `MLFonts/<Name>-OFL.txt`. Only add fonts whose license allows sharing them; commercial fonts like Arial, Helvetica, Proxima Nova and Times New Roman don't.
+
+## Make a Font
+
+`make.html` lets anyone start from a font on the site, change its width, size, x-height, spacing, slant and baseline, and download it as an .otf under a new name. It runs in the browser with [opentype.js](https://github.com/opentypejs/opentype.js) (MIT, `assets/opentype.min.js`) and reads the font list from `assets/fonts.json`. The download keeps the original copyright notice and license.
