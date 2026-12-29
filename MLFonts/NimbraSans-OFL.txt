@@ -1,4 +1,4 @@
-Copyright 2026 Multiport Group of Companies (Intelite Sans modifications)
+Copyright 2026 Multiport Group of Companies (Nimbra Sans modifications)
 Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
