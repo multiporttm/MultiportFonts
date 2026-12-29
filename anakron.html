@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANAKRON · Multiport Fonts</title>
+<meta name="description" content="ANAKRON: A monospaced font by its designers. Free download under the Open Font License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/font-page.css">
+<style>
+  @font-face { font-family: "ANAKRON File"; src: url("MLFonts/ANAKRON-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  :root { --font: "ANAKRON File", ui-monospace, monospace; --baseline: 117px; --title-weight: 700; }
+  .term { background: var(--term-bg); color: var(--term-ink); border-radius: 10px; padding: 16px 18px; margin: 0; font-size: 15px; line-height: 1.21; overflow-x: auto; white-space: pre; }
+  .term .g { color: #3ddc9f; font-weight: 700; }
+  .term .b { color: #6cb6ff; font-weight: 700; }
+  .term .y { color: #e5c07b; }
+  .term .r { color: #ff7b72; }
+  .term .c { color: #7f8f87; font-style: italic; }
+  .term .pl1 { background: #2a9d6f; color: #06130d; }
+  .term .pl1e { color: #2a9d6f; background: #24527a; }
+  .term .pl2 { background: #24527a; color: #e8efeb; }
+  .term .pl2e { color: #24527a; }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>ANAKRON</span></nav>
+        <h1>ANAKRON</h1>
+        <p class="lede">ANAKRON is a monospaced font by its designers. It comes in one style.</p>
+        <ul class="facts">
+      <li>1 style</li>
+      <li>Weight <strong>500</strong></li>
+      <li><strong>Monospaced</strong></li>
+      <li><strong data-char-count>1,945</strong> characters</li>
+      <li>Version <strong>1.0</strong></li>
+      <li>License <strong>OFL 1.1</strong></li>
+      <li>By <strong>its designers</strong></li>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/ANAKRON-Medium.ttf" download>Download ANAKRON (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/ANAKRON-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://github.com/molarmanful/ANAKRON" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">ANAKRON is by its designers, shared under the <a href="MLFonts/ANAKRON-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="tabbar">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="ANAKRON">
+        <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
+        <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
+        <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
+        <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap content">
+      <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <div class="panel">
+          <h2>Type tester</h2>
+          <div class="controls">
+            <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
+            <select id="testStyle" aria-label="Style"></select>
+          </div>
+          <div class="size-row">
+            <label for="testSize">Size</label>
+            <input id="testSize" type="range" min="10" max="120" value="40">
+            <span id="testSizeVal">40px</span>
+          </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
+          <div id="testerRows"></div>
+        </div>
+
+        <div class="panel">
+          <h2>In code</h2>
+<pre class="term face"><span class="c">// Il1| O0o: every character takes the same width</span>
+<span class="b">function</span> <span class="y">fit</span>(width: number, items: Item[]): Item[] {
+  <span class="b">const</span> out = items.<span class="y">filter</span>((i) =&gt; i.w &lt;= width &amp;&amp; i.id !== 0);
+  <span class="b">return</span> out.length &gt;= 1 ? out : [{ id: 0x1F, w: 10 }];
+}
+
+<span class="g">user@host</span>:<span class="b">~/src/app</span>$ ls -la
+-rw-r--r--  1 user staff  1204 Dec 26 10:12 package.json
+-rw-r--r--  1 user staff 14310 Dec 26 10:12 README.md</pre>
+        </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
+        <div class="panel">
+          <h2>Characters</h2>
+          <div class="glyph-tools">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
+            <span class="count" id="glyphCount" aria-live="polite"></span>
+          </div>
+          <div class="inspector" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
+            <dl>
+              <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
+              <dt>Code point</dt><dd id="inspCode">U+0041</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
+              <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
+              <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
+            </dl>
+          </div>
+          <p class="muted" style="font-size:0.88rem">The dashed line is the baseline.</p>
+          <div id="glyphBlocks"><p class="muted">Loading characters...</p></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
+        <div class="panel">
+          <h2>Install on your computer</h2>
+          <h3>macOS</h3>
+          <p>Double-click <code>ANAKRON-Medium.ttf</code> and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/ANAKRON-Medium.ttf</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
+          <h3>Windows</h3>
+          <p>Right-click <code>ANAKRON-Medium.ttf</code> and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <h3>Linux</h3>
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
+cp ANAKRON-Medium.ttf ~/.local/share/fonts/
+fc-cache -f</pre></div>
+        </div>
+
+        <div class="panel">
+          <h2>Use it in your terminal or editor</h2>
+          <p>Once it's installed, set the font family to <code>ANAKRON</code> in your terminal or editor's font settings, for example <code>"editor.fontFamily": "'ANAKRON', monospace"</code> in VS Code. Restart the app if it doesn't show up in the list.</p>
+        </div>
+
+        <div class="panel">
+          <h2>Use it on a website</h2>
+          <h3>With Fontsource (npm)</h3>
+          <div class="code-wrap"><pre class="code">npm install @fontsource/anakron</pre></div>
+          <div class="code-wrap"><pre class="code">import &quot;@fontsource/anakron&quot;;</pre></div>
+          <div class="code-wrap"><pre class="code">code, pre {
+  font-family: &quot;ANAKRON&quot;, monospace;
+}</pre></div>
+          <h3>Self-hosted</h3>
+          <p>Copy <code>ANAKRON-Medium.ttf</code> into your site, for example into a <code>/fonts</code> folder, and add:</p>
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;ANAKRON&quot;;
+  src: url(&quot;/fonts/ANAKRON-Medium.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+code, pre {
+  font-family: &quot;ANAKRON&quot;, monospace;
+}</pre></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+        <div class="panel">
+          <h2>About this font</h2>
+          <table>
+            <tr><th>Family</th><td>ANAKRON</td></tr>
+            <tr><th>Designer</th><td>its designers</td></tr>
+            <tr><th>Category</th><td>Monospace</td></tr>
+            <tr><th>Type</th><td>Static fonts: 1 file</td></tr>
+            <tr><th>Styles</th><td>Medium</td></tr>
+            <tr><th>Version</th><td>1.0</td></tr>
+            <tr><th>Characters</th><td><span data-char-count>1,945</span></td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 135 KB in all</td></tr>
+            <tr><th>License</th><td><a href="MLFonts/ANAKRON-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
+            <tr><th>Official page</th><td><a href="https://github.com/molarmanful/ANAKRON" target="_blank" rel="noopener">github.com/molarmanful/ANAKRON</a></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>About this copy</h2>
+          <p style="margin:0">These are the official ANAKRON files, unchanged, hosted here under the Open Font License.  Hosted here from Fontsource's build of ANAKRON, with its language subsets joined back into one file per style.</p>
+        </div>
+      </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="intelite-sans.html">Intelite Sans</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
+</footer>
+
+<script type="application/json" id="font-config">
+{
+ "chars": "21-7e,a1-ac,ae-24f,260,26b,27e,280,2c6-2c7,2c9,2d8-2dd,384-38a,38c,38e-3a1,3a3-3ce,3fc,400-45f,490-491,1db2,1dbf,1e02-1e04,1e0a-1e0c,1e1e-1e1f,1e22-1e24,1e36,1e40-1e42,1e44-1e46,1e56-1e5a,1e60-1e62,1e6a-1e6c,1e80-1e86,1e8a-1e8b,1ea0,1eca,1ecc,1ef2-1ef3,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,203e-203f,2044-2045,2070,207a-207c,207e-2089,208c,2099,20a3-20a4,20a7,20ac,20b3,2102,2105,2113,2116,2122,2126,212e,215b-215e,2190-21ac,21ae-21f3,21f5-21f8,21fd-21ff,2202,2205-2208,220a-220b,220d,220f-2220,2223,2225-2230,2234-2235,223e,2248,224d,2260-2265,2282-2283,2286-2287,228f-22a5,22b8,22bb,22c4-22c6,22c8,22d4-22d5,22ef,2302,2305,2308-2311,2315,2317-2319,231c-2321,2335-237a,2385,2389-238a,2395,23b8-23bd,2426,24b6-24e9,2500-25ff,2607,2639-263c,2640-2642,2660-2667,2669-266d,2680-2689,27c3-27c4,27dc,27e6-27e9,2800-28ff,2919-291a,2938,294a,29b7,29c5,29fb,2a2c,2b1a,2e2e,2e42,a71d,fb01-fb02,1d53d-1d53e,1d54a,1d54e-1d54f,1d557-1d558,1d564,1d568-1d569,1fb00-1fb92,1fb94-1fbca,1fbf0-1fbf9",
+ "allLabel": "All styles",
+ "styles": [
+  {
+   "name": "Medium",
+   "weight": 500,
+   "style": "normal"
+  }
+ ],
+ "axes": [],
+ "features": []
+}
+</script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
+</body>
+</html>

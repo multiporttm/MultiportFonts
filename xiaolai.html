@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaolai · Multiport Fonts</title>
+<meta name="description" content="Xiaolai: A handwriting font by its designers. Free download under the Open Font License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/font-page.css">
+<style>
+  @font-face { font-family: "Xiaolai File"; src: url("MLFonts/Xiaolai-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  :root { --font: "Xiaolai File", cursive; --baseline: 121px; --title-weight: 700; }
+  .ui-sample { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; font-family: var(--font); }
+  .ui-sample .tile { border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--bg); }
+  .ui-sample .k { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .ui-sample .v { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-feature-settings: "tnum" 1; }
+  .ui-sample .d { font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Xiaolai</span></nav>
+        <h1>Xiaolai</h1>
+        <p class="lede">Xiaolai is a handwriting font by its designers. It comes in one style.</p>
+        <ul class="facts">
+      <li>1 style</li>
+      <li>Weight <strong>400</strong></li>
+      <li><strong data-char-count>44,838</strong> characters</li>
+      <li>Version <strong>3.126</strong></li>
+      <li>License <strong>OFL 1.1</strong></li>
+      <li>By <strong>its designers</strong></li>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <a class="btn" href="MLFonts/Xiaolai-Regular.ttf" download>Download Xiaolai (.ttf)</a>
+        <ul class="files">
+          <li><a href="MLFonts/Xiaolai-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://github.com/lxgw/kose-font" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">Xiaolai is by its designers, shared under the <a href="MLFonts/Xiaolai-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="tabbar">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Xiaolai">
+        <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
+        <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
+        <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
+        <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap content">
+      <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <p class="note">This font is large (22.2 MB), so it can take a moment to load.</p>
+        <div class="panel">
+          <h2>Type tester</h2>
+          <div class="controls">
+            <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
+            <select id="testStyle" aria-label="Style"></select>
+          </div>
+          <div class="size-row">
+            <label for="testSize">Size</label>
+            <input id="testSize" type="range" min="10" max="120" value="40">
+            <span id="testSizeVal">40px</span>
+          </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
+          <div id="testerRows"></div>
+        </div>
+
+        <div class="panel">
+          <h2>On a card</h2>
+          <div class="face" style="font-size:2.6rem;line-height:1.25">Thank you for everything!</div>
+          <div class="face" style="font-size:1.6rem;line-height:1.4;margin-top:8px">See you soon, and don't forget the cake.</div>
+        </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
+        <div class="panel">
+          <h2>Characters</h2>
+          <div class="glyph-tools">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
+            <span class="count" id="glyphCount" aria-live="polite"></span>
+          </div>
+          <div class="inspector" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
+            <dl>
+              <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
+              <dt>Code point</dt><dd id="inspCode">U+0041</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
+              <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
+              <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
+            </dl>
+          </div>
+          <p class="muted" style="font-size:0.88rem">The dashed line is the baseline.</p>
+          <div id="glyphBlocks"><p class="muted">Loading characters...</p></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
+        <div class="panel">
+          <h2>Install on your computer</h2>
+          <h3>macOS</h3>
+          <p>Double-click <code>Xiaolai-Regular.ttf</code> and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/Xiaolai-Regular.ttf</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
+          <h3>Windows</h3>
+          <p>Right-click <code>Xiaolai-Regular.ttf</code> and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <h3>Linux</h3>
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
+cp Xiaolai-Regular.ttf ~/.local/share/fonts/
+fc-cache -f</pre></div>
+        </div>
+
+        <div class="panel">
+          <h2>Use it on a website</h2>
+          <h3>With Fontsource (npm)</h3>
+          <div class="code-wrap"><pre class="code">npm install @fontsource/xiaolai</pre></div>
+          <div class="code-wrap"><pre class="code">import &quot;@fontsource/xiaolai&quot;;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Xiaolai&quot;, cursive;
+}</pre></div>
+          <h3>Self-hosted</h3>
+          <p>Copy <code>Xiaolai-Regular.ttf</code> into your site, for example into a <code>/fonts</code> folder, and add:</p>
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;Xiaolai&quot;;
+  src: url(&quot;/fonts/Xiaolai-Regular.ttf&quot;) format(&quot;truetype&quot;);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: &quot;Xiaolai&quot;, cursive;
+}</pre></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+        <div class="panel">
+          <h2>About this font</h2>
+          <table>
+            <tr><th>Family</th><td>Xiaolai</td></tr>
+            <tr><th>Designer</th><td>its designers</td></tr>
+            <tr><th>Category</th><td>Handwriting</td></tr>
+            <tr><th>Type</th><td>Static fonts: 1 file</td></tr>
+            <tr><th>Styles</th><td>Regular</td></tr>
+            <tr><th>Version</th><td>3.126</td></tr>
+            <tr><th>Characters</th><td><span data-char-count>44,838</span></td></tr>
+            <tr><th>Format</th><td>TrueType (.ttf), 22.2 MB in all</td></tr>
+            <tr><th>License</th><td><a href="MLFonts/Xiaolai-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
+            <tr><th>Official page</th><td><a href="https://github.com/lxgw/kose-font" target="_blank" rel="noopener">github.com/lxgw/kose-font</a></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>About this copy</h2>
+          <p style="margin:0">These are the official Xiaolai files, unchanged, hosted here under the Open Font License.  Hosted here from Fontsource's build of Xiaolai, with its language subsets joined back into one file per style.</p>
+        </div>
+      </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="intelite-sans.html">Intelite Sans</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
+</footer>
+
+<script type="application/json" id="font-config">
+{
+ "chars": "21-7e,a1-ac,ae-304,306-30d,30f,311-312,31b,323-324,326-328,32e,331,335,358,35d,361,374-375,37a-37e,384-386,388-38a,38c,38e-3a1,3a3-3ce,3d0-513,51a-51d,1100-115e,1160-11ff,1e00-1e9b,1e9e,1ea0-1ef9,2010-2027,2030-203c,2042,2044,2047-2049,2051,2070,2074-207c,207f-208c,2090-2094,20a0-20b5,20b9-20ba,20bc-20bd,20dd-20de,2100-2138,213b,214d-214e,2153-2182,2184,2190-21ea,21f5,2200-22f1,2302-2303,2305-2307,2310,2312,2318,2320-2321,2329-232a,23b0-23b1,23be-23cc,23ce,23da-23db,2423,2460-25ef,2600-2613,2616-2617,261a-266f,2672-267d,26a0,26bd-26be,2701-2704,2706-2709,270c-2727,2729-274b,274d,274f-2752,2756,2758-275e,2761-2767,2776-2794,2798-27af,27b1-27be,2934-2935,29bf,29fa-29fb,2b05-2b07,2b1a,2e3a-2e3b,2e80-2e99,2e9b-2ef3,2f00-2fd5,2ff0-2fff,3001-3029,302f-303f,3041-3096,3099-30ff,3105-312f,3131-318e,3190-31ba,31c0-31e3,31ef-321e,3220-4dbf,4e00-9fff,a960-a97c,ac00-c34e,c350-d7a3,d7b0-d7c6,d7cb-d7fb,f900-fa6d,fb00-fb04,fe10-fe19,fe30-fe52,fe54-fe66,fe68-fe6b,ff01-ffbe,ffc2-ffc7,ffca-ffcf,ffd2-ffd7,ffda-ffdc,ffe0-ffe6,ffe8-ffee,fffc-fffd,2000b,20086-20087,20089-2008a,20092,200a2,200a4,200ca-200cd,200d1,2010c,2010e,20164,201a2,201d4,20213,20242,2028e,2029f,202c6,2032b,20350,20371,20381,203f9,2044a,20509,20546-20547,205d6,20628,20676,206a4,2070e,20731,2074f,20779,20807,2083a,20895,208b9,2097c,2099d,209da,20ad3,20b1d,20b9f,20c41,20c53,20c78,20c8e,20c96,20cbf,20ccf-20cd0,20cd5,20cfc,20d15,20d45,20d5d,20d71,20d7c,20d7f,20da7,20de1,20e01,20e0e-20e0f,20e64,20e6d,20e76-20e77,20e95-20e96,20e98,20e9d,20ea2,20ed7-20ed8,20ef9-20efa,20f2d-20f2e,20f4c,20f5f,20f90,20f96,20fb4,20fbc,20fea,21014,2105c,2106f,21075-21076,2107b,210bf,210c1,210c9,210f6,21145,211d9,21201,2123d,21255,21274,2127b,212d7,212e4,212fd,2131b,21334,21336,21344,2134c,21377,2139a,213c4,213cb,21413,2144d,2146d-2146e,21484,215d7,21647,216a6,216b4,216df,216f0,21706,21742,21757,217d3,217da,2180d,218bd,2197c,219c3,21a4b,21bc1-21bc2,21c2a,21c56,21ca2,21cde,21d2d,21d45,21d62,21d78,21d92,21d9c,21da1,21da6,21db7,21de0,21deb,21e03,21e33-21e34,21e8e,21f1e,21f57,21f76,21fe8,21ffa,22016,22049,220c7,2217b,22218,2231e,223ad,22489,224dc,22650,226f3,227b5,2285b,22871,228ab,2298f,22a8f,22ab1,22ab8,22acf,22ad5,22aec,22b43,22b46,22b4f-22b50,22ba6,22bca,22c1d,22c24,22c49,22c4b,22c51,22c55,22c62,22cc2,22d08,22d4c,22d67,22de1,22eb3,22f7e,23074,231b6,231c3-231c4,231f5,23236,232c9,23350,23372,233b4,233d0,233d2-233d3,233d5,233da,233df,233e2,233e4,2343f,2344a-2344b,23451,23465,234e4,2355a,23594,235c4,235cb,23617,23638-2363a,23647,236ba,2370c,2371c,2373f,23763-23764,237e7,237ff,23824,2383d,23a3c,23a95,23a98,23b02,23b20,23b36,23b72,23c5d,23c7c,23c7f,23c97-23c98,23cb7,23cfe,23d00,23d0e,23d13,23d40,23d66,23dd3,23df9-23dfa,23e23-23e24,23f7e,24096,24103,241a2,241ac,241b5,241c6,241fe,24319,243bc,243f8,244d3,24605,24629,246a5,2477d,247a4,247b6,247ef,247f1,24896,248e9,249db,249df,24a01,24a4d,24a7d,24a8c,24ac9,24b56,24b62,24b6f,24be5,24c09,24c16,24c1a,24c59,24d14,24db8,24dea,24e0e,24e37,24e6a,24e8b,24ea7,24eaa,24eca,2504a,25050,25055,25062,25122,25128,2512b,25148,2517b,2517e,251a7,251a9,251cd,251e2,251e5,2521e,2524c,25273,25349,2542e,2548e,254d9,2550e,25532,2554d,25562,25584,255a7-255a8,255fd,2560c,25771,257a9,257b4,2592e,25977,259c4,259d1,259d4,25ad7,25ae3-25ae4,25af1,25b1e,25b20,25b2f,25b9c,25bb2,25bbe,25be8,25c14,25c4b,25c64,25d0a,25da1,25dd1,25e2e,25e49,25e56,25e62,25e65,25ec2,25ed7-25ed8,25ee8,25ef5,25f23,25f5c,25fd4,25fdd,25fe0,25ffb,2600c,26017,26060,260ed,26216,26220-26221,26258,2626b,26270,26286,2630a,2634b-2634c,26393,263f4,26402,2648d,26553,265d2,26676,2667e,266b0,266e8,2671d,2677c,267a6,267cc,2683f,2688a,268dd,268ea,26900,26951,2696f,269dd,269f2,269fa,26a1e,26a29,26a2d,26a58,26a8c,26ab7,26abd,26aff,26b4c,26b5c,26c0f,26c21,26c29,26c73,26cdd,26d9f,26e40,26e65,26ed8,26f94,26ff6-26ff8,270f4,270fd,2710d,27139,27285,273a5,273da-273db,273fe,27410,27449,274bd,27607,27614-27615,27631,27684,27693,2770e,27723,27741,27752,277c4,277f0,278b2,27985,279a7,27a3e-27a3f,27a84,27af4,27baa,27bb3,27bbe,27bc7,27cb8,27d2a,27da0,27e10,27fb7,27fc1,27ff9,2808a,280bb,280c5,280e9,280f0,2815d,28207,28277,28282,282e2,282f3,283cd,28408,2840c,28455,28468,284c8,284dc,2856b,28595,285c8-285c9,28678,28695,28697,286d7,286fa,287aa,287e0,28946,28948-28949,2896b,28987-28988,289a1,289ba-289bb,289c0,28a0f,28a1e,28a29,28a43,28a71,28a99,28acd,28add,28ae4,28b46,28b49,28b4e,28bc1,28bef,28c3e,28c47,28c4d-28c4f,28c51,28c53-28c54,28cca,28ccd,28cd2,28d10,28d71,28d99,28dfb,28e0f,28e1f,28e36,28e89,28e93,28e99,28ee7,28eeb,28ef6,28f32,28ff8,2925c,292a0,292b1,2945d,29490,294ba,294e5,295cf,2967f,2969f,296a8,296c3,296f0,29719,29750-29751,297b0,2980c-2980d,29810,298c6,29a02,29a72,29b9c,29c18,29d98,29ddb,29e15,29e3d,29e49,29e8a,29ec4,29edb,29ee9,29ef8,29f7c,29f7e,29f83,29f87,29f8c,29fce,29fd7,2a00b,2a01a,2a02f,2a04f,2a082,2a0f9,2a190,2a248,2a38a,2a38c,2a437,2a5f1,2a602,2a61a,2a6b2,2a736,2a79d,2a7dd,2a833,2a838,2a83d,2a8ae,2a8dd,2a8fb,2a917,2a970,2aa07,2aa0a,2aa17,2aa30,2aa36,2aa58,2ab62,2ab8b,2ac77,2ac94,2adfd,2aed0,2af47,2af94,2afa2,2afa6,2afd6,2b088,2b0d1,2b11b,2b11f,2b124-2b125,2b127-2b128,2b12b,2b137-2b138,2b1ed,2b230,2b241,2b2bb,2b2cc,2b300,2b328,2b35f,2b362-2b363,2b36f,2b372,2b37b,2b37d,2b3ab,2b404,2b410-2b411,2b413,2b416,2b418,2b461,2b4e7,2b4e9,2b4ef,2b4f6,2b4f9,2b507,2b50d-2b50e,2b536,2b583,2b592,2b594,2b598,2b5ae-2b5af,2b5b3,2b5b9,2b5e0,2b5e6-2b5e7,2b5e9,2b5eb,2b5ee,2b5f0,2b5f4,2b61c-2b61d,2b624-2b628,2b62a,2b62c-2b62d,2b688-2b689,2b692,2b694-2b696,2b6a5,2b6ad,2b6da,2b6de,2b6e3,2b6e9,2b6ed,2b6f3,2b6f6,2b6f8,2b728,2b72c,2b737,2b739,2b77a,2b7a9,2b7c5,2b7e6,2b7f7,2b7f9,2b7fc,2b806,2b80a,2b81c,2b892,2b8b8,2b8ca,2b9ef,2ba5b,2ba81,2ba98,2bac7,2bae6,2bafe,2bb5f,2bb62,2bb6a,2bb7c,2bb83,2bb85,2bc02,2bc1b,2bc21,2bc30,2bca6,2bd58,2bd77,2bd7c,2bd87,2bdf7,2be29,2bf1d,2c029-2c02a,2c081,2c0a9,2c0c0,2c0ca,2c0d8,2c129,2c1ae,2c1d5,2c1d8-2c1d9,2c1de,2c1f9,2c27c,2c288,2c2a4,2c2b6,2c317,2c35b,2c361,2c364,2c386,2c457,2c488,2c494,2c497,2c542,2c58b,2c591,2c59e,2c613,2c618,2c61c-2c61d,2c621-2c622,2c629,2c62b-2c62d,2c62f,2c635,2c642,2c646,2c64a-2c64b,2c72c,2c72f,2c79f,2c7c1,2c7fd,2c805,2c88a,2c8c0,2c8d9,2c8de,2c8e1,2c8f3,2c907,2c90a,2c91d,2c930,2c9c0,2ca02,2ca0e,2ca7d,2ca8d,2caa9,2cb29,2cb2b,2cb2d-2cb2e,2cb31-2cb32,2cb38-2cb3b,2cb3f,2cb41,2cb4a,2cb4e,2cb5a-2cb5b,2cb63-2cb64,2cb69,2cb6c,2cb6f,2cb72-2cb74,2cb76,2cb78,2cb7c,2cba4,2cbb1,2cbb4,2cbbf-2cbc0,2cbce,2cc56,2cc5f,2cc66,2ccb1,2ccbd,2ccc7,2ccf5-2ccf6,2ccfd,2ccff,2cd02-2cd03,2cd0a,2cd10,2cd8b,2cd8d,2cd8f-2cd90,2cd9f-2cda0,2cda7-2cda8,2cdad-2cdae,2cdd5,2ce05,2ce08,2ce18,2ce1a,2ce23,2ce26,2ce29-2ce2a,2ce31,2ce7c,2ce88,2ce93,2d11b,2d382,2d544,2d546,2d613,2d6a6,2d8c7,2d8e7,2d930,2da86,2dc4a,2dd0a,2de5c,2e014,2e18f,2e261-2e262,2e264,2e267-2e268,2e26a-2e26c,2e26f,2e41a,2e428,2e502,2e505,2e50a,2e581,2e5b1,2e64a-2e64b,2e774-2e775,2e778-2e77a,2e81e,2e8f2-2e8f7,2e932,2e9f4-2e9f5,2ea3b,2ea5b,2ea5d-2ea5e,2eaa5,2eac2,2eb1c-2eb24,2eb65-2eb66,2eb68,2eb6a,2eb70,2eb87,2ebd9,2ec63,2ec7b,2ed3f,2edf5,2ee5d,2f818,2f877,2f8dc,2f8ed,300f7,301e3,302c0,30300,30302,30787,307d8,30858,30915,309c9,30abf,30bfc,30c28,30c71-30c72,30d5d-30d5e,30d67,30d74,30d7c,30d8a,30de0,30de5,30edd-30ede,30f57,30f5a,30f74,30f7d,30fa0,30fab,31090,310a8-310a9,310b1,310ea,310f1,310fa,31148,3114b,3115b,311e3,311f1,31254,31275,31283,31288,3132e,313bc,313ff,3158e,31592,31ac9,31b92,31b9c,31d1f,31d31,31e07,31e4d,32003,3208e,32217,322e4,3235b,3236d,3237f",
+ "allLabel": "All styles",
+ "styles": [
+  {
+   "name": "Regular",
+   "weight": 400,
+   "style": "normal"
+  }
+ ],
+ "axes": [],
+ "features": []
+}
+</script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
+</body>
+</html>

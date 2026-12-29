@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heuristica · Multiport Fonts</title>
+<meta name="description" content="Heuristica: A serif font by its designers. Free download under the Open Font License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/font-page.css">
+<style>
+  @font-face { font-family: "Heuristica File"; src: url("MLFonts/Heuristica-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Heuristica File"; src: url("MLFonts/Heuristica-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Heuristica File"; src: url("MLFonts/Heuristica-Italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Heuristica File"; src: url("MLFonts/Heuristica-BoldItalic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+  :root { --font: "Heuristica File", serif; --baseline: 108px; --title-weight: 700; }
+  .ui-sample { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; font-family: var(--font); }
+  .ui-sample .tile { border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--bg); }
+  .ui-sample .k { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .ui-sample .v { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-feature-settings: "tnum" 1; }
+  .ui-sample .d { font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+</style>
+<script src="https://multiportllc.com/consent.js" defer
+  data-analytics-src="https://analytics.multiportllc.com/script.js"
+  data-analytics-website-id="5d0231ee-34f7-4fc4-ae29-64e6374e6a4a"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#browse">Browse</a>
+      <a href="index.html#landui" class="hide-sm">LandUI</a>
+      <a href="index.html#compare">Compare</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="fhero">
+    <div class="wrap fhero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#browse">All fonts</a><span aria-hidden="true">/</span><span>Heuristica</span></nav>
+        <h1>Heuristica</h1>
+        <p class="lede">Heuristica is a serif font by its designers. 2 weights from Regular to Bold, with italics.</p>
+        <ul class="facts">
+      <li>4 styles</li>
+      <li>Weights <strong>400&ndash;700</strong></li>
+      <li>With <strong>italic</strong></li>
+      <li><strong data-char-count>1,140</strong> characters</li>
+      <li>Version <strong>1.0</strong></li>
+      <li>License <strong>OFL 1.1</strong></li>
+      <li>By <strong>its designers</strong></li>
+        </ul>
+      </div>
+      <aside class="side" aria-label="Download">
+        <div class="panel">
+        <ul class="files">
+          <li><a href="MLFonts/Heuristica-Regular.otf" download>Regular <span>.otf</span></a></li>
+          <li><a href="MLFonts/Heuristica-Bold.otf" download>Bold <span>.otf</span></a></li>
+          <li><a href="MLFonts/Heuristica-Italic.otf" download>Italic <span>.otf</span></a></li>
+          <li><a href="MLFonts/Heuristica-BoldItalic.otf" download>Bold Italic <span>.otf</span></a></li>
+          <li><a href="MLFonts/Heuristica-OFL.txt">License <span>.txt</span></a></li>
+          <li><a href="https://ctan.org/pkg/heuristica" target="_blank" rel="noopener">Official page <span>&#8599;</span></a></li>
+        </ul>
+        <p class="small">All together the files are too big to zip here, so download the ones you want. Heuristica is by its designers, shared under the <a href="MLFonts/Heuristica-OFL.txt">SIL Open Font License 1.1</a>.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="tabbar">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Heuristica">
+        <button role="tab" id="tab-preview" aria-controls="preview" aria-selected="true">Preview</button>
+        <button role="tab" id="tab-glyphs" aria-controls="glyphs" aria-selected="false" tabindex="-1">Characters</button>
+        <button role="tab" id="tab-install" aria-controls="install" aria-selected="false" tabindex="-1">Install</button>
+        <button role="tab" id="tab-details" aria-controls="details" aria-selected="false" tabindex="-1">Details</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap content">
+      <section role="tabpanel" id="preview" aria-labelledby="tab-preview">
+        <div class="panel">
+          <h2>Type tester</h2>
+          <div class="controls">
+            <input id="testText" type="text" autocomplete="off" aria-label="Text to preview" value="The quick brown fox jumps over the lazy dog 0123456789">
+            <select id="testStyle" aria-label="Style"></select>
+          </div>
+          <div class="size-row">
+            <label for="testSize">Size</label>
+            <input id="testSize" type="range" min="10" max="120" value="40">
+            <span id="testSizeVal">40px</span>
+          </div>
+          <div id="testAxes"></div>
+          <div id="testFeatures"></div>
+          <div id="testerRows"></div>
+        </div>
+
+        <div class="panel">
+          <h2>In a story</h2>
+          <div class="paragraph face">
+            <h3 style="font-weight:700;font-size:2rem;line-height:1.15;margin:0 0 12px">The quiet art of setting type</h3>
+            <p style="margin:0 0 12px">Good type disappears. The reader never notices the shapes of the letters, only the ideas they carry, line after line and page after page.</p>
+            <p style="margin:0">A serif's small strokes guide the eye along each line, which is why serifs have filled books and newspapers for five hundred years.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Sizes</h2>
+          <div class="waterfall" id="waterfall"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="glyphs" aria-labelledby="tab-glyphs" hidden>
+        <div class="panel">
+          <h2>Characters</h2>
+          <div class="glyph-tools">
+            <input id="glyphSearch" type="search" autocomplete="off" placeholder="Search by name, character or code (e.g. arrow, ß, U+0041)" aria-label="Search characters">
+            <span class="count" id="glyphCount" aria-live="polite"></span>
+          </div>
+          <div class="inspector" id="inspector">
+            <div class="cell" aria-hidden="true"><span id="inspGlyph">A</span></div>
+            <dl>
+              <dt>Character</dt><dd id="inspName">LATIN CAPITAL LETTER A</dd>
+              <dt>Code point</dt><dd id="inspCode">U+0041</dd>
+              <dt>HTML</dt><dd id="inspHtml">&amp;#x0041;</dd>
+              <dt>Block</dt><dd id="inspBlock">Basic Latin</dd>
+              <dt></dt><dd><button class="copy" id="inspCopy" type="button">Copy character</button></dd>
+            </dl>
+          </div>
+          <p class="muted" style="font-size:0.88rem">The dashed line is the baseline.</p>
+          <div id="glyphBlocks"><p class="muted">Loading characters...</p></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="install" aria-labelledby="tab-install" hidden>
+        <div class="panel">
+          <h2>Install on your computer</h2>
+          <h3>macOS</h3>
+          <p>Double-click the 4 <code>.otf</code> files (select them all first) and click <strong>Install</strong> in Font Book.</p>
+          <p><strong>Doesn't show up in Font Book or your apps?</strong> macOS can hold back fonts that were downloaded in a browser. Open Terminal and run these two commands, then log out and back in:</p>
+          <div class="code-wrap"><pre class="code">xattr -d com.apple.quarantine ~/Library/Fonts/Heuristica-*.otf</pre></div>
+          <div class="code-wrap"><pre class="code">atsutil databases -removeUser</pre></div>
+          <p style="margin-top:12px">If you installed the same file twice, delete the extra copy (named like <code>&hellip;(1).ttf</code>) from <code>~/Library/Fonts</code> too.</p>
+          <h3>Windows</h3>
+          <p>Right-click the 4 <code>.otf</code> files (select them all first) and choose <strong>Install</strong> (or <strong>Install for all users</strong>).</p>
+          <h3>Linux</h3>
+          <div class="code-wrap"><pre class="code">mkdir -p ~/.local/share/fonts
+cp Heuristica-*.otf ~/.local/share/fonts/
+fc-cache -f</pre></div>
+        </div>
+
+        <div class="panel">
+          <h2>Use it on a website</h2>
+          <h3>With Fontsource (npm)</h3>
+          <div class="code-wrap"><pre class="code">npm install @fontsource/heuristica</pre></div>
+          <div class="code-wrap"><pre class="code">import &quot;@fontsource/heuristica&quot;;</pre></div>
+          <div class="code-wrap"><pre class="code">body {
+  font-family: &quot;Heuristica&quot;, serif;
+}</pre></div>
+          <h3>Self-hosted</h3>
+          <p>Copy the 4 <code>.otf</code> files into your site, for example into a <code>/fonts</code> folder, and add:</p>
+          <div class="code-wrap"><pre class="code">@font-face {
+  font-family: &quot;Heuristica&quot;;
+  src: url(&quot;/fonts/Heuristica-Regular.otf&quot;) format(&quot;opentype&quot;);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Heuristica&quot;;
+  src: url(&quot;/fonts/Heuristica-Bold.otf&quot;) format(&quot;opentype&quot;);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Heuristica&quot;;
+  src: url(&quot;/fonts/Heuristica-Italic.otf&quot;) format(&quot;opentype&quot;);
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Heuristica&quot;;
+  src: url(&quot;/fonts/Heuristica-BoldItalic.otf&quot;) format(&quot;opentype&quot;);
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  font-family: &quot;Heuristica&quot;, serif;
+}</pre></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+        <div class="panel">
+          <h2>About this font</h2>
+          <table>
+            <tr><th>Family</th><td>Heuristica</td></tr>
+            <tr><th>Designer</th><td>its designers</td></tr>
+            <tr><th>Category</th><td>Serif</td></tr>
+            <tr><th>Type</th><td>Static fonts: 4 files</td></tr>
+            <tr><th>Styles</th><td>Regular, Bold, Italic, Bold Italic</td></tr>
+            <tr><th>Version</th><td>1.0</td></tr>
+            <tr><th>Characters</th><td><span data-char-count>1,140</span></td></tr>
+            <tr><th>Format</th><td>OpenType (.otf), 847 KB in all</td></tr>
+            <tr><th>License</th><td><a href="MLFonts/Heuristica-OFL.txt">SIL Open Font License 1.1</a>: free to use, modify and share, including in commercial work. You can't sell the font files by themselves.</td></tr>
+            <tr><th>Official page</th><td><a href="https://ctan.org/pkg/heuristica" target="_blank" rel="noopener">ctan.org/pkg/heuristica</a></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>About this copy</h2>
+          <p style="margin:0">These are the official Heuristica files, unchanged, hosted here under the Open Font License.  Hosted here from Fontsource's build of Heuristica, with its language subsets joined back into one file per style.</p>
+        </div>
+        <div class="panel">
+          <h2>OpenType features</h2>
+          <p>Turn these on in the type tester under <strong>OpenType features</strong>, or in CSS with <code>font-feature-settings</code>.</p>
+          <table>
+            <tr><th><code>lnum</code></th><td>Lining numbers</td></tr>
+            <tr><th><code>onum</code></th><td>Oldstyle numbers</td></tr>
+          </table>
+        </div>
+      </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">Aa</span>Multiport Fonts</a>
+        <p>Multiport&rsquo;s LandUI fonts, plus thousands of open-source fonts by other designers, each hosted under its own license.</p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="index.html#browse">All fonts</a></li>
+          <li><a href="index.html?cat=SANS_SERIF#browse">Sans-serif</a></li>
+          <li><a href="index.html?cat=SERIF#browse">Serif</a></li>
+          <li><a href="index.html?cat=MONOSPACE#browse">Monospace</a></li>
+          <li><a href="index.html?cat=DISPLAY#browse">Display</a></li>
+          <li><a href="index.html?cat=HANDWRITING#browse">Handwriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Multiport</h2>
+        <ul>
+          <li><a href="landui-pro.html">LandUIPro</a></li>
+          <li><a href="landui-hr.html">LandUIHr</a></li>
+          <li><a href="landui-mono-terminal.html">LandUI Mono Terminal</a></li>
+          <li><a href="intelite-sans.html">Intelite Sans</a></li>
+          <li><a href="index.html#compare">Compare fonts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Multiport Group of Companies, US</span><a href="#" data-mp-open-consent>Cookie preferences</a></div>
+  </div>
+</footer>
+
+<script type="application/json" id="font-config">
+{
+ "chars": "21-7e,a1-ac,ae-121,124-12d,130-131,134-135,139-13a,13d-13e,141-148,14a-155,158-165,168-171,174-17f,186,189,18e-192,194,196-197,19c,19f-1a1,1a7-1a9,1af-1b0,1b2,1b7,1cd-1d4,1dd,1e2-1e3,1e6-1e9,1ee-1f0,1f4-1f5,1f8-1f9,1fc-21b,21e-21f,226-227,22e-22f,232-233,237,241,244-245,250-2ba,2be-2bf,2c6-2c8,2ca-2cc,2ce-2e9,2ee,300-30c,30f,311,315-31a,31c-320,323-332,334,338-33b,33d,346,35c-35d,361,3b2-3b3,3b8,3bb,3c7,400-45f,462-463,46a-46b,472-475,490-497,49a-49b,49e-49f,4a2-4a5,4a8-4b7,4ba-4c4,4c7-4c8,4cf-4f9,512-513,524-525,1d43-1d4b,1d4d,1d4f-1d53,1d56-1d58,1d5a-1d5b,1d5d-1d5e,1d61,1d78,1d7c,1d9b-1da6,1da8-1da9,1dab-1db4,1db6-1db7,1db9-1dbe,1e00-1e1b,1e1e-1e27,1e2a-1e2d,1e30-1e63,1e68-1e77,1e7c-1e99,1e9b,1ea0-1ef9,2010-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,207f-2089,20ac,20bd,2116,211f,2122-2123,2150-215f,2212,2c6e,2c71,a788-a78a,a78d,fb00-fb04",
+ "allLabel": "All styles",
+ "styles": [
+  {
+   "name": "Regular",
+   "weight": 400,
+   "style": "normal"
+  },
+  {
+   "name": "Bold",
+   "weight": 700,
+   "style": "normal"
+  },
+  {
+   "name": "Italic",
+   "weight": 400,
+   "style": "italic"
+  },
+  {
+   "name": "Bold Italic",
+   "weight": 700,
+   "style": "italic"
+  }
+ ],
+ "axes": [],
+ "features": [
+  [
+   "lnum",
+   "Lining numbers"
+  ],
+  [
+   "onum",
+   "Oldstyle numbers"
+  ]
+ ]
+}
+</script>
+<script data-cfasync="false" src="assets/font-page.js"></script>
+</body>
+</html>
