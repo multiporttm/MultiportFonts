@@ -1,0 +1,8 @@
+/* Fleur De Leah from Multiport Fonts (https://fontfiles.multiportllc.com/fleur-de-leah.html). See that page for its license. */
+@font-face {
+  font-family: "Fleur De Leah";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FleurDeLeah-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

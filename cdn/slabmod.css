@@ -1,0 +1,8 @@
+/* SlabMod from Multiport Fonts (https://fontfiles.multiportllc.com/slabmod.html). See that page for its license. */
+@font-face {
+  font-family: "SlabMod";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SlabMod-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

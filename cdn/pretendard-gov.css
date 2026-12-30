@@ -1,0 +1,8 @@
+/* Pretendard GOV from Multiport Fonts (https://fontfiles.multiportllc.com/pretendard-gov.html). See that page for its license. */
+@font-face {
+  font-family: "Pretendard GOV";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PretendardGOV-Variable.ttf") format("truetype");
+  font-weight: 45 930;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,36 @@
+/* Aldone from Multiport Fonts (https://fontfiles.multiportllc.com/aldone.html). See that page for its license. */
+@font-face {
+  font-family: "Aldone";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aldone-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aldone";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aldone-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aldone";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aldone-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aldone";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aldone-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aldone";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aldone-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

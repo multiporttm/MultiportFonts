@@ -1,0 +1,8 @@
+/* Playwrite VN from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-vn.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite VN";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteVN-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

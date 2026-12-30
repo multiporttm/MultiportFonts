@@ -1,0 +1,8 @@
+/* Tally Marks from Multiport Fonts (https://fontfiles.multiportllc.com/tally-marks.html). See that page for its license. */
+@font-face {
+  font-family: "Tally Marks";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TallyMarks-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

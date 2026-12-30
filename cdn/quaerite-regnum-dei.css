@@ -1,0 +1,8 @@
+/* Quaerite Regnum Dei from Multiport Fonts (https://fontfiles.multiportllc.com/quaerite-regnum-dei.html). See that page for its license. */
+@font-face {
+  font-family: "Quaerite Regnum Dei";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuaeriteRegnumDei-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Shippori Antique from Multiport Fonts (https://fontfiles.multiportllc.com/shippori-antique.html). See that page for its license. */
+@font-face {
+  font-family: "Shippori Antique";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShipporiAntique-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Ostsatz Vorschub from Multiport Fonts (https://fontfiles.multiportllc.com/ostsatz-vorschub.html). See that page for its license. */
+@font-face {
+  font-family: "Ostsatz Vorschub";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzVorschub-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

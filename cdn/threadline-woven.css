@@ -1,0 +1,15 @@
+/* Threadline Woven from Multiport Fonts (https://fontfiles.multiportllc.com/threadline-woven.html). See that page for its license. */
+@font-face {
+  font-family: "Threadline Woven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ThreadlineWoven-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Threadline Woven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ThreadlineWoven-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

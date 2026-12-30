@@ -1,0 +1,8 @@
+/* Slabo 13px from Multiport Fonts (https://fontfiles.multiportllc.com/slabo-13px.html). See that page for its license. */
+@font-face {
+  font-family: "Slabo 13px";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Slabo13px-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

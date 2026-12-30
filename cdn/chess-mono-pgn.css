@@ -1,0 +1,8 @@
+/* Chess Mono PGN from Multiport Fonts (https://fontfiles.multiportllc.com/chess-mono-pgn.html). See that page for its license. */
+@font-face {
+  font-family: "Chess Mono PGN";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChessMonoPGN-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

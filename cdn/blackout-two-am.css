@@ -1,0 +1,8 @@
+/* Blackout Two AM from Multiport Fonts (https://fontfiles.multiportllc.com/blackout-two-am.html). See that page for its license. */
+@font-face {
+  font-family: "Blackout Two AM";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BlackoutTwoAM-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

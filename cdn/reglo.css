@@ -1,0 +1,8 @@
+/* Reglo from Multiport Fonts (https://fontfiles.multiportllc.com/reglo.html). See that page for its license. */
+@font-face {
+  font-family: "Reglo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Reglo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

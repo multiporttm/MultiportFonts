@@ -1,0 +1,29 @@
+/* Kay Pho Du from Multiport Fonts (https://fontfiles.multiportllc.com/kay-pho-du.html). See that page for its license. */
+@font-face {
+  font-family: "Kay Pho Du";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KayPhoDu-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kay Pho Du";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KayPhoDu-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kay Pho Du";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KayPhoDu-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kay Pho Du";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KayPhoDu-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

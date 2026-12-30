@@ -1,0 +1,8 @@
+/* Noto Sans Tirhuta from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-tirhuta.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Tirhuta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansTirhuta-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Runion Neo from Multiport Fonts (https://fontfiles.multiportllc.com/runion-neo.html). See that page for its license. */
+@font-face {
+  font-family: "Runion Neo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RunionNeo-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

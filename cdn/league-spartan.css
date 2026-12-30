@@ -1,0 +1,8 @@
+/* League Spartan from Multiport Fonts (https://fontfiles.multiportllc.com/league-spartan.html). See that page for its license. */
+@font-face {
+  font-family: "League Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LeagueSpartan-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

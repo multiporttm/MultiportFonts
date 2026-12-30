@@ -1,0 +1,8 @@
+/* Puffy from Multiport Fonts (https://fontfiles.multiportllc.com/puffy.html). See that page for its license. */
+@font-face {
+  font-family: "Puffy";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Puffy-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

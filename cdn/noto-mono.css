@@ -1,0 +1,64 @@
+/* Noto Mono from Multiport Fonts (https://fontfiles.multiportllc.com/noto-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoMono-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

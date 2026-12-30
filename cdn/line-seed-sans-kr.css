@@ -1,0 +1,22 @@
+/* LINE Seed Sans KR from Multiport Fonts (https://fontfiles.multiportllc.com/line-seed-sans-kr.html). See that page for its license. */
+@font-face {
+  font-family: "LINE Seed Sans KR";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansKR-250.ttf") format("truetype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans KR";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansKR-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans KR";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansKR-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

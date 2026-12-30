@@ -1,0 +1,8 @@
+/* Playwrite PE Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-pe-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite PE Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywritePEGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

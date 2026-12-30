@@ -1,0 +1,15 @@
+/* Corinthia from Multiport Fonts (https://fontfiles.multiportllc.com/corinthia.html). See that page for its license. */
+@font-face {
+  font-family: "Corinthia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Corinthia-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Corinthia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Corinthia-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

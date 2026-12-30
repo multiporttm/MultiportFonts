@@ -1,0 +1,15 @@
+/* Breadot from Multiport Fonts (https://fontfiles.multiportllc.com/breadot.html). See that page for its license. */
+@font-face {
+  font-family: "Breadot";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Breadot-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Breadot";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Breadot-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

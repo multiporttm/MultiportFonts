@@ -1,0 +1,8 @@
+/* Arad from Multiport Fonts (https://fontfiles.multiportllc.com/arad.html). See that page for its license. */
+@font-face {
+  font-family: "Arad";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Arad-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}

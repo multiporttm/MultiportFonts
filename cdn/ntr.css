@@ -1,0 +1,8 @@
+/* NTR from Multiport Fonts (https://fontfiles.multiportllc.com/ntr.html). See that page for its license. */
+@font-face {
+  font-family: "NTR";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NTR-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

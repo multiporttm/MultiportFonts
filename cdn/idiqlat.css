@@ -1,0 +1,22 @@
+/* Idiqlat from Multiport Fonts (https://fontfiles.multiportllc.com/idiqlat.html). See that page for its license. */
+@font-face {
+  font-family: "Idiqlat";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Idiqlat-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Idiqlat";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Idiqlat-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Idiqlat";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Idiqlat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Hanuman from Multiport Fonts (https://fontfiles.multiportllc.com/hanuman.html). See that page for its license. */
+@font-face {
+  font-family: "Hanuman";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Hanuman-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

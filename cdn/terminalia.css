@@ -1,0 +1,8 @@
+/* Terminalia from Multiport Fonts (https://fontfiles.multiportllc.com/terminalia.html). See that page for its license. */
+@font-face {
+  font-family: "Terminalia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Terminalia-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

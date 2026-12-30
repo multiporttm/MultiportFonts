@@ -1,0 +1,8 @@
+/* Port Lligat Slab from Multiport Fonts (https://fontfiles.multiportllc.com/port-lligat-slab.html). See that page for its license. */
+@font-face {
+  font-family: "Port Lligat Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PortLligatSlab-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

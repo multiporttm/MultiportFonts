@@ -1,0 +1,8 @@
+/* Fawzar Thullal from Multiport Fonts (https://fontfiles.multiportllc.com/fawzar-thullal.html). See that page for its license. */
+@font-face {
+  font-family: "Fawzar Thullal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FawzarThullal-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

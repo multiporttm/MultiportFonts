@@ -1,0 +1,8 @@
+/* Tekryno from Multiport Fonts (https://fontfiles.multiportllc.com/tekryno.html). See that page for its license. */
+@font-face {
+  font-family: "Tekryno";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Tekryno-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

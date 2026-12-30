@@ -1,0 +1,29 @@
+/* Ruwudu from Multiport Fonts (https://fontfiles.multiportllc.com/ruwudu.html). See that page for its license. */
+@font-face {
+  font-family: "Ruwudu";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ruwudu-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ruwudu";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ruwudu-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ruwudu";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ruwudu-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ruwudu";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ruwudu-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

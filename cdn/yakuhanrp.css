@@ -1,0 +1,50 @@
+/* YakuHanRP from Multiport Fonts (https://fontfiles.multiportllc.com/yakuhanrp.html). See that page for its license. */
+@font-face {
+  font-family: "YakuHanRP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRP-250.ttf") format("truetype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRP-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRP-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRP-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRP-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRP-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRP-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

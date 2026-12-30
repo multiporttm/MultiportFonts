@@ -1,0 +1,8 @@
+/* Jacquard 12 from Multiport Fonts (https://fontfiles.multiportllc.com/jacquard-12.html). See that page for its license. */
+@font-face {
+  font-family: "Jacquard 12";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Jacquard12-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Noto Sans Warang Citi from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-warang-citi.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Warang Citi";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansWarangCiti-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

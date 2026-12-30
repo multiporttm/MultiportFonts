@@ -1,0 +1,15 @@
+/* Bodoni Moda SC from Multiport Fonts (https://fontfiles.multiportllc.com/bodoni-moda-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Bodoni Moda SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BodoniModaSC-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bodoni Moda SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BodoniModaSC-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}

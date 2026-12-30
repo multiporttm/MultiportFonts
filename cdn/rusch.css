@@ -1,0 +1,15 @@
+/* Rusch from Multiport Fonts (https://fontfiles.multiportllc.com/rusch.html). See that page for its license. */
+@font-face {
+  font-family: "Rusch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rusch-GoticoAntiqua100G.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rusch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rusch-R-Bizarre-ProtoRoman103R.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

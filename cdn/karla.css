@@ -1,0 +1,15 @@
+/* Karla from Multiport Fonts (https://fontfiles.multiportllc.com/karla.html). See that page for its license. */
+@font-face {
+  font-family: "Karla";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Karla-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Karla";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Karla-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}

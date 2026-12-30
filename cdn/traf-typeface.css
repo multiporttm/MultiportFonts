@@ -1,0 +1,8 @@
+/* Traf Typeface from Multiport Fonts (https://fontfiles.multiportllc.com/traf-typeface.html). See that page for its license. */
+@font-face {
+  font-family: "Traf Typeface";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TrafTypeface-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

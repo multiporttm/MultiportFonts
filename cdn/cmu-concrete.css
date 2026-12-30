@@ -1,0 +1,29 @@
+/* CMU Concrete from Multiport Fonts (https://fontfiles.multiportllc.com/cmu-concrete.html). See that page for its license. */
+@font-face {
+  font-family: "CMU Concrete";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUConcrete-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Concrete";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUConcrete-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Concrete";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUConcrete-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Concrete";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUConcrete-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

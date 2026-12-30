@@ -1,0 +1,8 @@
+/* Monogrid35 from Multiport Fonts (https://fontfiles.multiportllc.com/monogrid35.html). See that page for its license. */
+@font-face {
+  font-family: "Monogrid35";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Monogrid35-Variable.ttf") format("truetype");
+  font-weight: 100 500;
+  font-style: normal;
+  font-display: swap;
+}

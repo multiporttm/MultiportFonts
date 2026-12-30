@@ -1,0 +1,15 @@
+/* 26F Galaxy Sans from Multiport Fonts (https://fontfiles.multiportllc.com/26f-galaxy-sans.html). See that page for its license. */
+@font-face {
+  font-family: "26F Galaxy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/26FGalaxySans-Variable.ttf") format("truetype");
+  font-weight: 50 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "26F Galaxy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/26FGalaxySans-Variable-Italic.ttf") format("truetype");
+  font-weight: 50 300;
+  font-style: italic;
+  font-display: swap;
+}

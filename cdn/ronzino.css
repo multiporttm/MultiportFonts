@@ -1,0 +1,43 @@
+/* Ronzino from Multiport Fonts (https://fontfiles.multiportllc.com/ronzino.html). See that page for its license. */
+@font-face {
+  font-family: "Ronzino";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ronzino-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ronzino";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ronzino-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ronzino";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ronzino-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ronzino";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ronzino-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ronzino";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ronzino-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ronzino";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ronzino-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,71 @@
+/* AhmiCode from Multiport Fonts (https://fontfiles.multiportllc.com/ahmicode.html). See that page for its license. */
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-350.ttf") format("truetype");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-350Italic.ttf") format("truetype");
+  font-weight: 350;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiCode";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiCode-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

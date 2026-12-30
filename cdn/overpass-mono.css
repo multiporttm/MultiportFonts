@@ -1,0 +1,8 @@
+/* Overpass Mono from Multiport Fonts (https://fontfiles.multiportllc.com/overpass-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Overpass Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverpassMono-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Basement Grotesque from Multiport Fonts (https://fontfiles.multiportllc.com/basement-grotesque.html). See that page for its license. */
+@font-face {
+  font-family: "Basement Grotesque";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BasementGrotesque-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

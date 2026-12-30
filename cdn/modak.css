@@ -1,0 +1,8 @@
+/* Modak from Multiport Fonts (https://fontfiles.multiportllc.com/modak.html). See that page for its license. */
+@font-face {
+  font-family: "Modak";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Modak-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

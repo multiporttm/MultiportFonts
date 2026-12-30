@@ -1,0 +1,8 @@
+/* Ostsatz Raster 80 from Multiport Fonts (https://fontfiles.multiportllc.com/ostsatz-raster-80.html). See that page for its license. */
+@font-face {
+  font-family: "Ostsatz Raster 80";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzRaster80-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

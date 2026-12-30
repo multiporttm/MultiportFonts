@@ -1,0 +1,15 @@
+/* Noto Serif Tamil from Multiport Fonts (https://fontfiles.multiportllc.com/noto-serif-tamil.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Serif Tamil";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSerifTamil-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif Tamil";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSerifTamil-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

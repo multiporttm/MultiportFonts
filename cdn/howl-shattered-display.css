@@ -1,0 +1,8 @@
+/* Howl Shattered Display from Multiport Fonts (https://fontfiles.multiportllc.com/howl-shattered-display.html). See that page for its license. */
+@font-face {
+  font-family: "Howl Shattered Display";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HowlShatteredDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

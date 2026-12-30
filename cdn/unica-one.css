@@ -1,0 +1,8 @@
+/* Unica One from Multiport Fonts (https://fontfiles.multiportllc.com/unica-one.html). See that page for its license. */
+@font-face {
+  font-family: "Unica One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/UnicaOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

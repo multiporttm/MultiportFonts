@@ -1,0 +1,8 @@
+/* GalmuriMono11 from Multiport Fonts (https://fontfiles.multiportllc.com/galmurimono11.html). See that page for its license. */
+@font-face {
+  font-family: "GalmuriMono11";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GalmuriMono11-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

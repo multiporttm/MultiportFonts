@@ -1,0 +1,8 @@
+/* Miriam Libre from Multiport Fonts (https://fontfiles.multiportllc.com/miriam-libre.html). See that page for its license. */
+@font-face {
+  font-family: "Miriam Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MiriamLibre-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

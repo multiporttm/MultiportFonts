@@ -1,0 +1,8 @@
+/* Necto Mono from Multiport Fonts (https://fontfiles.multiportllc.com/necto-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Necto Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NectoMono-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

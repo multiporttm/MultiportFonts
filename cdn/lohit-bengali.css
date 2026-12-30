@@ -1,0 +1,8 @@
+/* Lohit Bengali from Multiport Fonts (https://fontfiles.multiportllc.com/lohit-bengali.html). See that page for its license. */
+@font-face {
+  font-family: "Lohit Bengali";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LohitBengali-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

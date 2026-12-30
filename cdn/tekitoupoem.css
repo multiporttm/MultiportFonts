@@ -1,0 +1,29 @@
+/* TekitouPoem from Multiport Fonts (https://fontfiles.multiportllc.com/tekitoupoem.html). See that page for its license. */
+@font-face {
+  font-family: "TekitouPoem";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TekitouPoem-TekitouPoem.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TekitouPoem";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TekitouPoem-TekitouPoemBold.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TekitouPoem";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TekitouPoem-TekitouPoemExtraBold.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TekitouPoem";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TekitouPoem-TekitouPoemSemiBold.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

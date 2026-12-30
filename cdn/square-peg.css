@@ -1,0 +1,8 @@
+/* Square Peg from Multiport Fonts (https://fontfiles.multiportllc.com/square-peg.html). See that page for its license. */
+@font-face {
+  font-family: "Square Peg";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SquarePeg-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

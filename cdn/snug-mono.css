@@ -1,0 +1,15 @@
+/* Snug Mono from Multiport Fonts (https://fontfiles.multiportllc.com/snug-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Snug Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SnugMono-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Snug Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SnugMono-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}

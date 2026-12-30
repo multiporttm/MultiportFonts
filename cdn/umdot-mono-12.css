@@ -1,0 +1,15 @@
+/* Umdot Mono 12 from Multiport Fonts (https://fontfiles.multiportllc.com/umdot-mono-12.html). See that page for its license. */
+@font-face {
+  font-family: "Umdot Mono 12";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/UmdotMono12-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Umdot Mono 12";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/UmdotMono12-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

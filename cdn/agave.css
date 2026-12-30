@@ -1,0 +1,57 @@
+/* Agave from Multiport Fonts (https://fontfiles.multiportllc.com/agave.html). See that page for its license. */
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Regular-parenbulged.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Regular-zeroslashed-parenbulged.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Regular-zeroslashed.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Bold-parenbulged.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Bold-zeroslashed-parenbulged.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Bold-zeroslashed.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agave";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agave-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

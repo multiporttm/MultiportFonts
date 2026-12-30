@@ -1,0 +1,8 @@
+/* Big Shoulders Stencil Display from Multiport Fonts (https://fontfiles.multiportllc.com/big-shoulders-stencil-display.html). See that page for its license. */
+@font-face {
+  font-family: "Big Shoulders Stencil Display";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersStencilDisplay-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

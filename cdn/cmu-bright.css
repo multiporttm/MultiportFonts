@@ -1,0 +1,43 @@
+/* CMU Bright from Multiport Fonts (https://fontfiles.multiportllc.com/cmu-bright.html). See that page for its license. */
+@font-face {
+  font-family: "CMU Bright";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUBright-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Bright";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUBright-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Bright";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUBright-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Bright";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUBright-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Bright";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUBright-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Bright";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUBright-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,29 @@
+/* Rambla from Multiport Fonts (https://fontfiles.multiportllc.com/rambla.html). See that page for its license. */
+@font-face {
+  font-family: "Rambla";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rambla-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rambla";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rambla-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rambla";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rambla-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rambla";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rambla-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

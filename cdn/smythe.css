@@ -1,0 +1,8 @@
+/* Smythe from Multiport Fonts (https://fontfiles.multiportllc.com/smythe.html). See that page for its license. */
+@font-face {
+  font-family: "Smythe";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Smythe-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

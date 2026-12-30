@@ -1,0 +1,8 @@
+/* Patrick Hand from Multiport Fonts (https://fontfiles.multiportllc.com/patrick-hand.html). See that page for its license. */
+@font-face {
+  font-family: "Patrick Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PatrickHand-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

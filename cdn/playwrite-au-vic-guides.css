@@ -1,0 +1,8 @@
+/* Playwrite AU VIC Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-au-vic-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite AU VIC Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteAUVICGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

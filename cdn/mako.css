@@ -1,0 +1,8 @@
+/* Mako from Multiport Fonts (https://fontfiles.multiportllc.com/mako.html). See that page for its license. */
+@font-face {
+  font-family: "Mako";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Mako-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

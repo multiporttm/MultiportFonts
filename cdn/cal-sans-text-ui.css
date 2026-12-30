@@ -1,0 +1,15 @@
+/* Cal Sans Text UI from Multiport Fonts (https://fontfiles.multiportllc.com/cal-sans-text-ui.html). See that page for its license. */
+@font-face {
+  font-family: "Cal Sans Text UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CalSansTextUI-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cal Sans Text UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CalSansTextUI-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}

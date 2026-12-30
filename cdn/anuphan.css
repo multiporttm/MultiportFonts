@@ -1,0 +1,8 @@
+/* Anuphan from Multiport Fonts (https://fontfiles.multiportllc.com/anuphan.html). See that page for its license. */
+@font-face {
+  font-family: "Anuphan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Anuphan-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}

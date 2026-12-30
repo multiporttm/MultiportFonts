@@ -1,0 +1,50 @@
+/* Kecal from Multiport Fonts (https://fontfiles.multiportllc.com/kecal.html). See that page for its license. */
+@font-face {
+  font-family: "Kecal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kecal-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kecal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kecal-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kecal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kecal-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kecal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kecal-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kecal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kecal-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kecal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kecal-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kecal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kecal-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

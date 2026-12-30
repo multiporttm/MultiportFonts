@@ -1,0 +1,15 @@
+/* Lilex from Multiport Fonts (https://fontfiles.multiportllc.com/lilex.html). See that page for its license. */
+@font-face {
+  font-family: "Lilex";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Lilex-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lilex";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Lilex-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: italic;
+  font-display: swap;
+}

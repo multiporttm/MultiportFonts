@@ -1,0 +1,43 @@
+/* Averia Libre from Multiport Fonts (https://fontfiles.multiportllc.com/averia-libre.html). See that page for its license. */
+@font-face {
+  font-family: "Averia Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AveriaLibre-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AveriaLibre-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AveriaLibre-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AveriaLibre-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AveriaLibre-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AveriaLibre-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

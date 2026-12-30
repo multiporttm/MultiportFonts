@@ -1,0 +1,8 @@
+/* Ode Sans from Multiport Fonts (https://fontfiles.multiportllc.com/ode-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Ode Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OdeSans-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Oak Sans from Multiport Fonts (https://fontfiles.multiportllc.com/oak-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Oak Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OakSans-Variable.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Oak Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OakSans-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: italic;
+  font-display: swap;
+}

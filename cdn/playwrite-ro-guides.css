@@ -1,0 +1,8 @@
+/* Playwrite RO Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-ro-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite RO Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteROGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

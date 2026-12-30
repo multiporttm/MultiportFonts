@@ -1,0 +1,8 @@
+/* BBH Bartle from Multiport Fonts (https://fontfiles.multiportllc.com/bbh-bartle.html). See that page for its license. */
+@font-face {
+  font-family: "BBH Bartle";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BBHBartle-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

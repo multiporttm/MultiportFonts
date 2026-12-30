@@ -1,0 +1,8 @@
+/* Mate SC from Multiport Fonts (https://fontfiles.multiportllc.com/mate-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Mate SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MateSC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

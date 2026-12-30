@@ -1,0 +1,99 @@
+/* Cooper Hewitt from Multiport Fonts (https://fontfiles.multiportllc.com/cooper-hewitt.html). See that page for its license. */
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper Hewitt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CooperHewitt-ExtraBoldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

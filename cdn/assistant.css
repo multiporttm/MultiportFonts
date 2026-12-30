@@ -1,0 +1,8 @@
+/* Assistant from Multiport Fonts (https://fontfiles.multiportllc.com/assistant.html). See that page for its license. */
+@font-face {
+  font-family: "Assistant";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Assistant-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}

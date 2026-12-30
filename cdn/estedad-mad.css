@@ -1,0 +1,8 @@
+/* Estedad Mad from Multiport Fonts (https://fontfiles.multiportllc.com/estedad-mad.html). See that page for its license. */
+@font-face {
+  font-family: "Estedad Mad";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EstedadMad-1000.ttf") format("truetype");
+  font-weight: 1000;
+  font-style: normal;
+  font-display: swap;
+}

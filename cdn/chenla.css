@@ -1,0 +1,8 @@
+/* Chenla from Multiport Fonts (https://fontfiles.multiportllc.com/chenla.html). See that page for its license. */
+@font-face {
+  font-family: "Chenla";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Chenla.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Andada from Multiport Fonts (https://fontfiles.multiportllc.com/andada.html). See that page for its license. */
+@font-face {
+  font-family: "Andada";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Andada-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

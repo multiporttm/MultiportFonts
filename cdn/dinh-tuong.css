@@ -1,0 +1,36 @@
+/* Dinh Tuong from Multiport Fonts (https://fontfiles.multiportllc.com/dinh-tuong.html). See that page for its license. */
+@font-face {
+  font-family: "Dinh Tuong";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DinhTuong-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dinh Tuong";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DinhTuong-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dinh Tuong";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DinhTuong-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dinh Tuong";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DinhTuong-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dinh Tuong";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DinhTuong-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

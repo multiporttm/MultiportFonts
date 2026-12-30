@@ -1,0 +1,15 @@
+/* Zalando Sans Expanded from Multiport Fonts (https://fontfiles.multiportllc.com/zalando-sans-expanded.html). See that page for its license. */
+@font-face {
+  font-family: "Zalando Sans Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZalandoSansExpanded-Variable.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zalando Sans Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZalandoSansExpanded-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}

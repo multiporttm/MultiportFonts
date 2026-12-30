@@ -1,0 +1,15 @@
+/* Cooper* from Multiport Fonts (https://fontfiles.multiportllc.com/cooper.html). See that page for its license. */
+@font-face {
+  font-family: "Cooper*";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cooper-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cooper*";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cooper-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}

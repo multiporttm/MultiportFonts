@@ -1,0 +1,64 @@
+/* Saira Extra Condensed from Multiport Fonts (https://fontfiles.multiportllc.com/saira-extra-condensed.html). See that page for its license. */
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira Extra Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SairaExtraCondensed-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

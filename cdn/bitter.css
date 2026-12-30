@@ -1,0 +1,15 @@
+/* Bitter from Multiport Fonts (https://fontfiles.multiportllc.com/bitter.html). See that page for its license. */
+@font-face {
+  font-family: "Bitter";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bitter-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bitter";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bitter-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

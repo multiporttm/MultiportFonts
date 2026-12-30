@@ -1,0 +1,8 @@
+/* Duru Sans from Multiport Fonts (https://fontfiles.multiportllc.com/duru-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Duru Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DuruSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

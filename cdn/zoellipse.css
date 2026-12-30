@@ -1,0 +1,15 @@
+/* Zoellipse from Multiport Fonts (https://fontfiles.multiportllc.com/zoellipse.html). See that page for its license. */
+@font-face {
+  font-family: "Zoellipse";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Zoellipse-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zoellipse";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Zoellipse-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

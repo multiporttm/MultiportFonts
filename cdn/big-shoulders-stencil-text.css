@@ -1,0 +1,8 @@
+/* Big Shoulders Stencil Text from Multiport Fonts (https://fontfiles.multiportllc.com/big-shoulders-stencil-text.html). See that page for its license. */
+@font-face {
+  font-family: "Big Shoulders Stencil Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersStencilText-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Roshnai from Multiport Fonts (https://fontfiles.multiportllc.com/roshnai.html). See that page for its license. */
+@font-face {
+  font-family: "Roshnai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Roshnai-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Google Sans Thai Loopless from Multiport Fonts (https://fontfiles.multiportllc.com/google-sans-thai-loopless.html). See that page for its license. */
+@font-face {
+  font-family: "Google Sans Thai Loopless";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GoogleSansThaiLoopless-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Google Sans Thai Loopless";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GoogleSansThaiLoopless-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}

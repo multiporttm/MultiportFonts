@@ -1,0 +1,8 @@
+/* Edu AU VIC WA NT Pre from Multiport Fonts (https://fontfiles.multiportllc.com/edu-au-vic-wa-nt-pre.html). See that page for its license. */
+@font-face {
+  font-family: "Edu AU VIC WA NT Pre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduAUVICWANTPre-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

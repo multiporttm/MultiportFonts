@@ -49,3 +49,7 @@ LandUIPro and LandUI Mono Terminal are under the SIL Open Font License 1.1; see 
 ## Make a Font
 
 `make.html` lets anyone start from a font on the site, change its width, size, x-height, spacing, slant and baseline, and download it as an .otf under a new name. It runs in the browser with [opentype.js](https://github.com/opentypejs/opentype.js) (MIT, `assets/opentype.min.js`) and reads the font list from `assets/fonts.json`. The download keeps the original copyright notice and license.
+
+## CDN
+
+Each font has a stylesheet in `cdn/<font>.css` whose @font-face rules point at the hosted files. `_redirects` serves it at `https://cdn.multiportllc.com/install/id.product=fontfiles/<font>/npm` (the same path works on fontfiles.multiportllc.com), and `_headers` allows cross-site use. `functions/index.js` makes the bare cdn.multiportllc.com address return a 404 page.

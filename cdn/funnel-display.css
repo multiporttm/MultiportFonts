@@ -1,0 +1,8 @@
+/* Funnel Display from Multiport Fonts (https://fontfiles.multiportllc.com/funnel-display.html). See that page for its license. */
+@font-face {
+  font-family: "Funnel Display";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FunnelDisplay-Variable.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,50 @@
+/* Paperf from Multiport Fonts (https://fontfiles.multiportllc.com/paperf.html). See that page for its license. */
+@font-face {
+  font-family: "Paperf";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Paperf-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperf";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Paperf-Variable.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperf";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Paperf-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperf";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Paperf-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperf";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Paperf-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperf";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Paperf-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperf";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Paperf-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

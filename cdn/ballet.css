@@ -1,0 +1,8 @@
+/* Ballet from Multiport Fonts (https://fontfiles.multiportllc.com/ballet.html). See that page for its license. */
+@font-face {
+  font-family: "Ballet";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ballet-Variable.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

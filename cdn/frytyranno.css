@@ -1,0 +1,8 @@
+/* FryTyranno from Multiport Fonts (https://fontfiles.multiportllc.com/frytyranno.html). See that page for its license. */
+@font-face {
+  font-family: "FryTyranno";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FryTyranno-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,57 @@
+/* Mona Sans Mono Expanded from Multiport Fonts (https://fontfiles.multiportllc.com/mona-sans-mono-expanded.html). See that page for its license. */
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona Sans Mono Expanded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MonaSansMonoExpanded-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

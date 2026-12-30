@@ -1,0 +1,8 @@
+/* Noto Rashi Hebrew from Multiport Fonts (https://fontfiles.multiportllc.com/noto-rashi-hebrew.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Rashi Hebrew";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoRashiHebrew-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

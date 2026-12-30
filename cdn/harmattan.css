@@ -1,0 +1,29 @@
+/* Harmattan from Multiport Fonts (https://fontfiles.multiportllc.com/harmattan.html). See that page for its license. */
+@font-face {
+  font-family: "Harmattan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Harmattan-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Harmattan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Harmattan-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Harmattan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Harmattan-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Harmattan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Harmattan-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

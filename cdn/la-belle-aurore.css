@@ -1,0 +1,8 @@
+/* La Belle Aurore from Multiport Fonts (https://fontfiles.multiportllc.com/la-belle-aurore.html). See that page for its license. */
+@font-face {
+  font-family: "La Belle Aurore";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LaBelleAurore.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

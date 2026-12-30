@@ -1,0 +1,8 @@
+/* Delicious Handrawn from Multiport Fonts (https://fontfiles.multiportllc.com/delicious-handrawn.html). See that page for its license. */
+@font-face {
+  font-family: "Delicious Handrawn";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DeliciousHandrawn-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

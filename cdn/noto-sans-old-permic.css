@@ -1,0 +1,8 @@
+/* Noto Sans Old Permic from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-old-permic.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Old Permic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansOldPermic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

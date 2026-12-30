@@ -1,0 +1,8 @@
+/* Wavefont from Multiport Fonts (https://fontfiles.multiportllc.com/wavefont.html). See that page for its license. */
+@font-face {
+  font-family: "Wavefont";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Wavefont-Variable.ttf") format("truetype");
+  font-weight: 4 1000;
+  font-style: normal;
+  font-display: swap;
+}

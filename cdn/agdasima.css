@@ -1,0 +1,15 @@
+/* Agdasima from Multiport Fonts (https://fontfiles.multiportllc.com/agdasima.html). See that page for its license. */
+@font-face {
+  font-family: "Agdasima";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agdasima-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Agdasima";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agdasima-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

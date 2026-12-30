@@ -1,0 +1,8 @@
+/* Metal Mania from Multiport Fonts (https://fontfiles.multiportllc.com/metal-mania.html). See that page for its license. */
+@font-face {
+  font-family: "Metal Mania";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MetalMania-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

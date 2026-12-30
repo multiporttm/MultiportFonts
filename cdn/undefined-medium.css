@@ -1,0 +1,8 @@
+/* Undefined Medium from Multiport Fonts (https://fontfiles.multiportllc.com/undefined-medium.html). See that page for its license. */
+@font-face {
+  font-family: "Undefined Medium";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/UndefinedMedium-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

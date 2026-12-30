@@ -1,0 +1,15 @@
+/* Clarity City from Multiport Fonts (https://fontfiles.multiportllc.com/clarity-city.html). See that page for its license. */
+@font-face {
+  font-family: "Clarity City";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ClarityCity-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Clarity City";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ClarityCity-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

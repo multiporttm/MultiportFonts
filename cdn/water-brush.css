@@ -1,0 +1,8 @@
+/* Water Brush from Multiport Fonts (https://fontfiles.multiportllc.com/water-brush.html). See that page for its license. */
+@font-face {
+  font-family: "Water Brush";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WaterBrush-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

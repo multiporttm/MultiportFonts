@@ -1,0 +1,8 @@
+/* Sekuya from Multiport Fonts (https://fontfiles.multiportllc.com/sekuya.html). See that page for its license. */
+@font-face {
+  font-family: "Sekuya";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Sekuya-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

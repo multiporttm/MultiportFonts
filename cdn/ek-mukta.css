@@ -1,0 +1,50 @@
+/* Ek Mukta from Multiport Fonts (https://fontfiles.multiportllc.com/ek-mukta.html). See that page for its license. */
+@font-face {
+  font-family: "Ek Mukta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EkMukta-275.ttf") format("truetype");
+  font-weight: 275;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ek Mukta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EkMukta-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ek Mukta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EkMukta-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ek Mukta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EkMukta-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ek Mukta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EkMukta-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ek Mukta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EkMukta-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ek Mukta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EkMukta-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

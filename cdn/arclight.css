@@ -1,0 +1,8 @@
+/* Arclight from Multiport Fonts (https://fontfiles.multiportllc.com/arclight.html). See that page for its license. */
+@font-face {
+  font-family: "Arclight";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Arclight-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

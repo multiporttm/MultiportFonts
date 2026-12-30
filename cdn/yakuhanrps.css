@@ -1,0 +1,50 @@
+/* YakuHanRPs from Multiport Fonts (https://fontfiles.multiportllc.com/yakuhanrps.html). See that page for its license. */
+@font-face {
+  font-family: "YakuHanRPs";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRPs-250.ttf") format("truetype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRPs";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRPs-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRPs";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRPs-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRPs";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRPs-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRPs";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRPs-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRPs";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRPs-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanRPs";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanRPs-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Cissanthemos from Multiport Fonts (https://fontfiles.multiportllc.com/cissanthemos.html). See that page for its license. */
+@font-face {
+  font-family: "Cissanthemos";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cissanthemos-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,113 @@
+/* Limen Mono from Multiport Fonts (https://fontfiles.multiportllc.com/limen-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Limen Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LimenMono-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

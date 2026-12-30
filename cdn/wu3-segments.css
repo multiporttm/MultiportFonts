@@ -1,0 +1,8 @@
+/* WU3 Segments from Multiport Fonts (https://fontfiles.multiportllc.com/wu3-segments.html). See that page for its license. */
+@font-face {
+  font-family: "WU3 Segments";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WU3Segments-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

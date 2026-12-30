@@ -1,0 +1,8 @@
+/* Stack Sans Headline from Multiport Fonts (https://fontfiles.multiportllc.com/stack-sans-headline.html). See that page for its license. */
+@font-face {
+  font-family: "Stack Sans Headline";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/StackSansHeadline-Variable.ttf") format("truetype");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,36 @@
+/* Zen Maru Gothic from Multiport Fonts (https://fontfiles.multiportllc.com/zen-maru-gothic.html). See that page for its license. */
+@font-face {
+  font-family: "Zen Maru Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenMaruGothic-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Maru Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenMaruGothic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Maru Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenMaruGothic-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Maru Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenMaruGothic-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Maru Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenMaruGothic-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

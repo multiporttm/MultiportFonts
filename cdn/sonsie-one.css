@@ -1,0 +1,8 @@
+/* Sonsie One from Multiport Fonts (https://fontfiles.multiportllc.com/sonsie-one.html). See that page for its license. */
+@font-face {
+  font-family: "Sonsie One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SonsieOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

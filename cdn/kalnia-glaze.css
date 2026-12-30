@@ -1,0 +1,8 @@
+/* Kalnia Glaze from Multiport Fonts (https://fontfiles.multiportllc.com/kalnia-glaze.html). See that page for its license. */
+@font-face {
+  font-family: "Kalnia Glaze";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KalniaGlaze-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}

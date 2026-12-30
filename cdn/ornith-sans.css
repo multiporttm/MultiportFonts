@@ -1,0 +1,15 @@
+/* Ornith Sans from Multiport Fonts (https://fontfiles.multiportllc.com/ornith-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Ornith Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OrnithSans-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ornith Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OrnithSans-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

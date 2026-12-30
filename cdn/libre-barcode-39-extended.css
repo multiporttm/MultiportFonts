@@ -1,0 +1,8 @@
+/* Libre Barcode 39 Extended from Multiport Fonts (https://fontfiles.multiportllc.com/libre-barcode-39-extended.html). See that page for its license. */
+@font-face {
+  font-family: "Libre Barcode 39 Extended";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LibreBarcode39Extended-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

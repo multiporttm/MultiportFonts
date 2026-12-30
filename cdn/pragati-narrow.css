@@ -1,0 +1,15 @@
+/* Pragati Narrow from Multiport Fonts (https://fontfiles.multiportllc.com/pragati-narrow.html). See that page for its license. */
+@font-face {
+  font-family: "Pragati Narrow";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PragatiNarrow-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pragati Narrow";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PragatiNarrow-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

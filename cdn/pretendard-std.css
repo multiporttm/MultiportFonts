@@ -1,0 +1,8 @@
+/* Pretendard Std from Multiport Fonts (https://fontfiles.multiportllc.com/pretendard-std.html). See that page for its license. */
+@font-face {
+  font-family: "Pretendard Std";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PretendardStd-Variable.ttf") format("truetype");
+  font-weight: 45 930;
+  font-style: normal;
+  font-display: swap;
+}

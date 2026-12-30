@@ -1,0 +1,71 @@
+/* Zilla Slab from Multiport Fonts (https://fontfiles.multiportllc.com/zilla-slab.html). See that page for its license. */
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZillaSlab-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

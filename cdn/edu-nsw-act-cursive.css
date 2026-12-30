@@ -1,0 +1,29 @@
+/* Edu NSW ACT Cursive from Multiport Fonts (https://fontfiles.multiportllc.com/edu-nsw-act-cursive.html). See that page for its license. */
+@font-face {
+  font-family: "Edu NSW ACT Cursive";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduNSWACTCursive-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Edu NSW ACT Cursive";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduNSWACTCursive-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Edu NSW ACT Cursive";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduNSWACTCursive-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Edu NSW ACT Cursive";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduNSWACTCursive-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

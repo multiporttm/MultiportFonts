@@ -1,0 +1,15 @@
+/* CoCart Mono Masked from Multiport Fonts (https://fontfiles.multiportllc.com/cocart-mono-masked.html). See that page for its license. */
+@font-face {
+  font-family: "CoCart Mono Masked";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CoCartMonoMasked-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CoCart Mono Masked";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CoCartMonoMasked-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

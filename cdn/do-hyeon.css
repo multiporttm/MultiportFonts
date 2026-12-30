@@ -1,0 +1,8 @@
+/* Do Hyeon from Multiport Fonts (https://fontfiles.multiportllc.com/do-hyeon.html). See that page for its license. */
+@font-face {
+  font-family: "Do Hyeon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DoHyeon-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Playfair from Multiport Fonts (https://fontfiles.multiportllc.com/playfair.html). See that page for its license. */
+@font-face {
+  font-family: "Playfair";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Playfair-Variable.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Playfair-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: italic;
+  font-display: swap;
+}

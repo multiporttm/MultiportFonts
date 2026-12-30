@@ -1,0 +1,8 @@
+/* Dancing Peoples from Multiport Fonts (https://fontfiles.multiportllc.com/dancing-peoples.html). See that page for its license. */
+@font-face {
+  font-family: "Dancing Peoples";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DancingPeoples-Variable.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

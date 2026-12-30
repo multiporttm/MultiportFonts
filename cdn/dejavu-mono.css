@@ -1,0 +1,29 @@
+/* DejaVu Mono from Multiport Fonts (https://fontfiles.multiportllc.com/dejavu-mono.html). See that page for its license. */
+@font-face {
+  font-family: "DejaVu Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DejaVuSansMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DejaVu Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DejaVuSansMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DejaVu Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DejaVuSansMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DejaVu Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DejaVuSansMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Playwrite US Trad from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-us-trad.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite US Trad";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteUSTrad-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

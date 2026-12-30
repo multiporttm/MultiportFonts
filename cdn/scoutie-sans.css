@@ -1,0 +1,15 @@
+/* Scoutie Sans from Multiport Fonts (https://fontfiles.multiportllc.com/scoutie-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Scoutie Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ScoutieSans-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Scoutie Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ScoutieSans-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}

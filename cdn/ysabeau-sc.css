@@ -1,0 +1,8 @@
+/* Ysabeau SC from Multiport Fonts (https://fontfiles.multiportllc.com/ysabeau-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Ysabeau SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YsabeauSC-Variable.ttf") format("truetype");
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: swap;
+}

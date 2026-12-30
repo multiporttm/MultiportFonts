@@ -1,0 +1,8 @@
+/* Hibana SC from Multiport Fonts (https://fontfiles.multiportllc.com/hibana-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Hibana SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HibanaSC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

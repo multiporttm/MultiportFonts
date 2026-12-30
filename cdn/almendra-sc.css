@@ -1,0 +1,8 @@
+/* Almendra SC from Multiport Fonts (https://fontfiles.multiportllc.com/almendra-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Almendra SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlmendraSC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

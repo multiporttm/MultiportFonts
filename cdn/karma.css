@@ -1,0 +1,36 @@
+/* Karma from Multiport Fonts (https://fontfiles.multiportllc.com/karma.html). See that page for its license. */
+@font-face {
+  font-family: "Karma";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Karma-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Karma";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Karma-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Karma";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Karma-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Karma";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Karma-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Karma";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Karma-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

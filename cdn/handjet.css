@@ -1,0 +1,8 @@
+/* Handjet from Multiport Fonts (https://fontfiles.multiportllc.com/handjet.html). See that page for its license. */
+@font-face {
+  font-family: "Handjet";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Handjet-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

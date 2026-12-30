@@ -1,0 +1,8 @@
+/* Tilt Prism from Multiport Fonts (https://fontfiles.multiportllc.com/tilt-prism.html). See that page for its license. */
+@font-face {
+  font-family: "Tilt Prism";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TiltPrism-Variable.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

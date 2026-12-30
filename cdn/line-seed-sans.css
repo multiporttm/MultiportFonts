@@ -1,0 +1,36 @@
+/* LINE Seed Sans from Multiport Fonts (https://fontfiles.multiportllc.com/line-seed-sans.html). See that page for its license. */
+@font-face {
+  font-family: "LINE Seed Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSans-250.ttf") format("truetype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSans-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

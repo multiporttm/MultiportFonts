@@ -1,0 +1,99 @@
+/* Pass A38 from Multiport Fonts (https://fontfiles.multiportllc.com/pass-a38.html). See that page for its license. */
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pass A38";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PassA38-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

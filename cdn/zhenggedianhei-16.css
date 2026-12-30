@@ -1,0 +1,8 @@
+/* ZhengGeDianHei 16 from Multiport Fonts (https://fontfiles.multiportllc.com/zhenggedianhei-16.html). See that page for its license. */
+@font-face {
+  font-family: "ZhengGeDianHei 16";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZhengGeDianHei16-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

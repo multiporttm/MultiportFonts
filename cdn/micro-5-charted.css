@@ -1,0 +1,8 @@
+/* Micro 5 Charted from Multiport Fonts (https://fontfiles.multiportllc.com/micro-5-charted.html). See that page for its license. */
+@font-face {
+  font-family: "Micro 5 Charted";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Micro5Charted-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

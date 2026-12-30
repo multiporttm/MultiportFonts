@@ -1,0 +1,29 @@
+/* Arboryx Mono from Multiport Fonts (https://fontfiles.multiportllc.com/arboryx-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Arboryx Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArboryxMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arboryx Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArboryxMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arboryx Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArboryxMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arboryx Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArboryxMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

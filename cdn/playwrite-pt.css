@@ -1,0 +1,8 @@
+/* Playwrite PT from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-pt.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite PT";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywritePT-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

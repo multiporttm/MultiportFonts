@@ -1,0 +1,22 @@
+/* Cinzel Decorative from Multiport Fonts (https://fontfiles.multiportllc.com/cinzel-decorative.html). See that page for its license. */
+@font-face {
+  font-family: "Cinzel Decorative";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CinzelDecorative-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cinzel Decorative";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CinzelDecorative-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cinzel Decorative";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CinzelDecorative-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,64 @@
+/* YakuHanJP from Multiport Fonts (https://fontfiles.multiportllc.com/yakuhanjp.html). See that page for its license. */
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-ExtraLight.ttf") format("truetype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-Thin.ttf") format("truetype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YakuHanJP";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YakuHanJP-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

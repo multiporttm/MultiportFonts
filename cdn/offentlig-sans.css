@@ -1,0 +1,127 @@
+/* Offentlig Sans from Multiport Fonts (https://fontfiles.multiportllc.com/offentlig-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Offentlig Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OffentligSans-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

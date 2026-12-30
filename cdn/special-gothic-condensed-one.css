@@ -1,0 +1,8 @@
+/* Special Gothic Condensed One from Multiport Fonts (https://fontfiles.multiportllc.com/special-gothic-condensed-one.html). See that page for its license. */
+@font-face {
+  font-family: "Special Gothic Condensed One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SpecialGothicCondensedOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

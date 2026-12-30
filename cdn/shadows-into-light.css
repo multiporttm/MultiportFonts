@@ -1,0 +1,8 @@
+/* Shadows Into Light from Multiport Fonts (https://fontfiles.multiportllc.com/shadows-into-light.html). See that page for its license. */
+@font-face {
+  font-family: "Shadows Into Light";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShadowsIntoLight.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

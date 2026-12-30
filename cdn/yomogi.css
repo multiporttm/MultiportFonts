@@ -1,0 +1,8 @@
+/* Yomogi from Multiport Fonts (https://fontfiles.multiportllc.com/yomogi.html). See that page for its license. */
+@font-face {
+  font-family: "Yomogi";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Yomogi-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

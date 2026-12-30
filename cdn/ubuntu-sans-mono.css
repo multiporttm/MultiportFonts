@@ -1,0 +1,15 @@
+/* Ubuntu Sans Mono from Multiport Fonts (https://fontfiles.multiportllc.com/ubuntu-sans-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Ubuntu Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/UbuntuSansMono-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/UbuntuSansMono-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}

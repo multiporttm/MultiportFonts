@@ -1,0 +1,36 @@
+/* AhmiPrint from Multiport Fonts (https://fontfiles.multiportllc.com/ahmiprint.html). See that page for its license. */
+@font-face {
+  font-family: "AhmiPrint";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiPrint-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiPrint";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiPrint-350.ttf") format("truetype");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiPrint";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiPrint-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiPrint";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiPrint-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AhmiPrint";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AhmiPrint-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

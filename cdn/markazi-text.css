@@ -1,0 +1,8 @@
+/* Markazi Text from Multiport Fonts (https://fontfiles.multiportllc.com/markazi-text.html). See that page for its license. */
+@font-face {
+  font-family: "Markazi Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MarkaziText-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

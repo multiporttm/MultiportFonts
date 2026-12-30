@@ -1,0 +1,15 @@
+/* Besley from Multiport Fonts (https://fontfiles.multiportllc.com/besley.html). See that page for its license. */
+@font-face {
+  font-family: "Besley";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Besley-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Besley";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Besley-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,141 @@
+/* Multa Pecunia from Multiport Fonts (https://fontfiles.multiportllc.com/multa-pecunia.html). See that page for its license. */
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-1000.ttf") format("truetype");
+  font-weight: 1000;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Multa Pecunia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MultaPecunia-1000Italic.ttf") format("truetype");
+  font-weight: 1000;
+  font-style: italic;
+  font-display: swap;
+}

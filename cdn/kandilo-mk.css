@@ -1,0 +1,15 @@
+/* Kandilo MK from Multiport Fonts (https://fontfiles.multiportllc.com/kandilo-mk.html). See that page for its license. */
+@font-face {
+  font-family: "Kandilo MK";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KandiloMK-Variable.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kandilo MK";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KandiloMK-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}

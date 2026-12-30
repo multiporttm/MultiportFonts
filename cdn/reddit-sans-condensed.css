@@ -1,0 +1,8 @@
+/* Reddit Sans Condensed from Multiport Fonts (https://fontfiles.multiportllc.com/reddit-sans-condensed.html). See that page for its license. */
+@font-face {
+  font-family: "Reddit Sans Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RedditSansCondensed-Variable.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}

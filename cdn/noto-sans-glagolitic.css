@@ -1,0 +1,8 @@
+/* Noto Sans Glagolitic from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-glagolitic.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Glagolitic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansGlagolitic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,127 @@
+/* Admiralty Serif Fullrange from Multiport Fonts (https://fontfiles.multiportllc.com/admiralty-serif-fullrange.html). See that page for its license. */
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Admiralty Serif Fullrange";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AdmiraltySerifFullrange-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

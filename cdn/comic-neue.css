@@ -1,0 +1,43 @@
+/* Comic Neue from Multiport Fonts (https://fontfiles.multiportllc.com/comic-neue.html). See that page for its license. */
+@font-face {
+  font-family: "Comic Neue";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicNeue-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Comic Neue";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicNeue-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Comic Neue";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicNeue-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Comic Neue";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicNeue-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Comic Neue";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicNeue-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Comic Neue";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicNeue-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

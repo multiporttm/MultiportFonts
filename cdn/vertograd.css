@@ -1,0 +1,8 @@
+/* Vertograd from Multiport Fonts (https://fontfiles.multiportllc.com/vertograd.html). See that page for its license. */
+@font-face {
+  font-family: "Vertograd";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vertograd-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

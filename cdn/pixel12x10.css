@@ -1,0 +1,8 @@
+/* Pixel12x10 from Multiport Fonts (https://fontfiles.multiportllc.com/pixel12x10.html). See that page for its license. */
+@font-face {
+  font-family: "Pixel12x10";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Pixel12x10-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

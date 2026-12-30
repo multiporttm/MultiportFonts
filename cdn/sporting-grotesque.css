@@ -1,0 +1,15 @@
+/* Sporting Grotesque from Multiport Fonts (https://fontfiles.multiportllc.com/sporting-grotesque.html). See that page for its license. */
+@font-face {
+  font-family: "Sporting Grotesque";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SportingGrotesque-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sporting Grotesque";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SportingGrotesque-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Noto Sans Tamil from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-tamil.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Tamil";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansTamil-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

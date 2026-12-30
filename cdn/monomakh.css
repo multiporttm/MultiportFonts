@@ -1,0 +1,8 @@
+/* Monomakh from Multiport Fonts (https://fontfiles.multiportllc.com/monomakh.html). See that page for its license. */
+@font-face {
+  font-family: "Monomakh";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Monomakh-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

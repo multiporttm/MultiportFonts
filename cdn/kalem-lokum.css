@@ -1,0 +1,8 @@
+/* Kalem Lokum from Multiport Fonts (https://fontfiles.multiportllc.com/kalem-lokum.html). See that page for its license. */
+@font-face {
+  font-family: "Kalem Lokum";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KalemLokum-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

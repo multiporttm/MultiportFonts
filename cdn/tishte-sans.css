@@ -1,0 +1,71 @@
+/* Tishte Sans from Multiport Fonts (https://fontfiles.multiportllc.com/tishte-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tishte Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TishteSans-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

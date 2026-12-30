@@ -1,0 +1,8 @@
+/* Playwrite SK Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-sk-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite SK Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteSKGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

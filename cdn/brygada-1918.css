@@ -1,0 +1,15 @@
+/* Brygada 1918 from Multiport Fonts (https://fontfiles.multiportllc.com/brygada-1918.html). See that page for its license. */
+@font-face {
+  font-family: "Brygada 1918";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Brygada1918-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Brygada 1918";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Brygada1918-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}

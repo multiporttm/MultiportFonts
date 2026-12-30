@@ -1,0 +1,15 @@
+/* Sahl Naskh from Multiport Fonts (https://fontfiles.multiportllc.com/sahl-naskh.html). See that page for its license. */
+@font-face {
+  font-family: "Sahl Naskh";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SahlNaskh-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sahl Naskh";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SahlNaskh-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Yarndings 20 from Multiport Fonts (https://fontfiles.multiportllc.com/yarndings-20.html). See that page for its license. */
+@font-face {
+  font-family: "Yarndings 20";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Yarndings20-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

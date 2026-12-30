@@ -1,0 +1,8 @@
+/* My Soul from Multiport Fonts (https://fontfiles.multiportllc.com/my-soul.html). See that page for its license. */
+@font-face {
+  font-family: "My Soul";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MySoul-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

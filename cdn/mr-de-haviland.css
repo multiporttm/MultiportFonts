@@ -1,0 +1,8 @@
+/* Mr De Haviland from Multiport Fonts (https://fontfiles.multiportllc.com/mr-de-haviland.html). See that page for its license. */
+@font-face {
+  font-family: "Mr De Haviland";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MrDeHaviland-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

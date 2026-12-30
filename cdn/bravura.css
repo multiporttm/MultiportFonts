@@ -1,0 +1,8 @@
+/* Bravura from Multiport Fonts (https://fontfiles.multiportllc.com/bravura.html). See that page for its license. */
+@font-face {
+  font-family: "Bravura";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bravura-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

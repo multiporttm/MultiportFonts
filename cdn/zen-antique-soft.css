@@ -1,0 +1,8 @@
+/* Zen Antique Soft from Multiport Fonts (https://fontfiles.multiportllc.com/zen-antique-soft.html). See that page for its license. */
+@font-face {
+  font-family: "Zen Antique Soft";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenAntiqueSoft-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

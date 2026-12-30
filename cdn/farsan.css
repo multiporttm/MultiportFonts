@@ -1,0 +1,8 @@
+/* Farsan from Multiport Fonts (https://fontfiles.multiportllc.com/farsan.html). See that page for its license. */
+@font-face {
+  font-family: "Farsan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Farsan-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

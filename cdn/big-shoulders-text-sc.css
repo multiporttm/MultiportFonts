@@ -1,0 +1,64 @@
+/* Big Shoulders Text SC from Multiport Fonts (https://fontfiles.multiportllc.com/big-shoulders-text-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Big Shoulders Text SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigShouldersTextSC-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

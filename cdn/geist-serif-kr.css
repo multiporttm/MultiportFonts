@@ -1,0 +1,8 @@
+/* Geist Serif KR from Multiport Fonts (https://fontfiles.multiportllc.com/geist-serif-kr.html). See that page for its license. */
+@font-face {
+  font-family: "Geist Serif KR";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSerifKR-Variable.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

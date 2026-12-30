@@ -1,0 +1,8 @@
+/* Ruge Boogie from Multiport Fonts (https://fontfiles.multiportllc.com/ruge-boogie.html). See that page for its license. */
+@font-face {
+  font-family: "Ruge Boogie";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RugeBoogie-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

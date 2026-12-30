@@ -1,0 +1,8 @@
+/* Imago Mundi Mei from Multiport Fonts (https://fontfiles.multiportllc.com/imago-mundi-mei.html). See that page for its license. */
+@font-face {
+  font-family: "Imago Mundi Mei";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ImagoMundiMei-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

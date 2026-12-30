@@ -1,0 +1,127 @@
+/* Prodigy Sans from Multiport Fonts (https://fontfiles.multiportllc.com/prodigy-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-ExtraLightItalic.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-ExtraBoldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prodigy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProdigySans-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

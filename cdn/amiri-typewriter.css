@@ -1,0 +1,15 @@
+/* Amiri Typewriter from Multiport Fonts (https://fontfiles.multiportllc.com/amiri-typewriter.html). See that page for its license. */
+@font-face {
+  font-family: "Amiri Typewriter";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AmiriTypewriter-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Amiri Typewriter";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AmiriTypewriter-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

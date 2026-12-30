@@ -1,0 +1,36 @@
+/* Koh Santepheap from Multiport Fonts (https://fontfiles.multiportllc.com/koh-santepheap.html). See that page for its license. */
+@font-face {
+  font-family: "Koh Santepheap";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KohSantepheap-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Koh Santepheap";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KohSantepheap-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Koh Santepheap";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KohSantepheap-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Koh Santepheap";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KohSantepheap-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Koh Santepheap";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KohSantepheap-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

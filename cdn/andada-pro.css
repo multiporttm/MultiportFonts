@@ -1,0 +1,15 @@
+/* Andada Pro from Multiport Fonts (https://fontfiles.multiportllc.com/andada-pro.html). See that page for its license. */
+@font-face {
+  font-family: "Andada Pro";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AndadaPro-Variable.ttf") format("truetype");
+  font-weight: 400 840;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Andada Pro";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AndadaPro-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 840;
+  font-style: italic;
+  font-display: swap;
+}

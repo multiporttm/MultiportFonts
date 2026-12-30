@@ -1,0 +1,15 @@
+/* Leraw from Multiport Fonts (https://fontfiles.multiportllc.com/leraw.html). See that page for its license. */
+@font-face {
+  font-family: "Leraw";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Leraw-Variable.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Leraw";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Leraw-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: italic;
+  font-display: swap;
+}

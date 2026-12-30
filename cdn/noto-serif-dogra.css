@@ -1,0 +1,8 @@
+/* Noto Serif Dogra from Multiport Fonts (https://fontfiles.multiportllc.com/noto-serif-dogra.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Serif Dogra";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSerifDogra-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

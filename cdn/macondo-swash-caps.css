@@ -1,0 +1,8 @@
+/* Macondo Swash Caps from Multiport Fonts (https://fontfiles.multiportllc.com/macondo-swash-caps.html). See that page for its license. */
+@font-face {
+  font-family: "Macondo Swash Caps";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MacondoSwashCaps-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

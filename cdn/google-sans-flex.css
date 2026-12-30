@@ -1,0 +1,8 @@
+/* Google Sans Flex from Multiport Fonts (https://fontfiles.multiportllc.com/google-sans-flex.html). See that page for its license. */
+@font-face {
+  font-family: "Google Sans Flex";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GoogleSansFlex-Variable.ttf") format("truetype");
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: swap;
+}

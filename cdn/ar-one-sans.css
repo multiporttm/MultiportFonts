@@ -1,0 +1,8 @@
+/* AR One Sans from Multiport Fonts (https://fontfiles.multiportllc.com/ar-one-sans.html). See that page for its license. */
+@font-face {
+  font-family: "AR One Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AROneSans-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Finlandica Headline from Multiport Fonts (https://fontfiles.multiportllc.com/finlandica-headline.html). See that page for its license. */
+@font-face {
+  font-family: "Finlandica Headline";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FinlandicaHeadline-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Finlandica Headline";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FinlandicaHeadline-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

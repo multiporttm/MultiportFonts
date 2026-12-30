@@ -1,0 +1,8 @@
+/* Caveat from Multiport Fonts (https://fontfiles.multiportllc.com/caveat.html). See that page for its license. */
+@font-face {
+  font-family: "Caveat";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Caveat-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

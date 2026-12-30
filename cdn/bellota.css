@@ -1,0 +1,43 @@
+/* Bellota from Multiport Fonts (https://fontfiles.multiportllc.com/bellota.html). See that page for its license. */
+@font-face {
+  font-family: "Bellota";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bellota-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bellota";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bellota-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bellota";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bellota-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bellota";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bellota-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bellota";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bellota-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bellota";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bellota-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

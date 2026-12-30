@@ -1,0 +1,15 @@
+/* Skate blade from Multiport Fonts (https://fontfiles.multiportllc.com/skate-blade.html). See that page for its license. */
+@font-face {
+  font-family: "Skate blade";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Skateblade-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Skate blade";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Skateblade-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

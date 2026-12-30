@@ -1,0 +1,8 @@
+/* Momo Signature from Multiport Fonts (https://fontfiles.multiportllc.com/momo-signature.html). See that page for its license. */
+@font-face {
+  font-family: "Momo Signature";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MomoSignature-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

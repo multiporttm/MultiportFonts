@@ -1,0 +1,8 @@
+/* Martian Mono from Multiport Fonts (https://fontfiles.multiportllc.com/martian-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Martian Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MartianMono-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* M PLUS 1 Code LIG from Multiport Fonts (https://fontfiles.multiportllc.com/m-plus-1-code-lig.html). See that page for its license. */
+@font-face {
+  font-family: "M PLUS 1 Code LIG";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MPLUS1CodeLIG-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}

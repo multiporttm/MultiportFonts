@@ -1,0 +1,57 @@
+/* iA Writer Duo from Multiport Fonts (https://fontfiles.multiportllc.com/ia-writer-duo.html). See that page for its license. */
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/iAWriterDuo-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

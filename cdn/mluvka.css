@@ -1,0 +1,8 @@
+/* Mluvka from Multiport Fonts (https://fontfiles.multiportllc.com/mluvka.html). See that page for its license. */
+@font-face {
+  font-family: "Mluvka";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Mluvka-Variable.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}

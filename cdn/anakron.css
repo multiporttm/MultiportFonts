@@ -1,0 +1,8 @@
+/* ANAKRON from Multiport Fonts (https://fontfiles.multiportllc.com/anakron.html). See that page for its license. */
+@font-face {
+  font-family: "ANAKRON";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ANAKRON-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

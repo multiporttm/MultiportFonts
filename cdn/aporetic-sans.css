@@ -1,0 +1,29 @@
+/* Aporetic Sans from Multiport Fonts (https://fontfiles.multiportllc.com/aporetic-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Aporetic Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AporeticSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aporetic Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AporeticSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aporetic Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AporeticSans-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aporetic Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AporeticSans-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

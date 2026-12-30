@@ -1,0 +1,8 @@
+/* 26F Galaxy Hebrew from Multiport Fonts (https://fontfiles.multiportllc.com/26f-galaxy-hebrew.html). See that page for its license. */
+@font-face {
+  font-family: "26F Galaxy Hebrew";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/26FGalaxyHebrew-Variable.ttf") format("truetype");
+  font-weight: 50 300;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,64 @@
+/* Overused Grotesk from Multiport Fonts (https://fontfiles.multiportllc.com/overused-grotesk.html). See that page for its license. */
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-350.ttf") format("truetype");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OverusedGrotesk-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

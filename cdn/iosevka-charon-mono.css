@@ -1,0 +1,57 @@
+/* Iosevka Charon Mono from Multiport Fonts (https://fontfiles.multiportllc.com/iosevka-charon-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaCharonMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

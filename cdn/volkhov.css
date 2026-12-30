@@ -1,0 +1,29 @@
+/* Volkhov from Multiport Fonts (https://fontfiles.multiportllc.com/volkhov.html). See that page for its license. */
+@font-face {
+  font-family: "Volkhov";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Volkhov-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Volkhov";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Volkhov-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Volkhov";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Volkhov-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Volkhov";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Volkhov-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

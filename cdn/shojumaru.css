@@ -1,0 +1,8 @@
+/* Shojumaru from Multiport Fonts (https://fontfiles.multiportllc.com/shojumaru.html). See that page for its license. */
+@font-face {
+  font-family: "Shojumaru";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Shojumaru-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Aldot from Multiport Fonts (https://fontfiles.multiportllc.com/aldot.html). See that page for its license. */
+@font-face {
+  font-family: "Aldot";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aldot-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aldot";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aldot-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

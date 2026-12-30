@@ -1,0 +1,8 @@
+/* Akt from Multiport Fonts (https://fontfiles.multiportllc.com/akt.html). See that page for its license. */
+@font-face {
+  font-family: "Akt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Akt-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

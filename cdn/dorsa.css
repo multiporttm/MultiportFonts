@@ -1,0 +1,8 @@
+/* Dorsa from Multiport Fonts (https://fontfiles.multiportllc.com/dorsa.html). See that page for its license. */
+@font-face {
+  font-family: "Dorsa";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dorsa-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

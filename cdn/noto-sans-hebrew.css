@@ -1,0 +1,8 @@
+/* Noto Sans Hebrew from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-hebrew.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Hebrew";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansHebrew-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,22 @@
+/* Ostsatz Gravur from Multiport Fonts (https://fontfiles.multiportllc.com/ostsatz-gravur.html). See that page for its license. */
+@font-face {
+  font-family: "Ostsatz Gravur";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzGravur-Breit.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ostsatz Gravur";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzGravur-Eng.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ostsatz Gravur";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzGravur-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

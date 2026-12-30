@@ -1,0 +1,8 @@
+/* Doulos SIL from Multiport Fonts (https://fontfiles.multiportllc.com/doulos-sil.html). See that page for its license. */
+@font-face {
+  font-family: "Doulos SIL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DoulosSIL-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

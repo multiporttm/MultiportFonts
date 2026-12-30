@@ -1,0 +1,15 @@
+/* C1510 Mono from Multiport Fonts (https://fontfiles.multiportllc.com/c1510-mono.html). See that page for its license. */
+@font-face {
+  font-family: "C1510 Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/C1510Mono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "C1510 Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/C1510Mono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

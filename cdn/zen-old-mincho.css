@@ -1,0 +1,36 @@
+/* Zen Old Mincho from Multiport Fonts (https://fontfiles.multiportllc.com/zen-old-mincho.html). See that page for its license. */
+@font-face {
+  font-family: "Zen Old Mincho";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenOldMincho-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Old Mincho";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenOldMincho-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Old Mincho";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenOldMincho-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Old Mincho";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenOldMincho-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Old Mincho";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenOldMincho-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

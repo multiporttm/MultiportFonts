@@ -1,0 +1,8 @@
+/* Noto Sans Nandinagari from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-nandinagari.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Nandinagari";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansNandinagari-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

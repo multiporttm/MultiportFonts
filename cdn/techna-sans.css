@@ -1,0 +1,8 @@
+/* Techna Sans from Multiport Fonts (https://fontfiles.multiportllc.com/techna-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Techna Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TechnaSans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

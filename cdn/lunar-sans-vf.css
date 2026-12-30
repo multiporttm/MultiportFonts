@@ -1,0 +1,127 @@
+/* Lunar Sans VF from Multiport Fonts (https://fontfiles.multiportllc.com/lunar-sans-vf.html). See that page for its license. */
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lunar Sans VF";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LunarSansVF-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

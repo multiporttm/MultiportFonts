@@ -1,0 +1,8 @@
+/* Noto Sans Yi from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-yi.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Yi";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansYi-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

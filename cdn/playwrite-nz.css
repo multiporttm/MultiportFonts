@@ -1,0 +1,8 @@
+/* Playwrite NZ from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-nz.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite NZ";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteNZ-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

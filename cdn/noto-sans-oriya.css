@@ -1,0 +1,8 @@
+/* Noto Sans Oriya from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-oriya.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Oriya";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansOriya-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

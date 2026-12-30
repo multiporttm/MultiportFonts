@@ -1,0 +1,8 @@
+/* Chelsea Market from Multiport Fonts (https://fontfiles.multiportllc.com/chelsea-market.html). See that page for its license. */
+@font-face {
+  font-family: "Chelsea Market";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChelseaMarket-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

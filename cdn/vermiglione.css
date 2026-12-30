@@ -1,0 +1,85 @@
+/* Vermiglione from Multiport Fonts (https://fontfiles.multiportllc.com/vermiglione.html). See that page for its license. */
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vermiglione";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vermiglione-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

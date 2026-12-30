@@ -1,0 +1,8 @@
+/* Ask Yi Brush from Multiport Fonts (https://fontfiles.multiportllc.com/ask-yi-brush.html). See that page for its license. */
+@font-face {
+  font-family: "Ask Yi Brush";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AskYiBrush-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

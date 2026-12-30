@@ -1,0 +1,8 @@
+/* Child Fun Sans from Multiport Fonts (https://fontfiles.multiportllc.com/child-fun-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Child Fun Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChildFunSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

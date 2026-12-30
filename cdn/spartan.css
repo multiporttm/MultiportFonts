@@ -1,0 +1,64 @@
+/* Spartan from Multiport Fonts (https://fontfiles.multiportllc.com/spartan.html). See that page for its license. */
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spartan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Spartan-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

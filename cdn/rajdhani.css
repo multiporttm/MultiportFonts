@@ -1,0 +1,36 @@
+/* Rajdhani from Multiport Fonts (https://fontfiles.multiportllc.com/rajdhani.html). See that page for its license. */
+@font-face {
+  font-family: "Rajdhani";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rajdhani-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rajdhani-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rajdhani-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rajdhani-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rajdhani-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

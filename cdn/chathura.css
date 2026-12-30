@@ -1,0 +1,36 @@
+/* Chathura from Multiport Fonts (https://fontfiles.multiportllc.com/chathura.html). See that page for its license. */
+@font-face {
+  font-family: "Chathura";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Chathura-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chathura";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Chathura-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chathura";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Chathura-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chathura";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Chathura-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chathura";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Chathura-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

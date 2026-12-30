@@ -1,0 +1,36 @@
+/* LINE Seed Sans TH from Multiport Fonts (https://fontfiles.multiportllc.com/line-seed-sans-th.html). See that page for its license. */
+@font-face {
+  font-family: "LINE Seed Sans TH";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansTH-250.ttf") format("truetype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans TH";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansTH-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans TH";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansTH-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans TH";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansTH-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LINE Seed Sans TH";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LINESeedSansTH-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

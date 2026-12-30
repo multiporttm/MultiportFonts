@@ -1,0 +1,29 @@
+/* Noctilucenta from Multiport Fonts (https://fontfiles.multiportllc.com/noctilucenta.html). See that page for its license. */
+@font-face {
+  font-family: "Noctilucenta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Noctilucenta-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noctilucenta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Noctilucenta-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noctilucenta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Noctilucenta-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noctilucenta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Noctilucenta-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

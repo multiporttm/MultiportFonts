@@ -1,0 +1,15 @@
+/* Playwrite GB S Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-gb-s-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite GB S Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteGBSGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playwrite GB S Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteGBSGuides-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

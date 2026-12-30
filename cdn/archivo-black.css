@@ -1,0 +1,8 @@
+/* Archivo Black from Multiport Fonts (https://fontfiles.multiportllc.com/archivo-black.html). See that page for its license. */
+@font-face {
+  font-family: "Archivo Black";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArchivoBlack-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

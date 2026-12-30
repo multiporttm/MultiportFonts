@@ -1,0 +1,8 @@
+/* Atomic Age from Multiport Fonts (https://fontfiles.multiportllc.com/atomic-age.html). See that page for its license. */
+@font-face {
+  font-family: "Atomic Age";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AtomicAge-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

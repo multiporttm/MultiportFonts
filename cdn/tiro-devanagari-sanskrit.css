@@ -1,0 +1,15 @@
+/* Tiro Devanagari Sanskrit from Multiport Fonts (https://fontfiles.multiportllc.com/tiro-devanagari-sanskrit.html). See that page for its license. */
+@font-face {
+  font-family: "Tiro Devanagari Sanskrit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TiroDevanagariSanskrit-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tiro Devanagari Sanskrit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TiroDevanagariSanskrit-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

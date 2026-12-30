@@ -1,0 +1,36 @@
+/* Remedy Sans from Multiport Fonts (https://fontfiles.multiportllc.com/remedy-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Remedy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RemedySans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Remedy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RemedySans-350.ttf") format("truetype");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Remedy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RemedySans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Remedy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RemedySans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Remedy Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RemedySans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

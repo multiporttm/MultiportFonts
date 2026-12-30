@@ -1,0 +1,29 @@
+/* Lisin Cadre from Multiport Fonts (https://fontfiles.multiportllc.com/lisin-cadre.html). See that page for its license. */
+@font-face {
+  font-family: "Lisin Cadre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinCadre-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lisin Cadre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinCadre-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lisin Cadre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinCadre-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lisin Cadre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinCadre-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Jacquard 24 Charted from Multiport Fonts (https://fontfiles.multiportllc.com/jacquard-24-charted.html). See that page for its license. */
+@font-face {
+  font-family: "Jacquard 24 Charted";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Jacquard24Charted-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

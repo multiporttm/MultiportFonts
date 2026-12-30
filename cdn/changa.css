@@ -1,0 +1,8 @@
+/* Changa from Multiport Fonts (https://fontfiles.multiportllc.com/changa.html). See that page for its license. */
+@font-face {
+  font-family: "Changa";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Changa-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}

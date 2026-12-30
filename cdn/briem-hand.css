@@ -1,0 +1,64 @@
+/* Briem Hand from Multiport Fonts (https://fontfiles.multiportllc.com/briem-hand.html). See that page for its license. */
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Briem Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BriemHand-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

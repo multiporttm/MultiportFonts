@@ -1,0 +1,8 @@
+/* Axis Study Text from Multiport Fonts (https://fontfiles.multiportllc.com/axis-study-text.html). See that page for its license. */
+@font-face {
+  font-family: "Axis Study Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AxisStudyText-Variable.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}

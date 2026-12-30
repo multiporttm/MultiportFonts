@@ -1,0 +1,8 @@
+/* Baloo Thambi 2 from Multiport Fonts (https://fontfiles.multiportllc.com/baloo-thambi-2.html). See that page for its license. */
+@font-face {
+  font-family: "Baloo Thambi 2";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BalooThambi2-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Black Han Sans from Multiport Fonts (https://fontfiles.multiportllc.com/black-han-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Black Han Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BlackHanSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* CMU Sans Serif Demi Condensed from Multiport Fonts (https://fontfiles.multiportllc.com/cmu-sans-serif-demi-condensed.html). See that page for its license. */
+@font-face {
+  font-family: "CMU Sans Serif Demi Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUSansSerifDemiCondensed-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

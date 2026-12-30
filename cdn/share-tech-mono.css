@@ -1,0 +1,8 @@
+/* Share Tech Mono from Multiport Fonts (https://fontfiles.multiportllc.com/share-tech-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Share Tech Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShareTechMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

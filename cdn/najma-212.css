@@ -1,0 +1,8 @@
+/* Najma 212 from Multiport Fonts (https://fontfiles.multiportllc.com/najma-212.html). See that page for its license. */
+@font-face {
+  font-family: "Najma 212";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Najma212-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

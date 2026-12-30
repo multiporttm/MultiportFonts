@@ -1,0 +1,8 @@
+/* CMU Serif Upright Italic from Multiport Fonts (https://fontfiles.multiportllc.com/cmu-serif-upright-italic.html). See that page for its license. */
+@font-face {
+  font-family: "CMU Serif Upright Italic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUSerifUprightItalic-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}

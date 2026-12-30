@@ -1,0 +1,8 @@
+/* RapidArrows from Multiport Fonts (https://fontfiles.multiportllc.com/rapidarrows.html). See that page for its license. */
+@font-face {
+  font-family: "RapidArrows";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RapidArrows-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

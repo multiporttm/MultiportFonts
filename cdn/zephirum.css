@@ -1,0 +1,8 @@
+/* Zephirum from Multiport Fonts (https://fontfiles.multiportllc.com/zephirum.html). See that page for its license. */
+@font-face {
+  font-family: "Zephirum";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Zephirum-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Gabarito from Multiport Fonts (https://fontfiles.multiportllc.com/gabarito.html). See that page for its license. */
+@font-face {
+  font-family: "Gabarito";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gabarito-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}

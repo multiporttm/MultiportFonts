@@ -1,0 +1,8 @@
+/* Merge One from Multiport Fonts (https://fontfiles.multiportllc.com/merge-one.html). See that page for its license. */
+@font-face {
+  font-family: "Merge One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MergeOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

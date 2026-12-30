@@ -1,0 +1,8 @@
+/* Arima from Multiport Fonts (https://fontfiles.multiportllc.com/arima.html). See that page for its license. */
+@font-face {
+  font-family: "Arima";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Arima-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}

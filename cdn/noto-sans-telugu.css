@@ -1,0 +1,8 @@
+/* Noto Sans Telugu from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-telugu.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Telugu";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansTelugu-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

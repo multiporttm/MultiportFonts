@@ -1,0 +1,15 @@
+/* Ferrum Trio from Multiport Fonts (https://fontfiles.multiportllc.com/ferrum-trio.html). See that page for its license. */
+@font-face {
+  font-family: "Ferrum Trio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FerrumTrio-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ferrum Trio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FerrumTrio-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Nunito Sans from Multiport Fonts (https://fontfiles.multiportllc.com/nunito-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NunitoSans-Variable.ttf") format("truetype");
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NunitoSans-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 1000;
+  font-style: italic;
+  font-display: swap;
+}

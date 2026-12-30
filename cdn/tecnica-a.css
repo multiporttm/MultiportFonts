@@ -1,0 +1,43 @@
+/* Tecnica A from Multiport Fonts (https://fontfiles.multiportllc.com/tecnica-a.html). See that page for its license. */
+@font-face {
+  font-family: "Tecnica A";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TecnicaA-53.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tecnica A";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TecnicaA-53Scan.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tecnica A";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TecnicaA-55.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tecnica A";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TecnicaA-55Scan.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tecnica A";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TecnicaA-Fixed.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tecnica A";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TecnicaA-FixedScan.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

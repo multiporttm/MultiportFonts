@@ -1,0 +1,43 @@
+/* Playfair Display SC from Multiport Fonts (https://fontfiles.multiportllc.com/playfair-display-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Playfair Display SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlayfairDisplaySC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlayfairDisplaySC-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlayfairDisplaySC-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlayfairDisplaySC-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlayfairDisplaySC-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlayfairDisplaySC-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

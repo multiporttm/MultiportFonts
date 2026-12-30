@@ -1,0 +1,8 @@
+/* Daritdol from Multiport Fonts (https://fontfiles.multiportllc.com/daritdol.html). See that page for its license. */
+@font-face {
+  font-family: "Daritdol";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Daritdol-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

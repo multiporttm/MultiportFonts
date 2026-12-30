@@ -1,0 +1,15 @@
+/* Plus Jakarta Sans from Multiport Fonts (https://fontfiles.multiportllc.com/plus-jakarta-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlusJakartaSans-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlusJakartaSans-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}

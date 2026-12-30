@@ -1,0 +1,8 @@
+/* Kavoon from Multiport Fonts (https://fontfiles.multiportllc.com/kavoon.html). See that page for its license. */
+@font-face {
+  font-family: "Kavoon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kavoon-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* DSEG7 SEGG CHAN from Multiport Fonts (https://fontfiles.multiportllc.com/dseg7-segg-chan.html). See that page for its license. */
+@font-face {
+  font-family: "DSEG7 SEGG CHAN";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DSEG7SEGGCHAN-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

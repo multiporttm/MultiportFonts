@@ -1,0 +1,15 @@
+/* Victor Mono from Multiport Fonts (https://fontfiles.multiportllc.com/victor-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Victor Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VictorMono-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Victor Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VictorMono-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: italic;
+  font-display: swap;
+}

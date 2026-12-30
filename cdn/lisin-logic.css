@@ -1,0 +1,29 @@
+/* Lisin Logic from Multiport Fonts (https://fontfiles.multiportllc.com/lisin-logic.html). See that page for its license. */
+@font-face {
+  font-family: "Lisin Logic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinLogic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lisin Logic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinLogic-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lisin Logic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinLogic-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lisin Logic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LisinLogic-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

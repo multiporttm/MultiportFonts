@@ -1,0 +1,8 @@
+/* Oraksil from Multiport Fonts (https://fontfiles.multiportllc.com/oraksil.html). See that page for its license. */
+@font-face {
+  font-family: "Oraksil";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Oraksil-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

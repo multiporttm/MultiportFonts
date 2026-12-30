@@ -1,0 +1,8 @@
+/* KJV1611 from Multiport Fonts (https://fontfiles.multiportllc.com/kjv1611.html). See that page for its license. */
+@font-face {
+  font-family: "KJV1611";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KJV1611-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

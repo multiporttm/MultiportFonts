@@ -1,0 +1,8 @@
+/* UnifrakturMaguntia from Multiport Fonts (https://fontfiles.multiportllc.com/unifrakturmaguntia.html). See that page for its license. */
+@font-face {
+  font-family: "UnifrakturMaguntia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/UnifrakturMaguntia-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

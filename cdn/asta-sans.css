@@ -1,0 +1,8 @@
+/* Asta Sans from Multiport Fonts (https://fontfiles.multiportllc.com/asta-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Asta Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AstaSans-Variable.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}

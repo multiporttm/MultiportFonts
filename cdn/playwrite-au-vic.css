@@ -1,0 +1,8 @@
+/* Playwrite AU VIC from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-au-vic.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite AU VIC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteAUVIC-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

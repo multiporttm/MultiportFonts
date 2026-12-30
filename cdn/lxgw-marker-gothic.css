@@ -1,0 +1,8 @@
+/* LXGW Marker Gothic from Multiport Fonts (https://fontfiles.multiportllc.com/lxgw-marker-gothic.html). See that page for its license. */
+@font-face {
+  font-family: "LXGW Marker Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LXGWMarkerGothic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

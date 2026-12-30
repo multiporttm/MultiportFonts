@@ -1,0 +1,8 @@
+/* Miyuscules from Multiport Fonts (https://fontfiles.multiportllc.com/miyuscules.html). See that page for its license. */
+@font-face {
+  font-family: "Miyuscules";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Miyuscules-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

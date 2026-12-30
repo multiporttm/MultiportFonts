@@ -1,0 +1,15 @@
+/* Klee One from Multiport Fonts (https://fontfiles.multiportllc.com/klee-one.html). See that page for its license. */
+@font-face {
+  font-family: "Klee One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KleeOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Klee One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KleeOne-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

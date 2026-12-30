@@ -1,0 +1,127 @@
+/* Kanit from Multiport Fonts (https://fontfiles.multiportllc.com/kanit.html). See that page for its license. */
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kanit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kanit-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Apsara from Multiport Fonts (https://fontfiles.multiportllc.com/apsara.html). See that page for its license. */
+@font-face {
+  font-family: "Apsara";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Apsara-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

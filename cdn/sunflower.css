@@ -1,0 +1,22 @@
+/* Sunflower from Multiport Fonts (https://fontfiles.multiportllc.com/sunflower.html). See that page for its license. */
+@font-face {
+  font-family: "Sunflower";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Sunflower-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sunflower";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Sunflower-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sunflower";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Sunflower-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

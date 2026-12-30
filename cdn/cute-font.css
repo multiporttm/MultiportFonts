@@ -1,0 +1,8 @@
+/* Cute Font from Multiport Fonts (https://fontfiles.multiportllc.com/cute-font.html). See that page for its license. */
+@font-face {
+  font-family: "Cute Font";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CuteFont-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

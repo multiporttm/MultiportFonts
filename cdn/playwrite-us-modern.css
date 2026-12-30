@@ -1,0 +1,8 @@
+/* Playwrite US Modern from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-us-modern.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite US Modern";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteUSModern-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

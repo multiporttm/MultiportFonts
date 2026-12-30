@@ -1,0 +1,8 @@
+/* 40 Yaks from Multiport Fonts (https://fontfiles.multiportllc.com/40-yaks.html). See that page for its license. */
+@font-face {
+  font-family: "40 Yaks";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/40Yaks-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

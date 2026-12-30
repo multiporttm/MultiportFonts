@@ -1,0 +1,15 @@
+/* Saguna Mono from Multiport Fonts (https://fontfiles.multiportllc.com/saguna-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Saguna Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SagunaMono-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saguna Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SagunaMono-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}

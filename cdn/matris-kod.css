@@ -1,0 +1,8 @@
+/* Matris Kod from Multiport Fonts (https://fontfiles.multiportllc.com/matris-kod.html). See that page for its license. */
+@font-face {
+  font-family: "Matris Kod";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MatrisKod-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

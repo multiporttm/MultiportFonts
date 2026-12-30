@@ -1,0 +1,127 @@
+/* Geist Sans from Multiport Fonts (https://fontfiles.multiportllc.com/geist-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GeistSans-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

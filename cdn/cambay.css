@@ -1,0 +1,29 @@
+/* Cambay from Multiport Fonts (https://fontfiles.multiportllc.com/cambay.html). See that page for its license. */
+@font-face {
+  font-family: "Cambay";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cambay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cambay";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cambay-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cambay";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cambay-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cambay";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cambay-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,113 @@
+/* Asap Condensed from Multiport Fonts (https://fontfiles.multiportllc.com/asap-condensed.html). See that page for its license. */
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Condensed";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapCondensed-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

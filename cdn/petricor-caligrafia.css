@@ -1,0 +1,8 @@
+/* Petricor Caligrafia from Multiport Fonts (https://fontfiles.multiportllc.com/petricor-caligrafia.html). See that page for its license. */
+@font-face {
+  font-family: "Petricor Caligrafia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PetricorCaligrafia-Variable.ttf") format("truetype");
+  font-weight: 100 600;
+  font-style: normal;
+  font-display: swap;
+}

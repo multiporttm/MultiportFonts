@@ -1,0 +1,22 @@
+/* Cardboard Colin from Multiport Fonts (https://fontfiles.multiportllc.com/cardboard-colin.html). See that page for its license. */
+@font-face {
+  font-family: "Cardboard Colin";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CardboardColin-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cardboard Colin";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CardboardColin-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cardboard Colin";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CardboardColin-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

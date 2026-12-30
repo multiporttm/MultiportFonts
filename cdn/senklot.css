@@ -1,0 +1,15 @@
+/* Senklot from Multiport Fonts (https://fontfiles.multiportllc.com/senklot.html). See that page for its license. */
+@font-face {
+  font-family: "Senklot";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Senklot-Variable.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Senklot";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Senklot-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: italic;
+  font-display: swap;
+}

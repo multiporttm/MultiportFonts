@@ -1,0 +1,8 @@
+/* Noto Sans SC from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansSC-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

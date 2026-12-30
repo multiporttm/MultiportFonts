@@ -1,0 +1,127 @@
+/* Iosevka SS13 from Multiport Fonts (https://fontfiles.multiportllc.com/iosevka-ss13.html). See that page for its license. */
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka SS13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IosevkaSS13-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

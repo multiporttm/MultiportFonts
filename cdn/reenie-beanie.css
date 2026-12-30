@@ -1,0 +1,8 @@
+/* Reenie Beanie from Multiport Fonts (https://fontfiles.multiportllc.com/reenie-beanie.html). See that page for its license. */
+@font-face {
+  font-family: "Reenie Beanie";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ReenieBeanie.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,64 @@
+/* Noto Sans Devanagari UI from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-devanagari-ui.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Devanagari UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDevanagariUI-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

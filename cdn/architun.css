@@ -1,0 +1,8 @@
+/* Architun from Multiport Fonts (https://fontfiles.multiportllc.com/architun.html). See that page for its license. */
+@font-face {
+  font-family: "Architun";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Architun-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

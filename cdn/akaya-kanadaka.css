@@ -1,0 +1,8 @@
+/* Akaya Kanadaka from Multiport Fonts (https://fontfiles.multiportllc.com/akaya-kanadaka.html). See that page for its license. */
+@font-face {
+  font-family: "Akaya Kanadaka";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AkayaKanadaka-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

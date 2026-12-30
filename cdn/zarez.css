@@ -1,0 +1,8 @@
+/* Zarez from Multiport Fonts (https://fontfiles.multiportllc.com/zarez.html). See that page for its license. */
+@font-face {
+  font-family: "Zarez";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Zarez-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}

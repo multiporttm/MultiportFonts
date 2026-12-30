@@ -1,0 +1,8 @@
+/* Funever Sans Display from Multiport Fonts (https://fontfiles.multiportllc.com/funever-sans-display.html). See that page for its license. */
+@font-face {
+  font-family: "Funever Sans Display";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FuneverSansDisplay-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

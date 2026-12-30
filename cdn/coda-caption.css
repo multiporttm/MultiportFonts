@@ -1,0 +1,8 @@
+/* Coda Caption from Multiport Fonts (https://fontfiles.multiportllc.com/coda-caption.html). See that page for its license. */
+@font-face {
+  font-family: "Coda Caption";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CodaCaption-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

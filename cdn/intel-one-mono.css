@@ -1,0 +1,85 @@
+/* Intel One Mono from Multiport Fonts (https://fontfiles.multiportllc.com/intel-one-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-Light.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-Regular.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-Medium.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-SemiBold.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-Bold.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-LightItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-Italic.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-MediumItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-SemiBoldItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IntelOneMono-BoldItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Playwrite MX Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-mx-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite MX Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteMXGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

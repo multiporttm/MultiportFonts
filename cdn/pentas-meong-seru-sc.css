@@ -1,0 +1,8 @@
+/* Pentas Meong Seru SC from Multiport Fonts (https://fontfiles.multiportllc.com/pentas-meong-seru-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Pentas Meong Seru SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PentasMeongSeruSC-Variable.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}

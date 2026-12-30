@@ -1,0 +1,36 @@
+/* Coddy Round from Multiport Fonts (https://fontfiles.multiportllc.com/coddy-round.html). See that page for its license. */
+@font-face {
+  font-family: "Coddy Round";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CoddyRound-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Coddy Round";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CoddyRound-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Coddy Round";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CoddyRound-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Coddy Round";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CoddyRound-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Coddy Round";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CoddyRound-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Konkhmer Sleokchher from Multiport Fonts (https://fontfiles.multiportllc.com/konkhmer-sleokchher.html). See that page for its license. */
+@font-face {
+  font-family: "Konkhmer Sleokchher";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KonkhmerSleokchher-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

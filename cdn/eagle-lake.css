@@ -1,0 +1,8 @@
+/* Eagle Lake from Multiport Fonts (https://fontfiles.multiportllc.com/eagle-lake.html). See that page for its license. */
+@font-face {
+  font-family: "Eagle Lake";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EagleLake-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

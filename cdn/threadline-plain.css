@@ -1,0 +1,8 @@
+/* Threadline Plain from Multiport Fonts (https://fontfiles.multiportllc.com/threadline-plain.html). See that page for its license. */
+@font-face {
+  font-family: "Threadline Plain";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ThreadlinePlain-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

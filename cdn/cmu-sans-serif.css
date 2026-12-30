@@ -1,0 +1,29 @@
+/* CMU Sans Serif from Multiport Fonts (https://fontfiles.multiportllc.com/cmu-sans-serif.html). See that page for its license. */
+@font-face {
+  font-family: "CMU Sans Serif";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUSansSerif-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Sans Serif";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUSansSerif-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Sans Serif";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUSansSerif-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Sans Serif";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUSansSerif-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

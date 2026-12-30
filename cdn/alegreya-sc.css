@@ -1,0 +1,71 @@
+/* Alegreya SC from Multiport Fonts (https://fontfiles.multiportllc.com/alegreya-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSC-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

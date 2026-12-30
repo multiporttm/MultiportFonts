@@ -1,0 +1,8 @@
+/* Blade rounded from Multiport Fonts (https://fontfiles.multiportllc.com/blade-rounded.html). See that page for its license. */
+@font-face {
+  font-family: "Blade rounded";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bladerounded-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

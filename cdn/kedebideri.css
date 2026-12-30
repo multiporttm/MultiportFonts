@@ -1,0 +1,43 @@
+/* Kedebideri from Multiport Fonts (https://fontfiles.multiportllc.com/kedebideri.html). See that page for its license. */
+@font-face {
+  font-family: "Kedebideri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kedebideri-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kedebideri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kedebideri-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kedebideri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kedebideri-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kedebideri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kedebideri-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kedebideri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kedebideri-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kedebideri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Kedebideri-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

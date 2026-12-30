@@ -1,0 +1,15 @@
+/* Elsie Swash Caps from Multiport Fonts (https://fontfiles.multiportllc.com/elsie-swash-caps.html). See that page for its license. */
+@font-face {
+  font-family: "Elsie Swash Caps";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ElsieSwashCaps-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Elsie Swash Caps";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ElsieSwashCaps-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

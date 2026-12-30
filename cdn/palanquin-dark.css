@@ -1,0 +1,29 @@
+/* Palanquin Dark from Multiport Fonts (https://fontfiles.multiportllc.com/palanquin-dark.html). See that page for its license. */
+@font-face {
+  font-family: "Palanquin Dark";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PalanquinDark-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Palanquin Dark";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PalanquinDark-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Palanquin Dark";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PalanquinDark-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Palanquin Dark";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PalanquinDark-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

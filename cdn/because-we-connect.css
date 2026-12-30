@@ -1,0 +1,8 @@
+/* Because We Connect from Multiport Fonts (https://fontfiles.multiportllc.com/because-we-connect.html). See that page for its license. */
+@font-face {
+  font-family: "Because We Connect";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BecauseWeConnect-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

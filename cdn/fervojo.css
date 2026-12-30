@@ -1,0 +1,43 @@
+/* Fervojo from Multiport Fonts (https://fontfiles.multiportllc.com/fervojo.html). See that page for its license. */
+@font-face {
+  font-family: "Fervojo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Fervojo-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fervojo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Fervojo-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fervojo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Fervojo-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fervojo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Fervojo-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fervojo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Fervojo-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fervojo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Fervojo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

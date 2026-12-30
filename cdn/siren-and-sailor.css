@@ -1,0 +1,8 @@
+/* Siren and Sailor from Multiport Fonts (https://fontfiles.multiportllc.com/siren-and-sailor.html). See that page for its license. */
+@font-face {
+  font-family: "Siren and Sailor";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SirenandSailor-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

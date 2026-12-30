@@ -1,0 +1,8 @@
+/* Londrina Shadow from Multiport Fonts (https://fontfiles.multiportllc.com/londrina-shadow.html). See that page for its license. */
+@font-face {
+  font-family: "Londrina Shadow";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LondrinaShadow-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

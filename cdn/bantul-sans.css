@@ -1,0 +1,8 @@
+/* Bantul Sans from Multiport Fonts (https://fontfiles.multiportllc.com/bantul-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Bantul Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BantulSans-Variable.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}

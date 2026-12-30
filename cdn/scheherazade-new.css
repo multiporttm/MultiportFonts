@@ -1,0 +1,29 @@
+/* Scheherazade New from Multiport Fonts (https://fontfiles.multiportllc.com/scheherazade-new.html). See that page for its license. */
+@font-face {
+  font-family: "Scheherazade New";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ScheherazadeNew-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Scheherazade New";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ScheherazadeNew-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Scheherazade New";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ScheherazadeNew-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Scheherazade New";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ScheherazadeNew-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

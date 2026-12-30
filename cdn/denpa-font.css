@@ -1,0 +1,8 @@
+/* Denpa Font from Multiport Fonts (https://fontfiles.multiportllc.com/denpa-font.html). See that page for its license. */
+@font-face {
+  font-family: "Denpa Font";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DenpaFont-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

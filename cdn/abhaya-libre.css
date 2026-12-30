@@ -1,0 +1,36 @@
+/* Abhaya Libre from Multiport Fonts (https://fontfiles.multiportllc.com/abhaya-libre.html). See that page for its license. */
+@font-face {
+  font-family: "Abhaya Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AbhayaLibre-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Abhaya Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AbhayaLibre-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Abhaya Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AbhayaLibre-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Abhaya Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AbhayaLibre-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Abhaya Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AbhayaLibre-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

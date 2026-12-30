@@ -1,0 +1,8 @@
+/* Noto Sans Avestan from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-avestan.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Avestan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansAvestan-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

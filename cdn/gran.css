@@ -1,0 +1,57 @@
+/* Gran from Multiport Fonts (https://fontfiles.multiportllc.com/gran.html). See that page for its license. */
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gran";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Gran-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

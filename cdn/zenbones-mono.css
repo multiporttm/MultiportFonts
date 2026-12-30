@@ -1,0 +1,127 @@
+/* Zenbones Mono from Multiport Fonts (https://fontfiles.multiportllc.com/zenbones-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zenbones Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZenbonesMono-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

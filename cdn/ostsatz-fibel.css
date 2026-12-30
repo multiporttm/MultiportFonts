@@ -1,0 +1,8 @@
+/* Ostsatz Fibel from Multiport Fonts (https://fontfiles.multiportllc.com/ostsatz-fibel.html). See that page for its license. */
+@font-face {
+  font-family: "Ostsatz Fibel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzFibel-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

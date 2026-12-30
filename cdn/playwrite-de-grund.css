@@ -1,0 +1,8 @@
+/* Playwrite DE Grund from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-de-grund.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite DE Grund";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteDEGrund-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

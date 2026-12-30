@@ -1,0 +1,85 @@
+/* Wix Madefor Text from Multiport Fonts (https://fontfiles.multiportllc.com/wix-madefor-text.html). See that page for its license. */
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-Regular.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-Medium.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-SemiBold.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-Bold.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-ExtraBold.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-Italic.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-MediumItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-SemiBoldItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-BoldItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wix Madefor Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WixMadeforText-ExtraBoldItalic.ttf-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}

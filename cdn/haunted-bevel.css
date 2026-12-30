@@ -1,0 +1,57 @@
+/* Haunted Bevel from Multiport Fonts (https://fontfiles.multiportllc.com/haunted-bevel.html). See that page for its license. */
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Haunted Bevel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HauntedBevel-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Grenze Gotisch from Multiport Fonts (https://fontfiles.multiportllc.com/grenze-gotisch.html). See that page for its license. */
+@font-face {
+  font-family: "Grenze Gotisch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GrenzeGotisch-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

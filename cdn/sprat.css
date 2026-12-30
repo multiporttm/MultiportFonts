@@ -1,0 +1,8 @@
+/* Sprat from Multiport Fonts (https://fontfiles.multiportllc.com/sprat.html). See that page for its license. */
+@font-face {
+  font-family: "Sprat";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Sprat-Variable.ttf") format("truetype");
+  font-weight: 10 200;
+  font-style: normal;
+  font-display: swap;
+}

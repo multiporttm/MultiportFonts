@@ -1,0 +1,8 @@
+/* Rubik Vinyl from Multiport Fonts (https://fontfiles.multiportllc.com/rubik-vinyl.html). See that page for its license. */
+@font-face {
+  font-family: "Rubik Vinyl";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RubikVinyl-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

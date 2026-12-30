@@ -1,0 +1,8 @@
+/* Ruslan Display from Multiport Fonts (https://fontfiles.multiportllc.com/ruslan-display.html). See that page for its license. */
+@font-face {
+  font-family: "Ruslan Display";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RuslanDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

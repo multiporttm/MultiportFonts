@@ -1,0 +1,36 @@
+/* Hind Siliguri from Multiport Fonts (https://fontfiles.multiportllc.com/hind-siliguri.html). See that page for its license. */
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindSiliguri-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindSiliguri-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindSiliguri-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindSiliguri-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindSiliguri-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

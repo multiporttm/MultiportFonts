@@ -1,0 +1,8 @@
+/* Nova Flat from Multiport Fonts (https://fontfiles.multiportllc.com/nova-flat.html). See that page for its license. */
+@font-face {
+  font-family: "Nova Flat";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NovaFlat.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

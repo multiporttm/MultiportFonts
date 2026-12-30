@@ -1,0 +1,8 @@
+/* Grotesk from Multiport Fonts (https://fontfiles.multiportllc.com/grotesk.html). See that page for its license. */
+@font-face {
+  font-family: "Grotesk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Grotesk-Variable.ttf") format("truetype");
+  font-weight: 120 600;
+  font-style: normal;
+  font-display: swap;
+}

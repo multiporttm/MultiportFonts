@@ -1,0 +1,29 @@
+/* Edu QLD Hand from Multiport Fonts (https://fontfiles.multiportllc.com/edu-qld-hand.html). See that page for its license. */
+@font-face {
+  font-family: "Edu QLD Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduQLDHand-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Edu QLD Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduQLDHand-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Edu QLD Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduQLDHand-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Edu QLD Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EduQLDHand-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

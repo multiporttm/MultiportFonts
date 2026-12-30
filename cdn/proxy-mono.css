@@ -1,0 +1,8 @@
+/* Proxy Mono from Multiport Fonts (https://fontfiles.multiportllc.com/proxy-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Proxy Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ProxyMono-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* eldur from Multiport Fonts (https://fontfiles.multiportllc.com/eldur.html). See that page for its license. */
+@font-face {
+  font-family: "eldur";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Eldur-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

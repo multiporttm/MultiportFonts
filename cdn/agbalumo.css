@@ -1,0 +1,8 @@
+/* Agbalumo from Multiport Fonts (https://fontfiles.multiportllc.com/agbalumo.html). See that page for its license. */
+@font-face {
+  font-family: "Agbalumo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Agbalumo-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

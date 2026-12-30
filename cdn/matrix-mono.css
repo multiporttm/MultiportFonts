@@ -1,0 +1,8 @@
+/* Matrix Mono from Multiport Fonts (https://fontfiles.multiportllc.com/matrix-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Matrix Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MatrixMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

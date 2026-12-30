@@ -1,0 +1,8 @@
+/* Black Ops One from Multiport Fonts (https://fontfiles.multiportllc.com/black-ops-one.html). See that page for its license. */
+@font-face {
+  font-family: "Black Ops One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BlackOpsOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

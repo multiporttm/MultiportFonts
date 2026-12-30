@@ -1,0 +1,8 @@
+/* Sotdae from Multiport Fonts (https://fontfiles.multiportllc.com/sotdae.html). See that page for its license. */
+@font-face {
+  font-family: "Sotdae";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Sotdae-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

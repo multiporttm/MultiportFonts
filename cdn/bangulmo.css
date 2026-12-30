@@ -1,0 +1,8 @@
+/* Bangulmo from Multiport Fonts (https://fontfiles.multiportllc.com/bangulmo.html). See that page for its license. */
+@font-face {
+  font-family: "Bangulmo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bangulmo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

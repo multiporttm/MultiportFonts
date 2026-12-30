@@ -1,0 +1,8 @@
+/* KN Yuanmo SC from Multiport Fonts (https://fontfiles.multiportllc.com/kn-yuanmo-sc.html). See that page for its license. */
+@font-face {
+  font-family: "KN Yuanmo SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KNYuanmoSC-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

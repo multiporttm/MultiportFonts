@@ -1,0 +1,29 @@
+/* Fantasque Sans Mono from Multiport Fonts (https://fontfiles.multiportllc.com/fantasque-sans-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FantasqueSansMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FantasqueSansMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FantasqueSansMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FantasqueSansMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

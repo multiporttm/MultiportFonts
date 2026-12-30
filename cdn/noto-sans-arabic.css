@@ -1,0 +1,8 @@
+/* Noto Sans Arabic from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-arabic.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansArabic-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

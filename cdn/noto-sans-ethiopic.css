@@ -1,0 +1,8 @@
+/* Noto Sans Ethiopic from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-ethiopic.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Ethiopic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansEthiopic-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

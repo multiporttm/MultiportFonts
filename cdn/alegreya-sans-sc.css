@@ -1,0 +1,99 @@
+/* Alegreya Sans SC from Multiport Fonts (https://fontfiles.multiportllc.com/alegreya-sans-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlegreyaSansSC-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

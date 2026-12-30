@@ -1,0 +1,29 @@
+/* Traveller Sign from Multiport Fonts (https://fontfiles.multiportllc.com/traveller-sign.html). See that page for its license. */
+@font-face {
+  font-family: "Traveller Sign";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TravellerSign-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Traveller Sign";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TravellerSign-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Traveller Sign";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TravellerSign-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Traveller Sign";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TravellerSign-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Epunda Slab from Multiport Fonts (https://fontfiles.multiportllc.com/epunda-slab.html). See that page for its license. */
+@font-face {
+  font-family: "Epunda Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EpundaSlab-Variable.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Epunda Slab";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EpundaSlab-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: italic;
+  font-display: swap;
+}

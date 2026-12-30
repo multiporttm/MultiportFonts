@@ -1,0 +1,22 @@
+/* David Libre from Multiport Fonts (https://fontfiles.multiportllc.com/david-libre.html). See that page for its license. */
+@font-face {
+  font-family: "David Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DavidLibre-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "David Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DavidLibre-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "David Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/DavidLibre-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

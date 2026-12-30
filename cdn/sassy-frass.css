@@ -1,0 +1,8 @@
+/* Sassy Frass from Multiport Fonts (https://fontfiles.multiportllc.com/sassy-frass.html). See that page for its license. */
+@font-face {
+  font-family: "Sassy Frass";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SassyFrass-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

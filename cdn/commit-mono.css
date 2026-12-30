@@ -1,0 +1,29 @@
+/* Commit Mono from Multiport Fonts (https://fontfiles.multiportllc.com/commit-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Commit Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CommitMono-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Commit Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CommitMono-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Commit Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CommitMono-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Commit Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CommitMono-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

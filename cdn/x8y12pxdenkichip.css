@@ -1,0 +1,8 @@
+/* x8y12pxDenkiChip from Multiport Fonts (https://fontfiles.multiportllc.com/x8y12pxdenkichip.html). See that page for its license. */
+@font-face {
+  font-family: "x8y12pxDenkiChip";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/x8y12pxDenkiChip-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

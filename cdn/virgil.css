@@ -1,0 +1,8 @@
+/* Virgil from Multiport Fonts (https://fontfiles.multiportllc.com/virgil.html). See that page for its license. */
+@font-face {
+  font-family: "Virgil";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Virgil-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,92 @@
+/* Dyekon from Multiport Fonts (https://fontfiles.multiportllc.com/dyekon.html). See that page for its license. */
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-CondensedLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-CondensedBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-CondensedBlack.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dyekon";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dyekon-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

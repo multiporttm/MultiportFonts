@@ -1,0 +1,8 @@
+/* BackOut from Multiport Fonts (https://fontfiles.multiportllc.com/backout.html). See that page for its license. */
+@font-face {
+  font-family: "BackOut";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BackOut-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

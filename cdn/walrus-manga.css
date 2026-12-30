@@ -1,0 +1,29 @@
+/* Walrus Manga from Multiport Fonts (https://fontfiles.multiportllc.com/walrus-manga.html). See that page for its license. */
+@font-face {
+  font-family: "Walrus Manga";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WalrusManga-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Walrus Manga";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WalrusManga-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Walrus Manga";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WalrusManga-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Walrus Manga";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/WalrusManga-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

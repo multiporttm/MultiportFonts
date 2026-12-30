@@ -1,0 +1,15 @@
+/* Lumeo Sans from Multiport Fonts (https://fontfiles.multiportllc.com/lumeo-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Lumeo Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LumeoSans-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lumeo Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LumeoSans-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

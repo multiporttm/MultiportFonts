@@ -1,0 +1,8 @@
+/* Khar Bokhar from Multiport Fonts (https://fontfiles.multiportllc.com/khar-bokhar.html). See that page for its license. */
+@font-face {
+  font-family: "Khar Bokhar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KharBokhar-Variable.ttf") format("truetype");
+  font-weight: 300 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,22 @@
+/* Mokkakgi from Multiport Fonts (https://fontfiles.multiportllc.com/mokkakgi.html). See that page for its license. */
+@font-face {
+  font-family: "Mokkakgi";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Mokkakgi-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mokkakgi";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Mokkakgi-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mokkakgi";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Mokkakgi-Stripe.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

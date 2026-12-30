@@ -1,0 +1,8 @@
+/* Ostsatz Konfekt from Multiport Fonts (https://fontfiles.multiportllc.com/ostsatz-konfekt.html). See that page for its license. */
+@font-face {
+  font-family: "Ostsatz Konfekt";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzKonfekt-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Readex Pro from Multiport Fonts (https://fontfiles.multiportllc.com/readex-pro.html). See that page for its license. */
+@font-face {
+  font-family: "Readex Pro";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ReadexPro-Variable.ttf") format("truetype");
+  font-weight: 160 700;
+  font-style: normal;
+  font-display: swap;
+}

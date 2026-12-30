@@ -1,0 +1,8 @@
+/* Sæmuelle Serif Texte from Multiport Fonts (https://fontfiles.multiportllc.com/s-muelle-serif-texte.html). See that page for its license. */
+@font-face {
+  font-family: "Sæmuelle Serif Texte";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SmuelleSerifTexte-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

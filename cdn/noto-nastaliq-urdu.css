@@ -1,0 +1,8 @@
+/* Noto Nastaliq Urdu from Multiport Fonts (https://fontfiles.multiportllc.com/noto-nastaliq-urdu.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoNastaliqUrdu-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

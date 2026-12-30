@@ -1,0 +1,8 @@
+/* Titan One from Multiport Fonts (https://fontfiles.multiportllc.com/titan-one.html). See that page for its license. */
+@font-face {
+  font-family: "Titan One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TitanOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

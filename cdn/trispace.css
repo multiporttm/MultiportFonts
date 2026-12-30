@@ -1,0 +1,8 @@
+/* Trispace from Multiport Fonts (https://fontfiles.multiportllc.com/trispace.html). See that page for its license. */
+@font-face {
+  font-family: "Trispace";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Trispace-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}

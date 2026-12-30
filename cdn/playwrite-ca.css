@@ -1,0 +1,8 @@
+/* Playwrite CA from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-ca.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite CA";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteCA-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

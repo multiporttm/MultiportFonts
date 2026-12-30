@@ -1,0 +1,8 @@
+/* Devadot from Multiport Fonts (https://fontfiles.multiportllc.com/devadot.html). See that page for its license. */
+@font-face {
+  font-family: "Devadot";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Devadot-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Playwrite DK Loopet Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-dk-loopet-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite DK Loopet Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteDKLoopetGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

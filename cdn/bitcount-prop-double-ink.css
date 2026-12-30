@@ -1,0 +1,8 @@
+/* Bitcount Prop Double Ink from Multiport Fonts (https://fontfiles.multiportllc.com/bitcount-prop-double-ink.html). See that page for its license. */
+@font-face {
+  font-family: "Bitcount Prop Double Ink";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BitcountPropDoubleInk-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

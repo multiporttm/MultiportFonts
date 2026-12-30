@@ -1,0 +1,36 @@
+/* Ostrich Sans from Multiport Fonts (https://fontfiles.multiportllc.com/ostrich-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Ostrich Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstrichSans-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ostrich Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstrichSans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ostrich Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstrichSans-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ostrich Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstrichSans-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ostrich Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstrichSans-Heavy.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

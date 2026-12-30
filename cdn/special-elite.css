@@ -1,0 +1,8 @@
+/* Special Elite from Multiport Fonts (https://fontfiles.multiportllc.com/special-elite.html). See that page for its license. */
+@font-face {
+  font-family: "Special Elite";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SpecialElite-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

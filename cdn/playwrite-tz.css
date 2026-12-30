@@ -1,0 +1,8 @@
+/* Playwrite TZ from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-tz.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite TZ";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteTZ-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Kirk Mono from Multiport Fonts (https://fontfiles.multiportllc.com/kirk-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Kirk Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KirkMono-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kirk Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KirkMono-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: italic;
+  font-display: swap;
+}

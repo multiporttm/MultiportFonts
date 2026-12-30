@@ -1,0 +1,8 @@
+/* Anek Odia from Multiport Fonts (https://fontfiles.multiportllc.com/anek-odia.html). See that page for its license. */
+@font-face {
+  font-family: "Anek Odia";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AnekOdia-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}

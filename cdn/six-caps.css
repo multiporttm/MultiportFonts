@@ -1,0 +1,8 @@
+/* Six Caps from Multiport Fonts (https://fontfiles.multiportllc.com/six-caps.html). See that page for its license. */
+@font-face {
+  font-family: "Six Caps";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixCaps.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

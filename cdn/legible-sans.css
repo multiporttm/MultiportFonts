@@ -1,0 +1,50 @@
+/* Legible Sans from Multiport Fonts (https://fontfiles.multiportllc.com/legible-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Legible Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LegibleSans-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Legible Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LegibleSans-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Legible Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LegibleSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Legible Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LegibleSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Legible Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LegibleSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Legible Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LegibleSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Legible Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LegibleSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Noto Sans Myanmar from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-myanmar.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Myanmar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansMyanmar-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

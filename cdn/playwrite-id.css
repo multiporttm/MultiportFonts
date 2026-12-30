@@ -1,0 +1,8 @@
+/* Playwrite ID from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-id.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite ID";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteID-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Bitcount Prop Double from Multiport Fonts (https://fontfiles.multiportllc.com/bitcount-prop-double.html). See that page for its license. */
+@font-face {
+  font-family: "Bitcount Prop Double";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BitcountPropDouble-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

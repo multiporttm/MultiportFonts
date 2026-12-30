@@ -1,0 +1,29 @@
+/* B612 from Multiport Fonts (https://fontfiles.multiportllc.com/b612.html). See that page for its license. */
+@font-face {
+  font-family: "B612";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/B612-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "B612";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/B612-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "B612";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/B612-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "B612";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/B612-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

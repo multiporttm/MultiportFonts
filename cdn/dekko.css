@@ -1,0 +1,8 @@
+/* Dekko from Multiport Fonts (https://fontfiles.multiportllc.com/dekko.html). See that page for its license. */
+@font-face {
+  font-family: "Dekko";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dekko-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

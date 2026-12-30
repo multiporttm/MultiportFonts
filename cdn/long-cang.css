@@ -1,0 +1,8 @@
+/* Long Cang from Multiport Fonts (https://fontfiles.multiportllc.com/long-cang.html). See that page for its license. */
+@font-face {
+  font-family: "Long Cang";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LongCang-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

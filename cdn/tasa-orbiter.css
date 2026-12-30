@@ -1,0 +1,8 @@
+/* TASA Orbiter from Multiport Fonts (https://fontfiles.multiportllc.com/tasa-orbiter.html). See that page for its license. */
+@font-face {
+  font-family: "TASA Orbiter";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/TASAOrbiter-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}

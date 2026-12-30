@@ -1,0 +1,8 @@
+/* Strichpunkt Sans from Multiport Fonts (https://fontfiles.multiportllc.com/strichpunkt-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Strichpunkt Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/StrichpunktSans-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}

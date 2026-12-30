@@ -1,0 +1,8 @@
+/* Rubik 80s Fade from Multiport Fonts (https://fontfiles.multiportllc.com/rubik-80s-fade.html). See that page for its license. */
+@font-face {
+  font-family: "Rubik 80s Fade";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Rubik80sFade-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Tiny5 Duo from Multiport Fonts (https://fontfiles.multiportllc.com/tiny5-duo.html). See that page for its license. */
+@font-face {
+  font-family: "Tiny5 Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Tiny5Duo-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tiny5 Duo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Tiny5Duo-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

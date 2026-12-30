@@ -1,0 +1,8 @@
+/* Oswald from Multiport Fonts (https://fontfiles.multiportllc.com/oswald.html). See that page for its license. */
+@font-face {
+  font-family: "Oswald";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Oswald-Variable.ttf") format("truetype");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}

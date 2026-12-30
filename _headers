@@ -1,0 +1,9 @@
+/cdn/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400
+/install/*
+  Access-Control-Allow-Origin: *
+  Content-Type: text/css; charset=utf-8
+  Cache-Control: public, max-age=86400
+/MLFonts/*
+  Access-Control-Allow-Origin: *

@@ -1,0 +1,8 @@
+/* Cotham Sans from Multiport Fonts (https://fontfiles.multiportllc.com/cotham-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Cotham Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CothamSans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

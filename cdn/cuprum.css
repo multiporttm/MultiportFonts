@@ -1,0 +1,15 @@
+/* Cuprum from Multiport Fonts (https://fontfiles.multiportllc.com/cuprum.html). See that page for its license. */
+@font-face {
+  font-family: "Cuprum";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cuprum-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cuprum";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Cuprum-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}

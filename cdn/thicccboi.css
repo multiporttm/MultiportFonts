@@ -1,0 +1,64 @@
+/* THICCCBOI from Multiport Fonts (https://fontfiles.multiportllc.com/thicccboi.html). See that page for its license. */
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "THICCCBOI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/THICCCBOI-ThicccAF.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

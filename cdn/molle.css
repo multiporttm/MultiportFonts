@@ -1,0 +1,8 @@
+/* Molle from Multiport Fonts (https://fontfiles.multiportllc.com/molle.html). See that page for its license. */
+@font-face {
+  font-family: "Molle";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Molle-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

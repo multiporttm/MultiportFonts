@@ -1,0 +1,71 @@
+/* Quixotic Seven from Multiport Fonts (https://fontfiles.multiportllc.com/quixotic-seven.html). See that page for its license. */
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quixotic Seven";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/QuixoticSeven-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

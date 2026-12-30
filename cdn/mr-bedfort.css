@@ -1,0 +1,8 @@
+/* Mr Bedfort from Multiport Fonts (https://fontfiles.multiportllc.com/mr-bedfort.html). See that page for its license. */
+@font-face {
+  font-family: "Mr Bedfort";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MrBedfort-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,64 @@
+/* Vazirmatn Soft UI NL from Multiport Fonts (https://fontfiles.multiportllc.com/vazirmatn-soft-ui-nl.html). See that page for its license. */
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn Soft UI NL";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VazirmatnSoftUINL-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

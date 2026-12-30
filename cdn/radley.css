@@ -1,0 +1,15 @@
+/* Radley from Multiport Fonts (https://fontfiles.multiportllc.com/radley.html). See that page for its license. */
+@font-face {
+  font-family: "Radley";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Radley-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Radley";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Radley-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,106 @@
+/* FiraGO from Multiport Fonts (https://fontfiles.multiportllc.com/firago.html). See that page for its license. */
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Eight.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Four.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Hair.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Two.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-UltraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-350.ttf") format("truetype");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FiraGO-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

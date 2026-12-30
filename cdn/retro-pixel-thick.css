@@ -1,0 +1,8 @@
+/* Retro Pixel Thick from Multiport Fonts (https://fontfiles.multiportllc.com/retro-pixel-thick.html). See that page for its license. */
+@font-face {
+  font-family: "Retro Pixel Thick";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RetroPixelThick-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,113 @@
+/* Pitagon Sans Mono from Multiport Fonts (https://fontfiles.multiportllc.com/pitagon-sans-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansMono-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

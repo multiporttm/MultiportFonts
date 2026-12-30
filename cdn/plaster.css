@@ -1,0 +1,8 @@
+/* Plaster from Multiport Fonts (https://fontfiles.multiportllc.com/plaster.html). See that page for its license. */
+@font-face {
+  font-family: "Plaster";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Plaster-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

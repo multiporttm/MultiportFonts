@@ -1,0 +1,8 @@
+/* Noto Serif Thai from Multiport Fonts (https://fontfiles.multiportllc.com/noto-serif-thai.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Serif Thai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSerifThai-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

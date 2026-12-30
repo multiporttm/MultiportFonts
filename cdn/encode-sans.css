@@ -1,0 +1,8 @@
+/* Encode Sans from Multiport Fonts (https://fontfiles.multiportllc.com/encode-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Encode Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/EncodeSans-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

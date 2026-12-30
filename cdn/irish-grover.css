@@ -1,0 +1,8 @@
+/* Irish Grover from Multiport Fonts (https://fontfiles.multiportllc.com/irish-grover.html). See that page for its license. */
+@font-face {
+  font-family: "Irish Grover";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/IrishGrover-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+/* Castoro from Multiport Fonts (https://fontfiles.multiportllc.com/castoro.html). See that page for its license. */
+@font-face {
+  font-family: "Castoro";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Castoro-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Castoro-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}

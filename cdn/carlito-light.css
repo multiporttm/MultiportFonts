@@ -1,0 +1,15 @@
+/* Carlito Light from Multiport Fonts (https://fontfiles.multiportllc.com/carlito-light.html). See that page for its license. */
+@font-face {
+  font-family: "Carlito Light";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CarlitoLight-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Carlito Light";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CarlitoLight-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}

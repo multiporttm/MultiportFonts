@@ -1,0 +1,8 @@
+/* Bungee Tint from Multiport Fonts (https://fontfiles.multiportllc.com/bungee-tint.html). See that page for its license. */
+@font-face {
+  font-family: "Bungee Tint";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BungeeTint-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

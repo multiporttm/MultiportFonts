@@ -1,0 +1,113 @@
+/* Aileron from Multiport Fonts (https://fontfiles.multiportllc.com/aileron.html). See that page for its license. */
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-ExtraLightItalic.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-ExtraBoldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Aileron-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

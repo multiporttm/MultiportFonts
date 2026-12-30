@@ -1,0 +1,8 @@
+/* Fustat from Multiport Fonts (https://fontfiles.multiportllc.com/fustat.html). See that page for its license. */
+@font-face {
+  font-family: "Fustat";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Fustat-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}

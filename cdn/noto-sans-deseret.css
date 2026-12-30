@@ -1,0 +1,8 @@
+/* Noto Sans Deseret from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-deseret.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Deseret";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansDeseret-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

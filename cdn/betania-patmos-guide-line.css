@@ -1,0 +1,8 @@
+/* Betania Patmos Guide Line from Multiport Fonts (https://fontfiles.multiportllc.com/betania-patmos-guide-line.html). See that page for its license. */
+@font-face {
+  font-family: "Betania Patmos Guide Line";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BetaniaPatmosGuideLine-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

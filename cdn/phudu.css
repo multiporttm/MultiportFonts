@@ -1,0 +1,8 @@
+/* Phudu from Multiport Fonts (https://fontfiles.multiportllc.com/phudu.html). See that page for its license. */
+@font-face {
+  font-family: "Phudu";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Phudu-Variable.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}

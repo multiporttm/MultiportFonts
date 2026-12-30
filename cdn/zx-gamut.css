@@ -1,0 +1,8 @@
+/* Zx Gamut from Multiport Fonts (https://fontfiles.multiportllc.com/zx-gamut.html). See that page for its license. */
+@font-face {
+  font-family: "Zx Gamut";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ZxGamut-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

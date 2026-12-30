@@ -1,0 +1,99 @@
+/* Open Sauce One from Multiport Fonts (https://fontfiles.multiportllc.com/open-sauce-one.html). See that page for its license. */
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-ExtraBoldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Open Sauce One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OpenSauceOne-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

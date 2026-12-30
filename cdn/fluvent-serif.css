@@ -1,0 +1,8 @@
+/* Fluvent Serif from Multiport Fonts (https://fontfiles.multiportllc.com/fluvent-serif.html). See that page for its license. */
+@font-face {
+  font-family: "Fluvent Serif";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FluventSerif-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

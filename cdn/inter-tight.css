@@ -1,0 +1,15 @@
+/* Inter Tight from Multiport Fonts (https://fontfiles.multiportllc.com/inter-tight.html). See that page for its license. */
+@font-face {
+  font-family: "Inter Tight";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/InterTight-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter Tight";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/InterTight-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

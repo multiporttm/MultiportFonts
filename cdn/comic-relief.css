@@ -1,0 +1,15 @@
+/* Comic Relief from Multiport Fonts (https://fontfiles.multiportllc.com/comic-relief.html). See that page for its license. */
+@font-face {
+  font-family: "Comic Relief";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicRelief-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Comic Relief";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ComicRelief-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

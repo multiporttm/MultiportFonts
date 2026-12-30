@@ -1,0 +1,8 @@
+/* Major Mono Display from Multiport Fonts (https://fontfiles.multiportllc.com/major-mono-display.html). See that page for its license. */
+@font-face {
+  font-family: "Major Mono Display";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MajorMonoDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

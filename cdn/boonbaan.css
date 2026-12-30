@@ -1,0 +1,29 @@
+/* BoonBaan from Multiport Fonts (https://fontfiles.multiportllc.com/boonbaan.html). See that page for its license. */
+@font-face {
+  font-family: "BoonBaan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BoonBaan-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BoonBaan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BoonBaan-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BoonBaan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BoonBaan-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BoonBaan";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BoonBaan-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

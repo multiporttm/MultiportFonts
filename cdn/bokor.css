@@ -1,0 +1,8 @@
+/* Bokor from Multiport Fonts (https://fontfiles.multiportllc.com/bokor.html). See that page for its license. */
+@font-face {
+  font-family: "Bokor";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bokor-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

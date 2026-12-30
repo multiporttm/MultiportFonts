@@ -1,0 +1,71 @@
+/* Chakra Petch from Multiport Fonts (https://fontfiles.multiportllc.com/chakra-petch.html). See that page for its license. */
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChakraPetch-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

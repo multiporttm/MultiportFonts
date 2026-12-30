@@ -1,0 +1,15 @@
+/* Loligora from Multiport Fonts (https://fontfiles.multiportllc.com/loligora.html). See that page for its license. */
+@font-face {
+  font-family: "Loligora";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Loligora-Variable.ttf") format("truetype");
+  font-weight: 100 950;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Loligora";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Loligora-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 950;
+  font-style: italic;
+  font-display: swap;
+}

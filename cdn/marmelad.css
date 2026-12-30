@@ -1,0 +1,8 @@
+/* Marmelad from Multiport Fonts (https://fontfiles.multiportllc.com/marmelad.html). See that page for its license. */
+@font-face {
+  font-family: "Marmelad";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Marmelad-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,71 @@
+/* Alephbeis Sans from Multiport Fonts (https://fontfiles.multiportllc.com/alephbeis-sans.html). See that page for its license. */
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-50.ttf") format("truetype");
+  font-weight: 50;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alephbeis Sans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AlephbeisSans-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

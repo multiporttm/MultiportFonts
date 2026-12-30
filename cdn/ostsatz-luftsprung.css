@@ -1,0 +1,8 @@
+/* Ostsatz Luftsprung from Multiport Fonts (https://fontfiles.multiportllc.com/ostsatz-luftsprung.html). See that page for its license. */
+@font-face {
+  font-family: "Ostsatz Luftsprung";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzLuftsprung-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

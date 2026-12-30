@@ -1,0 +1,15 @@
+/* Tangba 14 from Multiport Fonts (https://fontfiles.multiportllc.com/tangba-14.html). See that page for its license. */
+@font-face {
+  font-family: "Tangba 14";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Tangba14-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tangba 14";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Tangba14-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

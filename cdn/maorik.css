@@ -1,0 +1,8 @@
+/* Maorik from Multiport Fonts (https://fontfiles.multiportllc.com/maorik.html). See that page for its license. */
+@font-face {
+  font-family: "Maorik";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Maorik-Variable.ttf") format("truetype");
+  font-weight: 250 700;
+  font-style: normal;
+  font-display: swap;
+}

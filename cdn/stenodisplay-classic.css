@@ -1,0 +1,15 @@
+/* Stenodisplay Classic from Multiport Fonts (https://fontfiles.multiportllc.com/stenodisplay-classic.html). See that page for its license. */
+@font-face {
+  font-family: "Stenodisplay Classic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/StenodisplayClassic-Classic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stenodisplay Classic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/StenodisplayClassic-ClassicMedium.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

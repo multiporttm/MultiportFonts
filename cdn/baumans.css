@@ -1,0 +1,8 @@
+/* Baumans from Multiport Fonts (https://fontfiles.multiportllc.com/baumans.html). See that page for its license. */
+@font-face {
+  font-family: "Baumans";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Baumans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

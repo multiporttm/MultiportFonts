@@ -1,0 +1,8 @@
+/* Thyra 13 from Multiport Fonts (https://fontfiles.multiportllc.com/thyra-13.html). See that page for its license. */
+@font-face {
+  font-family: "Thyra 13";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Thyra13-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

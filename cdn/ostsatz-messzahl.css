@@ -1,0 +1,8 @@
+/* Ostsatz Messzahl from Multiport Fonts (https://fontfiles.multiportllc.com/ostsatz-messzahl.html). See that page for its license. */
+@font-face {
+  font-family: "Ostsatz Messzahl";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/OstsatzMesszahl-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

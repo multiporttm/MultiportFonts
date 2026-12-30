@@ -1,0 +1,8 @@
+/* Fawzar Thendral from Multiport Fonts (https://fontfiles.multiportllc.com/fawzar-thendral.html). See that page for its license. */
+@font-face {
+  font-family: "Fawzar Thendral";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FawzarThendral-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

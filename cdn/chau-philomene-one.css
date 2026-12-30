@@ -1,0 +1,15 @@
+/* Chau Philomene One from Multiport Fonts (https://fontfiles.multiportllc.com/chau-philomene-one.html). See that page for its license. */
+@font-face {
+  font-family: "Chau Philomene One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChauPhilomeneOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chau Philomene One";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ChauPhilomeneOne-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

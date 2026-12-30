@@ -1,0 +1,8 @@
+/* Vazirmatn from Multiport Fonts (https://fontfiles.multiportllc.com/vazirmatn.html). See that page for its license. */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Vazirmatn-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

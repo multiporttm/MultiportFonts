@@ -1,0 +1,8 @@
+/* Retro Pixel Arcade from Multiport Fonts (https://fontfiles.multiportllc.com/retro-pixel-arcade.html). See that page for its license. */
+@font-face {
+  font-family: "Retro Pixel Arcade";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RetroPixelArcade-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Ark Pixel 12px Mono zh-Hant from Multiport Fonts (https://fontfiles.multiportllc.com/ark-pixel-12px-mono-zh-hant.html). See that page for its license. */
+@font-face {
+  font-family: "Ark Pixel 12px Mono zh-Hant";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArkPixel12pxMonozhHant-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

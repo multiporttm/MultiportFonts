@@ -1,0 +1,15 @@
+/* Scheherazade from Multiport Fonts (https://fontfiles.multiportllc.com/scheherazade.html). See that page for its license. */
+@font-face {
+  font-family: "Scheherazade";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Scheherazade-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Scheherazade";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Scheherazade-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

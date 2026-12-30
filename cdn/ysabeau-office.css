@@ -1,0 +1,15 @@
+/* Ysabeau Office from Multiport Fonts (https://fontfiles.multiportllc.com/ysabeau-office.html). See that page for its license. */
+@font-face {
+  font-family: "Ysabeau Office";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YsabeauOffice-Variable.ttf") format("truetype");
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ysabeau Office";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/YsabeauOffice-Variable-Italic.ttf") format("truetype");
+  font-weight: 1 1000;
+  font-style: italic;
+  font-display: swap;
+}

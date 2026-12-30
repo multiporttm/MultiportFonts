@@ -1,0 +1,99 @@
+/* Pitagon Sans Text from Multiport Fonts (https://fontfiles.multiportllc.com/pitagon-sans-text.html). See that page for its license. */
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pitagon Sans Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PitagonSansText-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

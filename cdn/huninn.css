@@ -1,0 +1,8 @@
+/* Huninn from Multiport Fonts (https://fontfiles.multiportllc.com/huninn.html). See that page for its license. */
+@font-face {
+  font-family: "Huninn";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Huninn-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

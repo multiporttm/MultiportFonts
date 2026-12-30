@@ -1,0 +1,8 @@
+/* Sans Normalcy from Multiport Fonts (https://fontfiles.multiportllc.com/sans-normalcy.html). See that page for its license. */
+@font-face {
+  font-family: "Sans Normalcy";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SansNormalcy-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

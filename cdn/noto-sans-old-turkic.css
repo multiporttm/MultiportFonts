@@ -1,0 +1,8 @@
+/* Noto Sans Old Turkic from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-old-turkic.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Old Turkic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansOldTurkic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

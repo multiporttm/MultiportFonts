@@ -1,0 +1,8 @@
+/* Noto Sans Canadian Aboriginal from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-canadian-aboriginal.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Canadian Aboriginal";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansCanadianAboriginal-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

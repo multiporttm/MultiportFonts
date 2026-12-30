@@ -1,0 +1,22 @@
+/* Manjari from Multiport Fonts (https://fontfiles.multiportllc.com/manjari.html). See that page for its license. */
+@font-face {
+  font-family: "Manjari";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Manjari-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manjari";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Manjari-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manjari";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Manjari-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Playwrite ES Deco from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-es-deco.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite ES Deco";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteESDeco-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

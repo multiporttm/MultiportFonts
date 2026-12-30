@@ -1,0 +1,8 @@
+/* Grey Qo from Multiport Fonts (https://fontfiles.multiportllc.com/grey-qo.html). See that page for its license. */
+@font-face {
+  font-family: "Grey Qo";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GreyQo-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

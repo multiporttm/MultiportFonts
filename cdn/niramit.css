@@ -1,0 +1,85 @@
+/* Niramit from Multiport Fonts (https://fontfiles.multiportllc.com/niramit.html). See that page for its license. */
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Niramit";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Niramit-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

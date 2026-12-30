@@ -1,0 +1,8 @@
+/* Qwigley from Multiport Fonts (https://fontfiles.multiportllc.com/qwigley.html). See that page for its license. */
+@font-face {
+  font-family: "Qwigley";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Qwigley-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

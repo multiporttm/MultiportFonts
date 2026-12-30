@@ -1,0 +1,8 @@
+/* Emine from Multiport Fonts (https://fontfiles.multiportllc.com/emine.html). See that page for its license. */
+@font-face {
+  font-family: "Emine";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Emine-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

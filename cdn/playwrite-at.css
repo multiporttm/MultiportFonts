@@ -1,0 +1,15 @@
+/* Playwrite AT from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-at.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite AT";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteAT-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playwrite AT";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteAT-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: italic;
+  font-display: swap;
+}

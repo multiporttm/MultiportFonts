@@ -1,0 +1,64 @@
+/* Quasar from Multiport Fonts (https://fontfiles.multiportllc.com/quasar.html). See that page for its license. */
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quasar";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Quasar-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

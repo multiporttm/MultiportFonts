@@ -1,0 +1,15 @@
+/* Lötschberg from Multiport Fonts (https://fontfiles.multiportllc.com/l-tschberg.html). See that page for its license. */
+@font-face {
+  font-family: "Lötschberg";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ltschberg-Regular-VFwghtwdth.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lötschberg";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Ltschberg-VFwghtwdth.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

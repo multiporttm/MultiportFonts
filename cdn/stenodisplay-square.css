@@ -1,0 +1,15 @@
+/* Stenodisplay Square from Multiport Fonts (https://fontfiles.multiportllc.com/stenodisplay-square.html). See that page for its license. */
+@font-face {
+  font-family: "Stenodisplay Square";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/StenodisplaySquare-Square.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stenodisplay Square";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/StenodisplaySquare-SquareMedium.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

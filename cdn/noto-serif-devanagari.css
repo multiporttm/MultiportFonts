@@ -1,0 +1,8 @@
+/* Noto Serif Devanagari from Multiport Fonts (https://fontfiles.multiportllc.com/noto-serif-devanagari.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Serif Devanagari";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSerifDevanagari-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

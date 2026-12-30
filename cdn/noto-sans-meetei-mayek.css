@@ -1,0 +1,8 @@
+/* Noto Sans Meetei Mayek from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-meetei-mayek.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Meetei Mayek";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansMeeteiMayek-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

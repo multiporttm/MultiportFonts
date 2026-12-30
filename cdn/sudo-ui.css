@@ -1,0 +1,8 @@
+/* Sudo UI from Multiport Fonts (https://fontfiles.multiportllc.com/sudo-ui.html). See that page for its license. */
+@font-face {
+  font-family: "Sudo UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SudoUI-Variable.ttf") format("truetype");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}

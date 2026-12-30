@@ -1,0 +1,71 @@
+/* Route 159 from Multiport Fonts (https://fontfiles.multiportllc.com/route-159.html). See that page for its license. */
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-250.otf") format("opentype");
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-250Italic.otf") format("opentype");
+  font-weight: 250;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Route 159";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Route159-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

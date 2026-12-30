@@ -1,0 +1,50 @@
+/* Hindoe UI from Multiport Fonts (https://fontfiles.multiportllc.com/hindoe-ui.html). See that page for its license. */
+@font-face {
+  font-family: "Hindoe UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindoeUI-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hindoe UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindoeUI-Semilight.ttf") format("truetype");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hindoe UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindoeUI-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hindoe UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindoeUI-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hindoe UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindoeUI-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hindoe UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindoeUI-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hindoe UI";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HindoeUI-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

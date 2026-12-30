@@ -1,0 +1,22 @@
+/* LXGW WenKai Mono TC from Multiport Fonts (https://fontfiles.multiportllc.com/lxgw-wenkai-mono-tc.html). See that page for its license. */
+@font-face {
+  font-family: "LXGW WenKai Mono TC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LXGWWenKaiMonoTC-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LXGW WenKai Mono TC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LXGWWenKaiMonoTC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LXGW WenKai Mono TC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LXGWWenKaiMonoTC-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

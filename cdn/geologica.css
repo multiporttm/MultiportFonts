@@ -1,0 +1,8 @@
+/* Geologica from Multiport Fonts (https://fontfiles.multiportllc.com/geologica.html). See that page for its license. */
+@font-face {
+  font-family: "Geologica";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Geologica-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

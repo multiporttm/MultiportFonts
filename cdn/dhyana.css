@@ -1,0 +1,8 @@
+/* Dhyana from Multiport Fonts (https://fontfiles.multiportllc.com/dhyana.html). See that page for its license. */
+@font-face {
+  font-family: "Dhyana";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Dhyana-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Share Tech from Multiport Fonts (https://fontfiles.multiportllc.com/share-tech.html). See that page for its license. */
+@font-face {
+  font-family: "Share Tech";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShareTech-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

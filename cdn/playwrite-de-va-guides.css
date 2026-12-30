@@ -1,0 +1,8 @@
+/* Playwrite DE VA Guides from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-de-va-guides.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite DE VA Guides";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteDEVAGuides-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

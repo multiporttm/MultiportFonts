@@ -1,0 +1,15 @@
+/* Asap Sharp from Multiport Fonts (https://fontfiles.multiportllc.com/asap-sharp.html). See that page for its license. */
+@font-face {
+  font-family: "Asap Sharp";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapSharp-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asap Sharp";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AsapSharp-Variable-Italic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

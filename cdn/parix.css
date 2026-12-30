@@ -1,0 +1,8 @@
+/* Parix from Multiport Fonts (https://fontfiles.multiportllc.com/parix.html). See that page for its license. */
+@font-face {
+  font-family: "Parix";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Parix-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

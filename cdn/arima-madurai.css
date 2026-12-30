@@ -1,0 +1,57 @@
+/* Arima Madurai from Multiport Fonts (https://fontfiles.multiportllc.com/arima-madurai.html). See that page for its license. */
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arima Madurai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ArimaMadurai-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

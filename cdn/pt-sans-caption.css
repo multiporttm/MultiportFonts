@@ -1,0 +1,15 @@
+/* PT Sans Caption from Multiport Fonts (https://fontfiles.multiportllc.com/pt-sans-caption.html). See that page for its license. */
+@font-face {
+  font-family: "PT Sans Caption";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PT_Sans-Caption-Web-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PT Sans Caption";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PT_Sans-Caption-Web-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

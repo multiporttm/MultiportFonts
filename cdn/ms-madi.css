@@ -1,0 +1,8 @@
+/* Ms Madi from Multiport Fonts (https://fontfiles.multiportllc.com/ms-madi.html). See that page for its license. */
+@font-face {
+  font-family: "Ms Madi";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/MsMadi-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

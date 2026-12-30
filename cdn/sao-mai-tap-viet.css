@@ -1,0 +1,29 @@
+/* Sao Mai Tap Viet from Multiport Fonts (https://fontfiles.multiportllc.com/sao-mai-tap-viet.html). See that page for its license. */
+@font-face {
+  font-family: "Sao Mai Tap Viet";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SaoMaiTapViet-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sao Mai Tap Viet";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SaoMaiTapViet-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sao Mai Tap Viet";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SaoMaiTapViet-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sao Mai Tap Viet";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SaoMaiTapViet-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

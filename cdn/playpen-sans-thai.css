@@ -1,0 +1,8 @@
+/* Playpen Sans Thai from Multiport Fonts (https://fontfiles.multiportllc.com/playpen-sans-thai.html). See that page for its license. */
+@font-face {
+  font-family: "Playpen Sans Thai";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaypenSansThai-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}

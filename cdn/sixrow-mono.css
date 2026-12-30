@@ -1,0 +1,113 @@
+/* Sixrow Mono from Multiport Fonts (https://fontfiles.multiportllc.com/sixrow-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sixrow Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SixrowMono-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

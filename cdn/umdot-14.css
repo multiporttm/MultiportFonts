@@ -1,0 +1,15 @@
+/* Umdot 14 from Multiport Fonts (https://fontfiles.multiportllc.com/umdot-14.html). See that page for its license. */
+@font-face {
+  font-family: "Umdot 14";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Umdot14-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Umdot 14";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Umdot14-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

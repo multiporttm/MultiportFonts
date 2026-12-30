@@ -1,0 +1,8 @@
+/* Lextrall from Multiport Fonts (https://fontfiles.multiportllc.com/lextrall.html). See that page for its license. */
+@font-face {
+  font-family: "Lextrall";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Lextrall-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

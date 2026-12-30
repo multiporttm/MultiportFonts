@@ -1,0 +1,15 @@
+/* Arcomp_mono from Multiport Fonts (https://fontfiles.multiportllc.com/arcomp-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Arcomp_mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Arcompmono-Arcompmono11.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Arcomp_mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Arcompmono-Arcompmono12.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

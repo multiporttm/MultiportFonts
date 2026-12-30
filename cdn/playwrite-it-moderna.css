@@ -1,0 +1,8 @@
+/* Playwrite IT Moderna from Multiport Fonts (https://fontfiles.multiportllc.com/playwrite-it-moderna.html). See that page for its license. */
+@font-face {
+  font-family: "Playwrite IT Moderna";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PlaywriteITModerna-Variable.ttf") format("truetype");
+  font-weight: 100 400;
+  font-style: normal;
+  font-display: swap;
+}

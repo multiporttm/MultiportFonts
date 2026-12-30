@@ -1,0 +1,8 @@
+/* Howling EqHi Sans Lite from Multiport Fonts (https://fontfiles.multiportllc.com/howling-eqhi-sans-lite.html). See that page for its license. */
+@font-face {
+  font-family: "Howling EqHi Sans Lite";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/HowlingEqHiSansLite-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

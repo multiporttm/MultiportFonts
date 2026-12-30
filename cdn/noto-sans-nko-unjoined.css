@@ -1,0 +1,8 @@
+/* Noto Sans NKo Unjoined from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-nko-unjoined.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans NKo Unjoined";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansNKoUnjoined-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

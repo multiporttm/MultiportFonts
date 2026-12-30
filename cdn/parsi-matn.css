@@ -1,0 +1,29 @@
+/* Parsi Matn from Multiport Fonts (https://fontfiles.multiportllc.com/parsi-matn.html). See that page for its license. */
+@font-face {
+  font-family: "Parsi Matn";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ParsiMatn-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Parsi Matn";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ParsiMatn-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Parsi Matn";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ParsiMatn-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Parsi Matn";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ParsiMatn-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

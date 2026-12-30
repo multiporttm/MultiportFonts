@@ -1,0 +1,8 @@
+/* Noto Serif NP Hmong from Multiport Fonts (https://fontfiles.multiportllc.com/noto-serif-np-hmong.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Serif NP Hmong";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSerifNPHmong-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,8 @@
+/* Jersey 15 from Multiport Fonts (https://fontfiles.multiportllc.com/jersey-15.html). See that page for its license. */
+@font-face {
+  font-family: "Jersey 15";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Jersey15-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

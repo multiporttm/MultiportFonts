@@ -1,0 +1,8 @@
+/* Noto Sans Cherokee from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-cherokee.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Cherokee";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansCherokee-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

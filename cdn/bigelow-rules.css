@@ -1,0 +1,8 @@
+/* Bigelow Rules from Multiport Fonts (https://fontfiles.multiportllc.com/bigelow-rules.html). See that page for its license. */
+@font-face {
+  font-family: "Bigelow Rules";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/BigelowRules-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

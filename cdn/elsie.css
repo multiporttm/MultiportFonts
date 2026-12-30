@@ -1,0 +1,15 @@
+/* Elsie from Multiport Fonts (https://fontfiles.multiportllc.com/elsie.html). See that page for its license. */
+@font-face {
+  font-family: "Elsie";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Elsie-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Elsie";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Elsie-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

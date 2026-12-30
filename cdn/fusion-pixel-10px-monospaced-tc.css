@@ -1,0 +1,8 @@
+/* Fusion Pixel 10px Monospaced TC from Multiport Fonts (https://fontfiles.multiportllc.com/fusion-pixel-10px-monospaced-tc.html). See that page for its license. */
+@font-face {
+  font-family: "Fusion Pixel 10px Monospaced TC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/FusionPixel10pxMonospacedTC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

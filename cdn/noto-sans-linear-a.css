@@ -1,0 +1,8 @@
+/* Noto Sans Linear A from Multiport Fonts (https://fontfiles.multiportllc.com/noto-sans-linear-a.html). See that page for its license. */
+@font-face {
+  font-family: "Noto Sans Linear A";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NotoSansLinearA-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

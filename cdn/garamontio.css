@@ -1,0 +1,71 @@
+/* Garamontio from Multiport Fonts (https://fontfiles.multiportllc.com/garamontio.html). See that page for its license. */
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Garamontio";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Garamontio-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

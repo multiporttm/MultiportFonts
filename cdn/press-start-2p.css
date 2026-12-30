@@ -1,0 +1,8 @@
+/* Press Start 2P from Multiport Fonts (https://fontfiles.multiportllc.com/press-start-2p.html). See that page for its license. */
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/PressStart2P-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

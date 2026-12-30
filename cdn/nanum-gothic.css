@@ -1,0 +1,22 @@
+/* Nanum Gothic from Multiport Fonts (https://fontfiles.multiportllc.com/nanum-gothic.html). See that page for its license. */
+@font-face {
+  font-family: "Nanum Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NanumGothic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nanum Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NanumGothic-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nanum Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/NanumGothic-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

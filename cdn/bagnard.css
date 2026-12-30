@@ -1,0 +1,8 @@
+/* Bagnard from Multiport Fonts (https://fontfiles.multiportllc.com/bagnard.html). See that page for its license. */
+@font-face {
+  font-family: "Bagnard";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Bagnard-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

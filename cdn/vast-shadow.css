@@ -1,0 +1,8 @@
+/* Vast Shadow from Multiport Fonts (https://fontfiles.multiportllc.com/vast-shadow.html). See that page for its license. */
+@font-face {
+  font-family: "Vast Shadow";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VastShadow-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

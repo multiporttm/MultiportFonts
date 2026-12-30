@@ -1,0 +1,8 @@
+/* Special Gothic from Multiport Fonts (https://fontfiles.multiportllc.com/special-gothic.html). See that page for its license. */
+@font-face {
+  font-family: "Special Gothic";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/SpecialGothic-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

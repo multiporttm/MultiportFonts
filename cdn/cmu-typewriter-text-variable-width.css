@@ -1,0 +1,15 @@
+/* CMU Typewriter Text Variable Width from Multiport Fonts (https://fontfiles.multiportllc.com/cmu-typewriter-text-variable-width.html). See that page for its license. */
+@font-face {
+  font-family: "CMU Typewriter Text Variable Width";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterTextVariableWidth-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Typewriter Text Variable Width";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterTextVariableWidth-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}

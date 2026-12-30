@@ -1,0 +1,36 @@
+/* Apfel Grotezk from Multiport Fonts (https://fontfiles.multiportllc.com/apfel-grotezk.html). See that page for its license. */
+@font-face {
+  font-family: "Apfel Grotezk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ApfelGrotezk-Brukt.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Apfel Grotezk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ApfelGrotezk-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Apfel Grotezk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ApfelGrotezk-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Apfel Grotezk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ApfelGrotezk-Fett.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Apfel Grotezk";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ApfelGrotezk-Satt.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

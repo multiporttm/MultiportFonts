@@ -1,0 +1,15 @@
+/* Atkinson Hyperlegible Mono from Multiport Fonts (https://fontfiles.multiportllc.com/atkinson-hyperlegible-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Atkinson Hyperlegible Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AtkinsonHyperlegibleMono-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AtkinsonHyperlegibleMono-Variable-Italic.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}

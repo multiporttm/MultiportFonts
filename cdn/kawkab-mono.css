@@ -1,0 +1,22 @@
+/* Kawkab Mono from Multiport Fonts (https://fontfiles.multiportllc.com/kawkab-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Kawkab Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KawkabMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kawkab Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KawkabMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kawkab Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KawkabMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

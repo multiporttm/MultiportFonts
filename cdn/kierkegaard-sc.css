@@ -1,0 +1,71 @@
+/* Kierkegaard SC from Multiport Fonts (https://fontfiles.multiportllc.com/kierkegaard-sc.html). See that page for its license. */
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kierkegaard SC";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/KierkegaardSC-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

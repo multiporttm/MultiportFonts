@@ -1,0 +1,8 @@
+/* Anek Gujarati from Multiport Fonts (https://fontfiles.multiportllc.com/anek-gujarati.html). See that page for its license. */
+@font-face {
+  font-family: "Anek Gujarati";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/AnekGujarati-Variable.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}

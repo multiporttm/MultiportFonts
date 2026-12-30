@@ -1,0 +1,8 @@
+/* Retro Pixel Cute Mono from Multiport Fonts (https://fontfiles.multiportllc.com/retro-pixel-cute-mono.html). See that page for its license. */
+@font-face {
+  font-family: "Retro Pixel Cute Mono";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/RetroPixelCuteMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

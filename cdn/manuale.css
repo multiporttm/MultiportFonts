@@ -1,0 +1,15 @@
+/* Manuale from Multiport Fonts (https://fontfiles.multiportllc.com/manuale.html). See that page for its license. */
+@font-face {
+  font-family: "Manuale";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Manuale-Variable.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manuale";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/Manuale-Variable-Italic.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: italic;
+  font-display: swap;
+}

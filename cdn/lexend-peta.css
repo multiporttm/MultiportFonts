@@ -1,0 +1,8 @@
+/* Lexend Peta from Multiport Fonts (https://fontfiles.multiportllc.com/lexend-peta.html). See that page for its license. */
+@font-face {
+  font-family: "Lexend Peta";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/LexendPeta-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

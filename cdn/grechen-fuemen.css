@@ -1,0 +1,8 @@
+/* Grechen Fuemen from Multiport Fonts (https://fontfiles.multiportllc.com/grechen-fuemen.html). See that page for its license. */
+@font-face {
+  font-family: "Grechen Fuemen";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GrechenFuemen-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

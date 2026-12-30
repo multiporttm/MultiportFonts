@@ -1,0 +1,8 @@
+/* Cordova Hand from Multiport Fonts (https://fontfiles.multiportllc.com/cordova-hand.html). See that page for its license. */
+@font-face {
+  font-family: "Cordova Hand";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CordovaHand-450.ttf") format("truetype");
+  font-weight: 450;
+  font-style: normal;
+  font-display: swap;
+}

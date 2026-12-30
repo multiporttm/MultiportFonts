@@ -1,0 +1,29 @@
+/* Vesper Libre from Multiport Fonts (https://fontfiles.multiportllc.com/vesper-libre.html). See that page for its license. */
+@font-face {
+  font-family: "Vesper Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VesperLibre-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vesper Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VesperLibre-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vesper Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VesperLibre-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vesper Libre";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/VesperLibre-Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

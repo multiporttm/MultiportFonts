@@ -1,0 +1,36 @@
+/* Shippori Mincho B1 from Multiport Fonts (https://fontfiles.multiportllc.com/shippori-mincho-b1.html). See that page for its license. */
+@font-face {
+  font-family: "Shippori Mincho B1";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShipporiMinchoB1-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shippori Mincho B1";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShipporiMinchoB1-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shippori Mincho B1";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShipporiMinchoB1-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shippori Mincho B1";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShipporiMinchoB1-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shippori Mincho B1";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/ShipporiMinchoB1-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

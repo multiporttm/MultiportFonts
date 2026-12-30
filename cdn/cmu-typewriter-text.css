@@ -1,0 +1,43 @@
+/* CMU Typewriter Text from Multiport Fonts (https://fontfiles.multiportllc.com/cmu-typewriter-text.html). See that page for its license. */
+@font-face {
+  font-family: "CMU Typewriter Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterText-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Typewriter Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterText-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Typewriter Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterText-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Typewriter Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterText-ExtraLightItalic.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Typewriter Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterText-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CMU Typewriter Text";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/CMUTypewriterText-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

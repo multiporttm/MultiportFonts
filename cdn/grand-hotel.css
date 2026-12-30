@@ -1,0 +1,8 @@
+/* Grand Hotel from Multiport Fonts (https://fontfiles.multiportllc.com/grand-hotel.html). See that page for its license. */
+@font-face {
+  font-family: "Grand Hotel";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/GrandHotel-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

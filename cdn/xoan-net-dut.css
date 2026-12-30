@@ -1,0 +1,15 @@
+/* Xoan Net Dut from Multiport Fonts (https://fontfiles.multiportllc.com/xoan-net-dut.html). See that page for its license. */
+@font-face {
+  font-family: "Xoan Net Dut";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/XoanNetDut-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Xoan Net Dut";
+  src: url("https://fontfiles.multiportllc.com/MLFonts/XoanNetDut-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
